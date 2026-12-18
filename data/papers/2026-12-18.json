@@ -1,0 +1,1647 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T07:33:04.906208+00:00",
+  "timezone": "Asia/Shanghai",
+  "source": "arXiv",
+  "source_url": "https://arxiv.org/",
+  "query": "(cat:cs.CV OR cat:eess.IV OR cat:cs.AI OR cat:cs.LG OR cat:cs.MM OR cat:stat.ML)",
+  "total_fetched": 700,
+  "total_matched": 37,
+  "papers": [
+    {
+      "title": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
+      "authors": [
+        "Jiayi Qu",
+        "Longlong Lin"
+      ],
+      "summary": "Contrastive learning has become a prominent deep graph clustering paradigm by aligning augmented views to learn cluster-friendly representations. Despite their success, existing methods still suffer from two limitations. First, their views are usually differentiated along a single axis, either attributes or topology, which may produce homogeneous views dominated by similar low-pass signals. Such homogenization can weaken boundary-level discrimination and restrict the discovery of long-range cluster membership. Second, cluster-guided supervision is often treated as a beneficial auxiliary objective. However, our empirical study shows that this assumption does not hold uniformly: the same cluster-guided loss improves accuracy by up to 1.53% on some datasets but degrades it by as much as 6.36% on others, a behavior we call the Polarity Latency Phenomenon (PLP). To address these issues, we propose DUET, a dual-axis contrastive graph clustering framework. Specifically, DUET first constructs a spectral-axis view through the proposed Community-Boundary Spectral Composition strategy, which combines residual low-pass community evidence with a Laplacian high-pass term to provide a controllable boundary-sensitive response. Then, it constructs a topological-axis view through the proposed Attribute-Routed Topology Reconstruction technique, which uses node-attribute-node graph diffusion to induce sparse long-range connections before propagating the original attributes. Finally, to address the PLP issue, it introduces Polarity Probing, a lightweight probe-then-decide mechanism that activates the cluster-guided loss and retains it only when the unsupervised silhouette score improves beyond a margin. Extensive experiments on five real-world attributed graphs demonstrate that DUET achieves superior performance when compared to eight baselines.",
+      "published": "2026-12-17T12:06:14Z",
+      "updated": "2026-12-17T12:06:14Z",
+      "arxiv_id": "2612.28483v1",
+      "abs_url": "http://arxiv.org/abs/2612.28483v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28483v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "Accepted at AAAI-27 (Main Technical Track). 20 pages including appendix (7 figures, 10 tables). Code: https://github.com/swu-graph-lab/DUET",
+      "code_url": "https://github.com/swu-graph-lab/DUET",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "基础模型",
+        "无监督与弱监督",
+        "高效微调与轻量化",
+        "高光谱/多光谱",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 2,
+      "anchor_terms": [
+        "unsupervised"
+      ],
+      "matched_terms": [
+        "contrastive learning",
+        "unsupervised"
+      ],
+      "title_zh": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
+      "summary_zh": "Contrastive learning has become a prominent deep graph clustering paradigm by aligning augmented views to learn cluster-friendly representations. Despite their success, existing methods still suffer from two limitations. First, their views are usually differentiated along a single axis, either attributes or topology, which may produce homogeneous views dominated by similar low-pass signals. Such homogenization can weaken boundary-level discrimination and restrict the discovery of long-range cluster membership. Second, cluster-guided supervision is often treated as a beneficial auxiliary objective. However, our empirical study shows that this assumption does not hold uniformly: the same cluster-guided loss improves accuracy by up to 1.53% on some datasets but degrades it by as much as 6.36% on others, a behavior we call the Polarity Latency Phenomenon (PLP). To address these issues, we propose DUET, a dual-axis contrastive graph clustering framework. Specifically, DUET first constructs a spectral-axis view through the proposed Community-Boundary Spectral Composition strategy, which combines residual low-pass community evidence with a Laplacian high-pass term to provide a controllable boundary-sensitive response. Then, it constructs a topological-axis view through the proposed Attribute-Routed Topology Reconstruction technique, which uses node-attribute-node graph diffusion to induce sparse long-range connections before propagating the original attributes. Finally, to address the PLP issue, it introduces Polarity Probing, a lightweight probe-then-decide mechanism that activates the cluster-guided loss and retains it only when the unsupervised silhouette score improves beyond a margin. Extensive experiments on five real-world attributed graphs demonstrate that DUET achieves superior performance when compared to eight baselines."
+    },
+    {
+      "title": "CloudCLIP: Leveraging Point Clouds for Geolocalization of Images",
+      "authors": [
+        "Noah Oberweis",
+        "Beltran Fiz",
+        "Radu State"
+      ],
+      "summary": "Image geo-localization has been studied extensively with deep learning. While recent methods nearly saturate retrieval benchmarks when the query is a panoramic image, performance on non-panoramic, ground-level queries still lags behind. We attribute this gap partly to appearance, lighting, and seasonal variations inherent to 2D imagery. We investigate whether 3D LiDAR point clouds, whose geometry is less sensitive to such nuisances, offer a more robust geo-localization target. We introduce CloudCLIP, a contrastive image-to-point-cloud retrieval framework for ground-level geo-localization, and construct a country-wide multimodal benchmark over Luxembourg ($\\approx 2,600 \\text{km}^2$), with a city subset (Luxembourg City, $\\approx 43\\text{km}^2$), pairing ground images with airborne LiDAR scans and satellite imagery at city and country scales. We evaluate retrieval against LiDAR galleries of varying patch sizes and satellite-image baselines under held-out in-domain and cross-domain query sets. Building on this, we introduce TriCLIP, which uses point clouds as a shared geometric anchor between ground and satellite views, enabling auxiliary multimodal training. Across six patch configurations at two geographic scales, we find that point-cloud retrieval is strongest at fine granularity: at $50$ \\,m patches it raises R@1 from $3.7\\%$ to $5.5\\%$ and cuts the median localization error from $1191$\\,m to $420$\\,m relative to a fine-tuned satellite baseline, whereas the satellite gallery retains an advantage at country scale. Increasing the point budget and batch size narrows that gap, and the tri-modal variant improves zero-shot cross-domain retrieval from $0.9\\%$ to $6.9\\%$ R@1 at $1000$ \\,m patches, on par with a fine-tuned satellite baseline. Code, training scripts, and dataset construction tools are available at https://gitlab.com/uniluxembourg/snt/sedan/papers/CloudCLIP",
+      "published": "2026-12-17T11:07:05Z",
+      "updated": "2026-12-17T11:07:05Z",
+      "arxiv_id": "2612.28410v1",
+      "abs_url": "http://arxiv.org/abs/2612.28410v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28410v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "accepted in WACV 2027",
+      "code_url": "https://gitlab.com/uniluxembourg/snt/sedan/papers/CloudCLIP",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "多模态融合",
+        "LiDAR/点云",
+        "数据集/评测"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 11,
+      "anchor_terms": [
+        "CLIP",
+        "satellite image",
+        "satellite imagery"
+      ],
+      "matched_terms": [
+        "airborne",
+        "CLIP",
+        "LiDAR",
+        "point cloud",
+        "robust",
+        "satellite",
+        "satellite image",
+        "satellite imagery",
+        "zero-shot"
+      ],
+      "title_zh": "CloudCLIP: Leveraging Point Clouds for Geolocalization of Images",
+      "summary_zh": "Image geo-localization has been studied extensively with deep learning. While recent methods nearly saturate retrieval benchmarks when the query is a panoramic image, performance on non-panoramic, ground-level queries still lags behind. We attribute this gap partly to appearance, lighting, and seasonal variations inherent to 2D imagery. We investigate whether 3D LiDAR point clouds, whose geometry is less sensitive to such nuisances, offer a more robust geo-localization target. We introduce CloudCLIP, a contrastive image-to-point-cloud retrieval framework for ground-level geo-localization, and construct a country-wide multimodal benchmark over Luxembourg ($\\approx 2,600 \\text{km}^2$), with a city subset (Luxembourg City, $\\approx 43\\text{km}^2$), pairing ground images with airborne LiDAR scans and satellite imagery at city and country scales. We evaluate retrieval against LiDAR galleries of varying patch sizes and satellite-image baselines under held-out in-domain and cross-domain query sets. Building on this, we introduce TriCLIP, which uses point clouds as a shared geometric anchor between ground and satellite views, enabling auxiliary multimodal training. Across six patch configurations at two geographic scales, we find that point-cloud retrieval is strongest at fine granularity: at $50$ \\,m patches it raises R@1 from $3.7\\%$ to $5.5\\%$ and cuts the median localization error from $1191$\\,m to $420$\\,m relative to a fine-tuned satellite baseline, whereas the satellite gallery retains an advantage at country scale. Increasing the point budget and batch size narrows that gap, and the tri-modal variant improves zero-shot cross-domain retrieval from $0.9\\%$ to $6.9\\%$ R@1 at $1000$ \\,m patches, on par with a fine-tuned satellite baseline. Code, training scripts, and dataset construction tools are available at https://gitlab.com/uniluxembourg/snt/sedan/papers/CloudCLIP"
+    },
+    {
+      "title": "Energy-Calibrated Task-Oriented Communication for Cooperative Multi-UAV Edge Inference",
+      "authors": [
+        "Exaud Tarimo",
+        "Huanlai Xing",
+        "Lexi Xu",
+        "Zonghai Zhu",
+        "Li Feng"
+      ],
+      "summary": "Multi-UAV systems have emerged as key platforms for cooperative sensing and real-time edge intelligence in wireless networks. However, achieving reliable edge inference over constrained bandwidth and noisy wireless channels remains a fundamental challenge. Existing methods either transmit redundant multi-view features or rely on task-specific optimization objectives, which can compromise semantic consistency, particularly under low signal-to-noise ratio (SNR) conditions. To address these limitations, we propose an energy-calibrated semantic communication framework for multi-UAV systems, termed ECSC-MUAV, which enforces semantic alignment in the learned feature space. Specifically, a feature extractor maps observations into a shared representation space, followed by a lightweight encoder generating compact transmission features. To mitigate channel-induced distortions, we introduce an energy-based calibration module, EnergyNet, that models pairwise semantic compatibility between transmitted and received features, thereby promoting consistent representations across UAV observations. We further develop a selective retransmission strategy to progressively refine unreliable semantic features by requesting additional transmissions only for severely corrupted components, enabling adaptive robustness with minimal communication overhead. Experimental results demonstrate that ECSC-MUAV significantly improves inference accuracy and robustness under low-SNR conditions while reducing transmission cost compared to state-of-the-art methods. Our code is available at:https://github.com/exaud40/ecsc-muav.",
+      "published": "2026-12-17T10:55:44Z",
+      "updated": "2026-12-17T10:55:44Z",
+      "arxiv_id": "2612.28386v1",
+      "abs_url": "http://arxiv.org/abs/2612.28386v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28386v1",
+      "primary_category": "cs.ET",
+      "categories": [
+        "cs.ET",
+        "cs.LG"
+      ],
+      "comment": "https://ieeexplore.ieee.org/document/11841152",
+      "code_url": "https://github.com/exaud40/ecsc-muav",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "高效微调与轻量化",
+        "无人机/UAV"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 3,
+      "anchor_terms": [
+        "UAV"
+      ],
+      "matched_terms": [
+        "robust",
+        "UAV"
+      ],
+      "title_zh": "Energy-Calibrated Task-Oriented Communication for Cooperative Multi-UAV Edge Inference",
+      "summary_zh": "Multi-UAV systems have emerged as key platforms for cooperative sensing and real-time edge intelligence in wireless networks. However, achieving reliable edge inference over constrained bandwidth and noisy wireless channels remains a fundamental challenge. Existing methods either transmit redundant multi-view features or rely on task-specific optimization objectives, which can compromise semantic consistency, particularly under low signal-to-noise ratio (SNR) conditions. To address these limitations, we propose an energy-calibrated semantic communication framework for multi-UAV systems, termed ECSC-MUAV, which enforces semantic alignment in the learned feature space. Specifically, a feature extractor maps observations into a shared representation space, followed by a lightweight encoder generating compact transmission features. To mitigate channel-induced distortions, we introduce an energy-based calibration module, EnergyNet, that models pairwise semantic compatibility between transmitted and received features, thereby promoting consistent representations across UAV observations. We further develop a selective retransmission strategy to progressively refine unreliable semantic features by requesting additional transmissions only for severely corrupted components, enabling adaptive robustness with minimal communication overhead. Experimental results demonstrate that ECSC-MUAV significantly improves inference accuracy and robustness under low-SNR conditions while reducing transmission cost compared to state-of-the-art methods. Our code is available at:https://github.com/exaud40/ecsc-muav."
+    },
+    {
+      "title": "Aero3R: Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction",
+      "authors": [
+        "Wenjie Wang",
+        "Wenbo Zhang",
+        "Yunzhi Zhuge",
+        "Ping Hu",
+        "Dong Wang",
+        "Lu Zhang"
+      ],
+      "summary": "Recent feed-forward visual geometry models provide a promising alternative for efficient reconstruction from large-scale collections of uncalibrated UAV images. However, existing scaling strategies mainly focus on reducing the computational cost of global multi-view reasoning or decomposing image collections into smaller subsets, while ensuring the geometric coherence of the resulting inference contexts remains challenging, especially for complex UAV scenarios. To address this issue, we propose Aero3R, a geo-visibility-aware context construction framework for scalable UAV reconstruction. Aero3R estimates geo-visibility relationships among unordered UAV observations by jointly exploiting geographic priors and visual evidence, and organizes them into coherent, capacity-bounded inference contexts. These contexts are independently reconstructed using frozen feed-forward geometry models and subsequently integrated through shared observations for global assembly. Without modifying the underlying reconstruction backbone or requiring additional training, Aero3R enables scalable inference while improving the geometric consistency of local reconstructions. Extensive experiments on three UAV reconstruction benchmarks demonstrate that Aero3R consistently improves reconstruction quality across different feed-forward geometry backbones and enables scalable reconstruction of large image collections.",
+      "published": "2026-12-17T08:24:40Z",
+      "updated": "2026-12-17T08:24:40Z",
+      "arxiv_id": "2612.28162v1",
+      "abs_url": "http://arxiv.org/abs/2612.28162v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28162v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Accepted to AAAI 2027. 9 pages, 5 figures, 4 tables. Code: https://github.com/awwwja/Aero3R",
+      "code_url": "https://github.com/awwwja/Aero3R",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "高效微调与轻量化",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 3,
+      "anchor_terms": [
+        "UAV"
+      ],
+      "matched_terms": [
+        "UAV"
+      ],
+      "title_zh": "Aero3R: Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction",
+      "summary_zh": "Recent feed-forward visual geometry models provide a promising alternative for efficient reconstruction from large-scale collections of uncalibrated UAV images. However, existing scaling strategies mainly focus on reducing the computational cost of global multi-view reasoning or decomposing image collections into smaller subsets, while ensuring the geometric coherence of the resulting inference contexts remains challenging, especially for complex UAV scenarios. To address this issue, we propose Aero3R, a geo-visibility-aware context construction framework for scalable UAV reconstruction. Aero3R estimates geo-visibility relationships among unordered UAV observations by jointly exploiting geographic priors and visual evidence, and organizes them into coherent, capacity-bounded inference contexts. These contexts are independently reconstructed using frozen feed-forward geometry models and subsequently integrated through shared observations for global assembly. Without modifying the underlying reconstruction backbone or requiring additional training, Aero3R enables scalable inference while improving the geometric consistency of local reconstructions. Extensive experiments on three UAV reconstruction benchmarks demonstrate that Aero3R consistently improves reconstruction quality across different feed-forward geometry backbones and enables scalable reconstruction of large image collections."
+    },
+    {
+      "title": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+      "authors": [
+        "Sirisilp Kongsilp"
+      ],
+      "summary": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied in large models, one method at a time. We build an evaluation protocol and measure the learning potential of six small models (0.8B-1.7B nominal parameters): the most each gains when feedback is perfect. Each practises 1,200 multi-turn tool-use tasks built on the Berkeley Function Calling Leaderboard's (BFCL) tools but not its questions, learning by self-written notes, retrieved examples or fine-tuning (LoRA), while a perfect judge shows the answer or says only whether it succeeded. We test on unseen tasks and BFCL with paired tests, and release tasks, code and results. First, learning depends on whether a model can already solve a multi-turn task: three that could not learned almost nothing from notes or examples, but fine-tuning taught them; of the rest, LFM2.5-1.2B learned most reliably and Qwen3.5-0.8B the most. Second, only fine-tuning taught much, and its gains, up to 56 points on unseen practice-like tasks, shrank sharply on the benchmark. Fine-tuning on expert answers also taught every model to call tools when none fits and cost a reasoning model other skills. Third, models that cannot yet succeed must be shown the answer; those that can gained no less on BFCL's multi-turn questions from their own successes, which also spared the reasoning model. Learning on the job is real but mostly local, and should be judged per category on held-out tasks.",
+      "published": "2026-12-17T06:48:19Z",
+      "updated": "2026-12-17T06:48:19Z",
+      "arxiv_id": "2612.28037v1",
+      "abs_url": "http://arxiv.org/abs/2612.28037v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28037v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "comment": "23 pages, 8 figures. Code, tasks and per-question results: https://github.com/kratai-desci/research/tree/learning-potential",
+      "code_url": "https://github.com/kratai-desci/research/tree/learning-potential",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "基础模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 4,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "large model",
+        "LoRA"
+      ],
+      "title_zh": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+      "summary_zh": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied in large models, one method at a time. We build an evaluation protocol and measure the learning potential of six small models (0.8B-1.7B nominal parameters): the most each gains when feedback is perfect. Each practises 1,200 multi-turn tool-use tasks built on the Berkeley Function Calling Leaderboard's (BFCL) tools but not its questions, learning by self-written notes, retrieved examples or fine-tuning (LoRA), while a perfect judge shows the answer or says only whether it succeeded. We test on unseen tasks and BFCL with paired tests, and release tasks, code and results. First, learning depends on whether a model can already solve a multi-turn task: three that could not learned almost nothing from notes or examples, but fine-tuning taught them; of the rest, LFM2.5-1.2B learned most reliably and Qwen3.5-0.8B the most. Second, only fine-tuning taught much, and its gains, up to 56 points on unseen practice-like tasks, shrank sharply on the benchmark. Fine-tuning on expert answers also taught every model to call tools when none fits and cost a reasoning model other skills. Third, models that cannot yet succeed must be shown the answer; those that can gained no less on BFCL's multi-turn questions from their own successes, which also spared the reasoning model. Learning on the job is real but mostly local, and should be judged per category on held-out tasks."
+    },
+    {
+      "title": "SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents",
+      "authors": [
+        "Wenrui Xu",
+        "Gabriel Agostini",
+        "Joshua Blumenstock",
+        "Lu Liang",
+        "Emma Pierson"
+      ],
+      "summary": "Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate Earth embeddings into interpretable, sparse representations by (1) training a sparse autoencoder on the embeddings and (2) developing an agentic approach to describe each sparse dimension from satellite imagery (e.g., fields crossed by \"dark, winding hedgerows\"). We show, on two widely used Earth embeddings (AlphaEarth and TESSERA), that our sparse representations are both interpretable and information-preserving: our natural-language descriptions accurately describe the sparse dimensions, and the representations largely preserve the information in the original embeddings with only slight decreases in downstream performance. Both steps of our pipeline improve on natural alternatives: sparse representations are more interpretable than the original embeddings or dense representations, and our agentic approach produces more accurate descriptions than alternative approaches. Finally, our sparse representations yield interpretable insights in real-world applications, including wealth prediction and conflict monitoring. We release our representations, interpretations and code at https://github.com/ruaruaxu/saearth, with an interactive concept explorer at https://saearth.wenruixu.com.",
+      "published": "2026-12-16T18:26:40Z",
+      "updated": "2026-12-16T18:26:40Z",
+      "arxiv_id": "2612.27330v1",
+      "abs_url": "http://arxiv.org/abs/2612.27330v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27330v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "27 pages. Code: https://github.com/ruaruaxu/saearth. Website: https://saearth.wenruixu.com",
+      "code_url": "https://github.com/ruaruaxu/saearth",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "视觉-语言模型"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 7,
+      "anchor_terms": [
+        "satellite image",
+        "satellite imagery"
+      ],
+      "matched_terms": [
+        "geospatial",
+        "LLM",
+        "satellite",
+        "satellite image",
+        "satellite imagery"
+      ],
+      "title_zh": "SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents",
+      "summary_zh": "Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate Earth embeddings into interpretable, sparse representations by (1) training a sparse autoencoder on the embeddings and (2) developing an agentic approach to describe each sparse dimension from satellite imagery (e.g., fields crossed by \"dark, winding hedgerows\"). We show, on two widely used Earth embeddings (AlphaEarth and TESSERA), that our sparse representations are both interpretable and information-preserving: our natural-language descriptions accurately describe the sparse dimensions, and the representations largely preserve the information in the original embeddings with only slight decreases in downstream performance. Both steps of our pipeline improve on natural alternatives: sparse representations are more interpretable than the original embeddings or dense representations, and our agentic approach produces more accurate descriptions than alternative approaches. Finally, our sparse representations yield interpretable insights in real-world applications, including wealth prediction and conflict monitoring. We release our representations, interpretations and code at https://github.com/ruaruaxu/saearth, with an interactive concept explorer at https://saearth.wenruixu.com."
+    },
+    {
+      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "authors": [
+        "Shubham Patle",
+        "Muhammad Zaigham Zaheer",
+        "Salman Khan"
+      ],
+      "summary": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO vision-language models rank images by overall image-text similarity, which often overlooks the place named in a query. They struggle with queries that combine semantic intent with place constraints, such as a named country or city. To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking. We also introduce HierGeo-Train, which combines public satellite imagery with crowdsourced points of interest across 140 countries and 2,460 country-city pairs. It contains 464,553 image-caption pairs whose captions state a category, visible attributes, city, and country. We also introduce HierGeo-Bench, a benchmark of 23,470 place-constrained text-to-image queries over a known collection with metadata-defined relevance. Fine-tuning with HierGeo-Train improves zero-shot classification and cross-modal retrieval for both CLIP and SigLIP2. Our best model, SigLIP2-(Ours), raises mean zero-shot classification accuracy on seven EO benchmarks by 3.49 percentage points over the pretrained SigLIP2. On HierGeo-Bench, first filtering the gallery to the place named in the query and then ranking by image-text similarity is far more accurate than ranking the whole gallery with the place written in the query text (0.59-0.66 against at most 0.184 nDCG@10 on held-out scenes). When images carry no place labels, a learned router that predicts the place from the image embeddings recovers 70-80% of the gain of country filtering.",
+      "published": "2026-12-17T18:57:06Z",
+      "updated": "2026-12-17T18:57:06Z",
+      "arxiv_id": "2612.29418v1",
+      "abs_url": "http://arxiv.org/abs/2612.29418v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29418v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page: https://mbzuai-oryx.github.io/HierGeo/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "开放词汇与开放集",
+        "图像描述与视觉推理",
+        "图像检索",
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "多模态融合",
+        "数据集/评测"
+      ],
+      "topic": "开放词汇与开放集",
+      "score": 10,
+      "anchor_terms": [
+        "CLIP",
+        "earth observation",
+        "satellite image",
+        "satellite imagery"
+      ],
+      "matched_terms": [
+        "CLIP",
+        "cross-modal retrieval",
+        "earth observation",
+        "fine-tuning",
+        "satellite",
+        "satellite image",
+        "satellite imagery",
+        "zero-shot"
+      ],
+      "title_zh": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "summary_zh": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO vision-language models rank images by overall image-text similarity, which often overlooks the place named in a query. They struggle with queries that combine semantic intent with place constraints, such as a named country or city. To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking. We also introduce HierGeo-Train, which combines public satellite imagery with crowdsourced points of interest across 140 countries and 2,460 country-city pairs. It contains 464,553 image-caption pairs whose captions state a category, visible attributes, city, and country. We also introduce HierGeo-Bench, a benchmark of 23,470 place-constrained text-to-image queries over a known collection with metadata-defined relevance. Fine-tuning with HierGeo-Train improves zero-shot classification and cross-modal retrieval for both CLIP and SigLIP2. Our best model, SigLIP2-(Ours), raises mean zero-shot classification accuracy on seven EO benchmarks by 3.49 percentage points over the pretrained SigLIP2. On HierGeo-Bench, first filtering the gallery to the place named in the query and then ranking by image-text similarity is far more accurate than ranking the whole gallery with the place written in the query text (0.59-0.66 against at most 0.184 nDCG@10 on held-out scenes). When images carry no place labels, a learned router that predicts the place from the image embeddings recovers 70-80% of the gain of country filtering."
+    },
+    {
+      "title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
+      "authors": [
+        "Paul Borne Pons",
+        "Kara D. Lamb",
+        "Mikolaj Czerkawski",
+        "Odran Sourdeval",
+        "Loic Landrieu"
+      ],
+      "summary": "Understanding clouds and their radiative effects requires knowing their three-dimensional structure, which remains largely unobserved. Passive satellite imagers provide abundant top-view images, while radar and LiDAR sensors reveal cloud properties only along a 1-pixel wide 2D vertical curtain. Reconstructing dense 3D cloud fields from a single top-view image is under-constrained, leading deterministic models to produce overly smooth, unrealistic predictions. We introduce CloudWeaver, a generative approach that produces diverse, plausible 3D cloud fields from a single satellite image. To overcome the lack of dense 3D ground truth, we train a conditional flow-matching model to generate vertical cloud curtains at arbitrary positions and orientations, supervised by observed radar and LiDAR curtains. At inference, we assemble a full volume by sampling intersecting curtains, enforcing consistency at their intersections, and interpolating the remaining gaps. Experiments on two datasets demonstrate substantial improvements in distributional realism while maintaining competitive pointwise accuracy and strong probabilistic performance. Code and model weights are available.",
+      "published": "2026-12-17T18:27:29Z",
+      "updated": "2026-12-17T18:27:29Z",
+      "arxiv_id": "2612.29328v1",
+      "abs_url": "http://arxiv.org/abs/2612.29328v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29328v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "LiDAR/点云",
+        "数据集/评测"
+      ],
+      "topic": "LiDAR/点云",
+      "score": 5,
+      "anchor_terms": [
+        "satellite image"
+      ],
+      "matched_terms": [
+        "LiDAR",
+        "satellite",
+        "satellite image"
+      ],
+      "title_zh": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
+      "summary_zh": "Understanding clouds and their radiative effects requires knowing their three-dimensional structure, which remains largely unobserved. Passive satellite imagers provide abundant top-view images, while radar and LiDAR sensors reveal cloud properties only along a 1-pixel wide 2D vertical curtain. Reconstructing dense 3D cloud fields from a single top-view image is under-constrained, leading deterministic models to produce overly smooth, unrealistic predictions. We introduce CloudWeaver, a generative approach that produces diverse, plausible 3D cloud fields from a single satellite image. To overcome the lack of dense 3D ground truth, we train a conditional flow-matching model to generate vertical cloud curtains at arbitrary positions and orientations, supervised by observed radar and LiDAR curtains. At inference, we assemble a full volume by sampling intersecting curtains, enforcing consistency at their intersections, and interpolating the remaining gaps. Experiments on two datasets demonstrate substantial improvements in distributional realism while maintaining competitive pointwise accuracy and strong probabilistic performance. Code and model weights are available."
+    },
+    {
+      "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
+      "authors": [
+        "Shovon Paul",
+        "Xiali Hei"
+      ],
+      "summary": "A deployed text-to-image diffusion model exposes generated images while keeping its fine-tuning procedure hidden. Training choices such as LoRA rank and scaling, learning rate, batch size, and training steps therefore appear inaccessible to a black-box user. We show that generated images can nevertheless reveal these choices. We present the first systematic study of whether fine-tuning hyperparameters of text-to-image diffusion models can be inferred from generated images alone. Given only black-box query access, we probe a target model with a fixed set of prompts and summarize its generations into a behavioral fingerprint using semantic, perceptual, and low-level image statistics. We then train predictors on fingerprints from shadow models with known recipes to infer the target model's hidden hyperparameters. Across 297 LoRA models, we recover five of six varied hyperparameters at rates significantly above chance. LoRA rank leaves the strongest fingerprint: we recover it with 85.4% exact accuracy and 100% accuracy within one grid step. When we consider all six predictions jointly, we recover the complete recipe exactly in 9.8% of cases, compared with a 0.21% uniform-chance baseline, a 48-fold increase over chance. We continue to recover rank significantly above chance across changes in model architecture, base-model weights, and fine-tuning data, and we find that controlling for adapter drift does not remove the signal. We also recover rank using only 96 generated images and continue to detect its fingerprint under substantial output perturbations. In contrast, LoRA dropout exhibits weak and classifier-dependent evidence of recovery. These results show that fine-tuning leaves persistent but uneven behavioral fingerprints in generated images, allowing black-box outputs to reveal parts of an otherwise hidden training recipe.",
+      "published": "2026-12-17T17:46:41Z",
+      "updated": "2026-12-17T17:46:41Z",
+      "arxiv_id": "2612.29242v1",
+      "abs_url": "http://arxiv.org/abs/2612.29242v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29242v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "Accepted at the International Conference on Learning Representations (ICLR 2027). 30 pages",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "高效微调与轻量化"
+      ],
+      "topic": "图像生成与重建",
+      "score": 6,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "adapter",
+        "diffusion model",
+        "fine-tuning",
+        "LoRA"
+      ],
+      "title_zh": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
+      "summary_zh": "A deployed text-to-image diffusion model exposes generated images while keeping its fine-tuning procedure hidden. Training choices such as LoRA rank and scaling, learning rate, batch size, and training steps therefore appear inaccessible to a black-box user. We show that generated images can nevertheless reveal these choices. We present the first systematic study of whether fine-tuning hyperparameters of text-to-image diffusion models can be inferred from generated images alone. Given only black-box query access, we probe a target model with a fixed set of prompts and summarize its generations into a behavioral fingerprint using semantic, perceptual, and low-level image statistics. We then train predictors on fingerprints from shadow models with known recipes to infer the target model's hidden hyperparameters. Across 297 LoRA models, we recover five of six varied hyperparameters at rates significantly above chance. LoRA rank leaves the strongest fingerprint: we recover it with 85.4% exact accuracy and 100% accuracy within one grid step. When we consider all six predictions jointly, we recover the complete recipe exactly in 9.8% of cases, compared with a 0.21% uniform-chance baseline, a 48-fold increase over chance. We continue to recover rank significantly above chance across changes in model architecture, base-model weights, and fine-tuning data, and we find that controlling for adapter drift does not remove the signal. We also recover rank using only 96 generated images and continue to detect its fingerprint under substantial output perturbations. In contrast, LoRA dropout exhibits weak and classifier-dependent evidence of recovery. These results show that fine-tuning leaves persistent but uneven behavioral fingerprints in generated images, allowing black-box outputs to reveal parts of an otherwise hidden training recipe."
+    },
+    {
+      "title": "When Should Drones Detect Objects Onboard? The Impact of Link Degradation",
+      "authors": [
+        "Goran Muric",
+        "Matthew Michelson",
+        "Adrien Bibal",
+        "Steven Minton"
+      ],
+      "summary": "Unmanned aerial vehicles (UAVs) can detect objects onboard or send their images to a ground station that runs a larger model. Limited bandwidth can require heavy image compression, while interference or jamming in contested environments can interrupt delivery. We wanted to find the point at which a drone should rely on its onboard model instead of sending images to the ground. Using aerial imagery and simulated radio links, we estimated how large a transmitted image must be for ground detection to match onboard accuracy and how much packet loss can erase the ground model's advantage. Running both models on the same received images allowed us to distinguish the effects of transmission from the benefit of using a larger model. We found that even modest packet loss can erase the accuracy advantage of a larger ground-based model. These findings can help researchers and practitioners develop more autonomous UAVs that recognize when to rely on onboard detection, well before communication with the ground station breaks down.",
+      "published": "2026-12-17T17:21:15Z",
+      "updated": "2026-12-17T17:21:15Z",
+      "arxiv_id": "2612.29190v1",
+      "abs_url": "http://arxiv.org/abs/2612.29190v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29190v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "无人机/UAV"
+      ],
+      "topic": "无人机/UAV",
+      "score": 6,
+      "anchor_terms": [
+        "aerial image",
+        "aerial imagery",
+        "drone"
+      ],
+      "matched_terms": [
+        "aerial",
+        "aerial image",
+        "aerial imagery",
+        "drone",
+        "unmanned aerial vehicle"
+      ],
+      "title_zh": "When Should Drones Detect Objects Onboard? The Impact of Link Degradation",
+      "summary_zh": "Unmanned aerial vehicles (UAVs) can detect objects onboard or send their images to a ground station that runs a larger model. Limited bandwidth can require heavy image compression, while interference or jamming in contested environments can interrupt delivery. We wanted to find the point at which a drone should rely on its onboard model instead of sending images to the ground. Using aerial imagery and simulated radio links, we estimated how large a transmitted image must be for ground detection to match onboard accuracy and how much packet loss can erase the ground model's advantage. Running both models on the same received images allowed us to distinguish the effects of transmission from the benefit of using a larger model. We found that even modest packet loss can erase the accuracy advantage of a larger ground-based model. These findings can help researchers and practitioners develop more autonomous UAVs that recognize when to rely on onboard detection, well before communication with the ground station breaks down."
+    },
+    {
+      "title": "Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families",
+      "authors": [
+        "Kirsten Odendaal",
+        "George Drakoulas"
+      ],
+      "summary": "Neural surrogates predict the hydrodynamics of a ship hull in a fraction of a second. Extending a surrogate to a new vessel type still requires a new set of costly simulations. Transfer learning can reduce this cost, but for ships it is unclear whether hull pressure and the free-surface wave field transfer equally well. This study extends the ShipNet surrogate to predict the wetted region, the hull pressure coefficient and the wave elevation from the dry hull geometry, the Froude number and the draft. We transfer the model in both directions between yachts and dredgers, using 840 nonlinear potential-flow simulations of 280 hulls. Full fine-tuning, head adaptation on a frozen encoder and low-rank adaptation (LoRA) are compared with training from scratch, at 5 to 100% of the target training hulls and with three seeds. The best strategy depends on the predicted quantity. For hull pressure, LoRA gives the lowest mean error in 8 of 10 settings of transfer direction and data fraction. It matches a model trained from scratch on all target hulls with 5% of the dredger training hulls and 50% of the yacht training hulls. For the wave field, head adaptation gives the highest mean $R^2$ in 8 of 10 settings. With 5% of the yacht training hulls, it reaches a wave $R^2$ of 0.93, against 0.44 from scratch. LoRA is less accurate on dredger waves. Adapters on every decoder stage close 48 to 78% of this gap to head adaptation, while a higher adapter rank adds little. The target training data needed to extend a ship surrogate to a new vessel family thus depends on the adaptation strategy and on the predicted quantity.",
+      "published": "2026-12-17T16:34:22Z",
+      "updated": "2026-12-17T16:34:22Z",
+      "arxiv_id": "2612.29083v1",
+      "abs_url": "http://arxiv.org/abs/2612.29083v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29083v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CE",
+        "physics.flu-dyn"
+      ],
+      "comment": "11 pages, 5 figures, 7 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "小样本与域泛化",
+        "高效微调与轻量化"
+      ],
+      "topic": "小样本与域泛化",
+      "score": 5,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "adapter",
+        "fine-tuning",
+        "LoRA",
+        "transfer learning"
+      ],
+      "title_zh": "Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families",
+      "summary_zh": "Neural surrogates predict the hydrodynamics of a ship hull in a fraction of a second. Extending a surrogate to a new vessel type still requires a new set of costly simulations. Transfer learning can reduce this cost, but for ships it is unclear whether hull pressure and the free-surface wave field transfer equally well. This study extends the ShipNet surrogate to predict the wetted region, the hull pressure coefficient and the wave elevation from the dry hull geometry, the Froude number and the draft. We transfer the model in both directions between yachts and dredgers, using 840 nonlinear potential-flow simulations of 280 hulls. Full fine-tuning, head adaptation on a frozen encoder and low-rank adaptation (LoRA) are compared with training from scratch, at 5 to 100% of the target training hulls and with three seeds. The best strategy depends on the predicted quantity. For hull pressure, LoRA gives the lowest mean error in 8 of 10 settings of transfer direction and data fraction. It matches a model trained from scratch on all target hulls with 5% of the dredger training hulls and 50% of the yacht training hulls. For the wave field, head adaptation gives the highest mean $R^2$ in 8 of 10 settings. With 5% of the yacht training hulls, it reaches a wave $R^2$ of 0.93, against 0.44 from scratch. LoRA is less accurate on dredger waves. Adapters on every decoder stage close 48 to 78% of this gap to head adaptation, while a higher adapter rank adds little. The target training data needed to extend a ship surrogate to a new vessel family thus depends on the adaptation strategy and on the predicted quantity."
+    },
+    {
+      "title": "MultiProjHD: Projection-Aligned Unsupervised HDC Ensembles for Efficient Edge Inference",
+      "authors": [
+        "Siddharth Sharma",
+        "Anya Wang",
+        "Tajana Rosing",
+        "Flavio Ponzina"
+      ],
+      "summary": "Embedded systems often need to learn from unlabeled data under tight resource constraints. Hyperdimensional computing (HDC) is attractive for this setting, but unsupervised HDC still suffers from limited clustering accuracy. Ensemble learning can improve robustness, yet unsupervised HDC ensembles are difficult to combine because independently trained clusters lack label-based correspondence and may reside in different projected hyperspaces. We propose MultiProjHD, which combines bootstrap sampling and learner-specific random projections with projection alignment into a common HDC space, followed by intra- and inter-learner centroid consolidation. Across five datasets, MultiProjHD improves clustering accuracy by up to 8% over existing unsupervised HDC baselines while reducing the retained ensemble centroids by up to 7.7x. The resulting model preserves single-model inference without retaining the complete ensemble during deployment.",
+      "published": "2026-12-17T16:00:43Z",
+      "updated": "2026-12-17T16:00:43Z",
+      "arxiv_id": "2612.29011v1",
+      "abs_url": "http://arxiv.org/abs/2612.29011v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29011v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "Accepted at DATE 2027, Dresden, Germany, March 22-24, 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "无监督与弱监督",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "无监督与弱监督",
+      "score": 3,
+      "anchor_terms": [
+        "unsupervised"
+      ],
+      "matched_terms": [
+        "robust",
+        "unsupervised"
+      ],
+      "title_zh": "MultiProjHD: Projection-Aligned Unsupervised HDC Ensembles for Efficient Edge Inference",
+      "summary_zh": "Embedded systems often need to learn from unlabeled data under tight resource constraints. Hyperdimensional computing (HDC) is attractive for this setting, but unsupervised HDC still suffers from limited clustering accuracy. Ensemble learning can improve robustness, yet unsupervised HDC ensembles are difficult to combine because independently trained clusters lack label-based correspondence and may reside in different projected hyperspaces. We propose MultiProjHD, which combines bootstrap sampling and learner-specific random projections with projection alignment into a common HDC space, followed by intra- and inter-learner centroid consolidation. Across five datasets, MultiProjHD improves clustering accuracy by up to 8% over existing unsupervised HDC baselines while reducing the retained ensemble centroids by up to 7.7x. The resulting model preserves single-model inference without retaining the complete ensemble during deployment."
+    },
+    {
+      "title": "SGNet: A Scan-then-Gaze Network for Efficient Moving Object Detection in Satellite Videos",
+      "authors": [
+        "Hongge Li",
+        "Qiang Ling",
+        "Yihang Luo",
+        "Chao Xiao",
+        "Qian Yin",
+        "Miao Li",
+        "Jungang Yang",
+        "Nuo Chen"
+      ],
+      "summary": "Moving object detection (MOD) in satellite videos is a challenging task due to small target sizes, large-scale scenes, and complex background clutter. Motion cues in videos can often provide more distinct features for MOD. However, existing methods typically process the entire video densely, overlooking the spatial sparsity of moving targets in satellite videos, which wastes substantial computational resources on extensive backgrounds. To address this issue, we propose a scan-then-gaze network (SGNet), which is inspired by the human visual system (HVS) to achieve efficient dense-to-sparse spatio-temporal modeling. Specifically, in step 1, mimicking the peripheral vision of retinal rod cells, SGNet performs a coarse \"scanning\" to rapidly localize potential target regions. This step transforms dense features into sparse features, thereby discarding vast background regions. In step 2, mimicking the foveal vision of retinal cone cells, SGNet performs fine-grained \"gazing\" over the sparse features to refine the features efficiently. In this step, we design a trajectory aggregation attention (TAA) module that aggregates features along short-term trajectories from adjacent frames, thereby improving the separability between targets and background clutter, as well as among different targets. Extensive experiments on the VISO and SDM-Car datasets demonstrate the superiority of the proposed SGNet in both detection accuracy and inference efficiency compared to existing methods.",
+      "published": "2026-12-17T15:53:39Z",
+      "updated": "2026-12-17T15:53:39Z",
+      "arxiv_id": "2612.28988v1",
+      "abs_url": "http://arxiv.org/abs/2612.28988v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28988v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "时间序列与视频",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "目标检测",
+      "score": 8,
+      "anchor_terms": [
+        "object detection",
+        "satellite video",
+        "temporal"
+      ],
+      "matched_terms": [
+        "object detection",
+        "satellite",
+        "satellite video",
+        "temporal"
+      ],
+      "title_zh": "SGNet: A Scan-then-Gaze Network for Efficient Moving Object Detection in Satellite Videos",
+      "summary_zh": "Moving object detection (MOD) in satellite videos is a challenging task due to small target sizes, large-scale scenes, and complex background clutter. Motion cues in videos can often provide more distinct features for MOD. However, existing methods typically process the entire video densely, overlooking the spatial sparsity of moving targets in satellite videos, which wastes substantial computational resources on extensive backgrounds. To address this issue, we propose a scan-then-gaze network (SGNet), which is inspired by the human visual system (HVS) to achieve efficient dense-to-sparse spatio-temporal modeling. Specifically, in step 1, mimicking the peripheral vision of retinal rod cells, SGNet performs a coarse \"scanning\" to rapidly localize potential target regions. This step transforms dense features into sparse features, thereby discarding vast background regions. In step 2, mimicking the foveal vision of retinal cone cells, SGNet performs fine-grained \"gazing\" over the sparse features to refine the features efficiently. In this step, we design a trajectory aggregation attention (TAA) module that aggregates features along short-term trajectories from adjacent frames, thereby improving the separability between targets and background clutter, as well as among different targets. Extensive experiments on the VISO and SDM-Car datasets demonstrate the superiority of the proposed SGNet in both detection accuracy and inference efficiency compared to existing methods."
+    },
+    {
+      "title": "Faster, lighter, better: compressed earth observation foundation models",
+      "authors": [
+        "Mengting Ai",
+        "Alice L. Fan",
+        "Xinrui He",
+        "Xinyu He",
+        "Sirui Chen",
+        "Yikun Han",
+        "Maggie Zarekarizi",
+        "Kommy Weldemariam",
+        "Hanghang Tong",
+        "Jingrui He"
+      ],
+      "summary": "Earth observation foundation models (EOFMs) support diverse geospatial tasks, but adapting and deploying them could be computationally expensive. We introduce NewOrder, a framework for structured pruning of EOFMs before full downstream fine-tuning. Structural importance can change as the pretrained encoder and a newly initialized decoder learn together, while heterogeneous EO data make importance estimates sensitive to the calibration inputs. NewOrder addresses these challenges by combining output-sensitive scoring, progressive pruning, and representative calibration. Across four encoders and four tasks, three-seed evaluation at approximately 50% encoder compression gives the best mean performance among the compared pruning methods in 14 of 16 settings and exceeds the dense mean in 8. Accuracy gains are task-dependent: task averages improve on HLS and DFC2020, remain close on MMEarth, and decrease on Five-Billion-Pixels. Additionally, full efficiency profiling shows up to 1.73x inference speedup, 1.72x training-step speedup, and 33.4% lower peak training memory. These findings suggest that deciding which pretrained structures to retain is an integral part of downstream adaptation, with potential benefits for both predictive performance and computational efficiency. The code can be found at https: //github.com/famous-blue-raincoat/Efficient_EOFM.",
+      "published": "2026-12-17T15:46:40Z",
+      "updated": "2026-12-17T15:46:40Z",
+      "arxiv_id": "2612.28965v1",
+      "abs_url": "http://arxiv.org/abs/2612.28965v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28965v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "ICLR 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 13,
+      "anchor_terms": [
+        "earth observation",
+        "earth observation foundation model",
+        "foundation model",
+        "geospatial"
+      ],
+      "matched_terms": [
+        "earth observation",
+        "earth observation foundation model",
+        "fine-tuning",
+        "foundation model",
+        "geospatial"
+      ],
+      "title_zh": "Faster, lighter, better: compressed earth observation foundation models",
+      "summary_zh": "Earth observation foundation models (EOFMs) support diverse geospatial tasks, but adapting and deploying them could be computationally expensive. We introduce NewOrder, a framework for structured pruning of EOFMs before full downstream fine-tuning. Structural importance can change as the pretrained encoder and a newly initialized decoder learn together, while heterogeneous EO data make importance estimates sensitive to the calibration inputs. NewOrder addresses these challenges by combining output-sensitive scoring, progressive pruning, and representative calibration. Across four encoders and four tasks, three-seed evaluation at approximately 50% encoder compression gives the best mean performance among the compared pruning methods in 14 of 16 settings and exceeds the dense mean in 8. Accuracy gains are task-dependent: task averages improve on HLS and DFC2020, remain close on MMEarth, and decrease on Five-Billion-Pixels. Additionally, full efficiency profiling shows up to 1.73x inference speedup, 1.72x training-step speedup, and 33.4% lower peak training memory. These findings suggest that deciding which pretrained structures to retain is an integral part of downstream adaptation, with potential benefits for both predictive performance and computational efficiency. The code can be found at https: //github.com/famous-blue-raincoat/Efficient_EOFM."
+    },
+    {
+      "title": "Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting",
+      "authors": [
+        "Kaipeng Xu",
+        "Xiang Liu",
+        "Yan Wang",
+        "Yanyu Chen",
+        "Shan Liu"
+      ],
+      "summary": "Retrieval-augmented forecasting provides multivariate time-series forecasters with additional evidence by reusing trajectories that follow similar historical states; its effectiveness depends on how predictive historical similarity is defined. Existing methods typically organize retrieval around one principal criterion, causing a target variable's temporal shape and its dynamic role in a multivariate system to share the same similarity definition. We propose CoReG, a complementary retrieval framework for multivariate time-series forecasting. CoReG constructs two semantically distinct retrieval geometries: TimeGeo matches the target variable's multiscale temporal shape, while RoleGeo matches its system role using stable cross-variate relations and time-aligned role responses. The two paths independently retrieve the target variable's own historical future segments, form separate views relative to the same frozen backbone forecast, and produce the final prediction through symmetric merging. Across ten datasets and seven forecasting Backbones, CoReG reduces MSE in 68 of 70 dataset-Backbone pairs and MAE in all 70 pairs, with mean relative reductions of 14.06% and 10.12%, respectively.",
+      "published": "2026-12-17T15:33:26Z",
+      "updated": "2026-12-17T15:33:26Z",
+      "arxiv_id": "2612.28937v1",
+      "abs_url": "http://arxiv.org/abs/2612.28937v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28937v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": "Accepted as a conference paper at ICLR 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "时间序列与视频",
+        "基础模型",
+        "数据集/评测"
+      ],
+      "topic": "时间序列与视频",
+      "score": 2,
+      "anchor_terms": [
+        "temporal"
+      ],
+      "matched_terms": [
+        "MAE",
+        "temporal",
+        "time-series"
+      ],
+      "title_zh": "Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting",
+      "summary_zh": "Retrieval-augmented forecasting provides multivariate time-series forecasters with additional evidence by reusing trajectories that follow similar historical states; its effectiveness depends on how predictive historical similarity is defined. Existing methods typically organize retrieval around one principal criterion, causing a target variable's temporal shape and its dynamic role in a multivariate system to share the same similarity definition. We propose CoReG, a complementary retrieval framework for multivariate time-series forecasting. CoReG constructs two semantically distinct retrieval geometries: TimeGeo matches the target variable's multiscale temporal shape, while RoleGeo matches its system role using stable cross-variate relations and time-aligned role responses. The two paths independently retrieve the target variable's own historical future segments, form separate views relative to the same frozen backbone forecast, and produce the final prediction through symmetric merging. Across ten datasets and seven forecasting Backbones, CoReG reduces MSE in 68 of 70 dataset-Backbone pairs and MAE in all 70 pairs, with mean relative reductions of 14.06% and 10.12%, respectively."
+    },
+    {
+      "title": "SC-KAN: Selective Conditional Injection for Pansharpening with Kolmogorov-Arnold Networks",
+      "authors": [
+        "Yuxiang Shen",
+        "Xueheng Li",
+        "Xuanhua He",
+        "Yu Wang",
+        "Yingying Wang",
+        "Chengjun Xie",
+        "Jie Zhang"
+      ],
+      "summary": "Pansharpening fuses spectral information from low-resolution multispectral (LRMS) images with spatial details from panchromatic (PAN) images to reconstruct high-resolution multispectral imagery. Kolmogorov-Arnold networks (KANs) introduce learnable univariate splines on network edges, providing flexible nonlinear representation for modeling cross-modal injection that varies with local spatial structure and spectral bands. However, directly applying KANs to pansharpening faces two key challenges: role mismatch, where replacing dense convolutional projections with KANs weakens local spatial bias and adds heavy cost with minimal accuracy gain; and scale mismatch, where deploying conditional KAN modules at high resolutions is vulnerable to high-frequency pixel fluctuations, leading to noticeable performance degradation. To address both issues, we propose the Selective Conditional Injection Network (SC-KAN), which keeps gated convolutional backbones for dense feature extraction and focuses KANs on compact channel calibration and low-resolution cross-modal interaction. Specifically, dual branches first extract PAN and upsampled LRMS features and calibrate them with a KAN Channel Attention Block (KAN-CAB). Next, a five-level U-shaped KAN Multiscale Conditional Injection (KMCI) module selectively deploys KAN Conditional Modulation (KCM) at low-resolution encoder stages and KAN Local Aggregation (KLA) at corresponding decoder stages, while finer scales retain convolutional conditioning. Finally, residual fusion combines the refined features to reconstruct the output. Experiments on WorldView-II, WorldView-III, and GaoFen-2 demonstrate state-of-the-art reconstruction quality. Ablation, scale, and cost analyses further confirm SC-KAN's dual advantage in accuracy and efficiency over direct projection replacement and full-scale KAN deployment.",
+      "published": "2026-12-17T15:26:33Z",
+      "updated": "2026-12-17T15:26:33Z",
+      "arxiv_id": "2612.28920v1",
+      "abs_url": "http://arxiv.org/abs/2612.28920v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28920v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "多模态融合",
+        "光学遥感",
+        "高光谱/多光谱"
+      ],
+      "topic": "图像生成与重建",
+      "score": 12,
+      "anchor_terms": [
+        "GaoFen",
+        "multispectral image",
+        "multispectral imagery",
+        "WorldView"
+      ],
+      "matched_terms": [
+        "GaoFen",
+        "multispectral",
+        "multispectral image",
+        "multispectral imagery",
+        "panchromatic",
+        "pansharpening",
+        "WorldView"
+      ],
+      "title_zh": "SC-KAN: Selective Conditional Injection for Pansharpening with Kolmogorov-Arnold Networks",
+      "summary_zh": "Pansharpening fuses spectral information from low-resolution multispectral (LRMS) images with spatial details from panchromatic (PAN) images to reconstruct high-resolution multispectral imagery. Kolmogorov-Arnold networks (KANs) introduce learnable univariate splines on network edges, providing flexible nonlinear representation for modeling cross-modal injection that varies with local spatial structure and spectral bands. However, directly applying KANs to pansharpening faces two key challenges: role mismatch, where replacing dense convolutional projections with KANs weakens local spatial bias and adds heavy cost with minimal accuracy gain; and scale mismatch, where deploying conditional KAN modules at high resolutions is vulnerable to high-frequency pixel fluctuations, leading to noticeable performance degradation. To address both issues, we propose the Selective Conditional Injection Network (SC-KAN), which keeps gated convolutional backbones for dense feature extraction and focuses KANs on compact channel calibration and low-resolution cross-modal interaction. Specifically, dual branches first extract PAN and upsampled LRMS features and calibrate them with a KAN Channel Attention Block (KAN-CAB). Next, a five-level U-shaped KAN Multiscale Conditional Injection (KMCI) module selectively deploys KAN Conditional Modulation (KCM) at low-resolution encoder stages and KAN Local Aggregation (KLA) at corresponding decoder stages, while finer scales retain convolutional conditioning. Finally, residual fusion combines the refined features to reconstruct the output. Experiments on WorldView-II, WorldView-III, and GaoFen-2 demonstrate state-of-the-art reconstruction quality. Ablation, scale, and cost analyses further confirm SC-KAN's dual advantage in accuracy and efficiency over direct projection replacement and full-scale KAN deployment."
+    },
+    {
+      "title": "Towards a Universal Optical Foundation Model for Earth Observation",
+      "authors": [
+        "Xuyang Li",
+        "Danfeng Hong",
+        "Chenyu Li",
+        "Jocelyn Chanussot"
+      ],
+      "summary": "Optical remote sensing foundation models are expected to serve as reusable backbones across diverse sensors and spatial resolutions, yet most remain tied to a fixed channel layout and tokenization scale. Transferring them to heterogeneous optical imagery typically requires channel dropping, input-layer reinitialization, or separate model variants. To address this interface-level bottleneck, we propose Any-Optical-Model (AOM), a unified foundation model designed for joint spectral--scale compatibility. \\rev{AOM introduces a spectrum-independent tokenizer that applies shared single-band patch projection with explicit band-identity encoding, enabling a single backbone to accept arbitrary band subsets without architectural modification. To support varying resolutions and compute budgets, AOM employs multi-scale adaptive patch embedding to adapt a bank of pretrained patch kernels to target patch sizes via pseudoinverse kernel resizing.} During pretraining, AOM couples channel-wise masked reconstruction with in-batch cross-scale semantic alignment to preserve band-sensitive local structure while stabilizing global semantics across token granularities. Extensive experiments across 13 multi-sensor segmentation and classification benchmarks under partial fine-tuning, linear probing, and full fine-tuning show that AOM ranks first on 11 tasks, including gains of +4.53 mIoU overall on Geo-Bench and +10.9 mIoU on cross-sensor SPARCS segmentation, while maintaining consistent robustness under missing bands and varying patch sizes.",
+      "published": "2026-12-17T14:57:50Z",
+      "updated": "2026-12-17T14:57:50Z",
+      "arxiv_id": "2612.28858v1",
+      "abs_url": "http://arxiv.org/abs/2612.28858v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28858v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Accepted by IEEE TIP",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "光学遥感",
+        "高光谱/多光谱",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 16,
+      "anchor_terms": [
+        "earth observation",
+        "foundation model",
+        "optical remote sensing",
+        "remote sensing",
+        "remote sensing foundation model"
+      ],
+      "matched_terms": [
+        "earth observation",
+        "fine-tuning",
+        "foundation model",
+        "multi-scale",
+        "optical remote",
+        "optical remote sensing",
+        "remote sensing",
+        "remote sensing foundation model",
+        "robust",
+        "tokenization"
+      ],
+      "title_zh": "Towards a Universal Optical Foundation Model for Earth Observation",
+      "summary_zh": "Optical remote sensing foundation models are expected to serve as reusable backbones across diverse sensors and spatial resolutions, yet most remain tied to a fixed channel layout and tokenization scale. Transferring them to heterogeneous optical imagery typically requires channel dropping, input-layer reinitialization, or separate model variants. To address this interface-level bottleneck, we propose Any-Optical-Model (AOM), a unified foundation model designed for joint spectral--scale compatibility. \\rev{AOM introduces a spectrum-independent tokenizer that applies shared single-band patch projection with explicit band-identity encoding, enabling a single backbone to accept arbitrary band subsets without architectural modification. To support varying resolutions and compute budgets, AOM employs multi-scale adaptive patch embedding to adapt a bank of pretrained patch kernels to target patch sizes via pseudoinverse kernel resizing.} During pretraining, AOM couples channel-wise masked reconstruction with in-batch cross-scale semantic alignment to preserve band-sensitive local structure while stabilizing global semantics across token granularities. Extensive experiments across 13 multi-sensor segmentation and classification benchmarks under partial fine-tuning, linear probing, and full fine-tuning show that AOM ranks first on 11 tasks, including gains of +4.53 mIoU overall on Geo-Bench and +10.9 mIoU on cross-sensor SPARCS segmentation, while maintaining consistent robustness under missing bands and varying patch sizes."
+    },
+    {
+      "title": "Street to Earth: Image Geo-localization with Earth Embedding Fields",
+      "authors": [
+        "Zichao Zeng",
+        "Junyuan Liu",
+        "Xinglei Wang",
+        "Yitai Cheng",
+        "Konstantin Klemmer",
+        "Tao Cheng",
+        "James Haworth",
+        "Jan Boehm"
+      ],
+      "summary": "Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. However, such reference galleries can be costly to collect, store, update, and scale to dense geographic coverage. Recent Earth observation foundation models offer a simpler reference source: broadly available satellite observations are transformed into location-indexed, compact, precomputed embedding fields which are easy to update and rich in natural and built-environment semantics. We formulate Street-view to Earth-embedding Geo-Localization (S2EGL), a task setting that localizes street-view images against dense Earth embedding fields. To support systematic evaluation, we align multi-city street-view data with several Earth embedding sources and design approaches for both labeled-gallery retrieval and dense city-scale search. We further benchmark combinations of visual foundation models and Earth embeddings under a unified cross-representation alignment framework. As a lightweight spatial baseline for this setting, we introduce Spatial Earth-Embedding Kernel (SEEK), which aggregates center and neighboring Earth embeddings with shared kernel weights to address local spatial mismatch. Within-city experiments across multiple visual encoders and Earth embedding models establish S2EGL baselines and show consistent retrieval gains from local Earth embedding structure. Compared with higher-dimensional reference descriptors, low-dimensional Earth descriptors reduce storage by up to 132 times and speed up exact search by up to 66 times.",
+      "published": "2026-12-17T14:09:18Z",
+      "updated": "2026-12-17T14:09:18Z",
+      "arxiv_id": "2612.28734v1",
+      "abs_url": "http://arxiv.org/abs/2612.28734v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28734v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "高效微调与轻量化",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 11,
+      "anchor_terms": [
+        "aerial image",
+        "aerial imagery",
+        "earth observation",
+        "earth observation foundation model",
+        "foundation model"
+      ],
+      "matched_terms": [
+        "aerial",
+        "aerial image",
+        "aerial imagery",
+        "earth observation",
+        "earth observation foundation model",
+        "foundation model",
+        "satellite"
+      ],
+      "title_zh": "Street to Earth: Image Geo-localization with Earth Embedding Fields",
+      "summary_zh": "Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. However, such reference galleries can be costly to collect, store, update, and scale to dense geographic coverage. Recent Earth observation foundation models offer a simpler reference source: broadly available satellite observations are transformed into location-indexed, compact, precomputed embedding fields which are easy to update and rich in natural and built-environment semantics. We formulate Street-view to Earth-embedding Geo-Localization (S2EGL), a task setting that localizes street-view images against dense Earth embedding fields. To support systematic evaluation, we align multi-city street-view data with several Earth embedding sources and design approaches for both labeled-gallery retrieval and dense city-scale search. We further benchmark combinations of visual foundation models and Earth embeddings under a unified cross-representation alignment framework. As a lightweight spatial baseline for this setting, we introduce Spatial Earth-Embedding Kernel (SEEK), which aggregates center and neighboring Earth embeddings with shared kernel weights to address local spatial mismatch. Within-city experiments across multiple visual encoders and Earth embedding models establish S2EGL baselines and show consistent retrieval gains from local Earth embedding structure. Compared with higher-dimensional reference descriptors, low-dimensional Earth descriptors reduce storage by up to 132 times and speed up exact search by up to 66 times."
+    },
+    {
+      "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+      "authors": [
+        "Elia Cereda",
+        "Daniele Palossi"
+      ],
+      "summary": "Small vision models running on the sub-100 mW microcontroller units (MCUs) of gram-scale robots generalize poorly, so their accuracy often drops under domain shift. On-device fine-tuning can mitigate domain shift, but requires a supervisory signal during the in-field mission. We propose on-device knowledge distillation, where a 23.77 M-param DINOv3 vision transformer (ViT) teacher, running at 1.07 Hz, generates pseudo-labels to fine-tune a 98 k-param convolutional neural network student, running at 140.6 Hz, both on the same ultra-low-power GWT GAP9 MCU. We quantize DINOv3 to INT8 with per-token scaling (97% cosine similarity to FP32) and extend GAP9's deployment tools for student training. On the real-world PencilNet gate detection dataset for drone racing, distillation improves the student by 11.64 percentage points on average (joint accuracy 46.21% to 57.85%), on par with ground-truth fine-tuning (58.14%), for an on-device cost of 29.8 min and 148.27 J.",
+      "published": "2026-12-17T13:31:10Z",
+      "updated": "2026-12-17T13:31:10Z",
+      "arxiv_id": "2612.28663v1",
+      "abs_url": "http://arxiv.org/abs/2612.28663v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28663v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO",
+        "eess.SY"
+      ],
+      "comment": "This work has been accepted for publication at DATE 2027. (c) 2027 EDAA",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 11,
+      "anchor_terms": [
+        "drone"
+      ],
+      "matched_terms": [
+        "convolutional neural network",
+        "drone",
+        "fine-tuning",
+        "foundation model",
+        "knowledge distillation",
+        "transformer",
+        "vision transformer",
+        "ViT"
+      ],
+      "title_zh": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+      "summary_zh": "Small vision models running on the sub-100 mW microcontroller units (MCUs) of gram-scale robots generalize poorly, so their accuracy often drops under domain shift. On-device fine-tuning can mitigate domain shift, but requires a supervisory signal during the in-field mission. We propose on-device knowledge distillation, where a 23.77 M-param DINOv3 vision transformer (ViT) teacher, running at 1.07 Hz, generates pseudo-labels to fine-tune a 98 k-param convolutional neural network student, running at 140.6 Hz, both on the same ultra-low-power GWT GAP9 MCU. We quantize DINOv3 to INT8 with per-token scaling (97% cosine similarity to FP32) and extend GAP9's deployment tools for student training. On the real-world PencilNet gate detection dataset for drone racing, distillation improves the student by 11.64 percentage points on average (joint accuracy 46.21% to 57.85%), on par with ground-truth fine-tuning (58.14%), for an on-device cost of 29.8 min and 148.27 J."
+    },
+    {
+      "title": "Tangent Geometry Structures Fine-Tuning Forgetting",
+      "authors": [
+        "Ido Nitzan Hidekel",
+        "Dan Raviv"
+      ],
+      "summary": "Fine-tuning can degrade capabilities that a model acquired before adaptation, but it is usually unclear before training which capabilities will be affected. We study this problem in the model's local tangent space and show that forgetting has a structured geometry there. Under gradient flow, the change in old-task outputs admits an exact decomposition: the new-task loss gradient is transported into the old-task function space through the cross-task tangent kernel $K_{AB}$. In small-output regimes, the resulting drift is strongly anisotropic and concentrates along leading eigendirections of the old-task kernel $K_{AA}$. This suggests a pre-adaptation diagnostic: evaluate the tangent geometry once, before any parameter update, and use it to rank which outputs or capabilities are most likely to move. For LoRA fine-tuning of four language-model families, the resulting unnormalised cross-task gradient score ranks held-out capability changes before training, including on three families not used during development, while cosine-normalised gradient similarity ranks them less accurately in every configuration. The formulation also predicts an optimizer dependence, confirmed by permutation controls: the AdamW preconditioner improves the one-step prediction under AdamW but not under SGD. For frozen representations, a Gauss-Newton correction for cross-entropy predicts realised drift better than a curvature-free predictor with an oracle ridge. When representations change, the tangent kernel rotates and the predictor has a measurable validity horizon. Finally, constraining the vulnerable eigenspace reduces forgetting in vision models and cross-entropy degradation in language models. The diagnostic predicts relative vulnerability rather than forgetting magnitude, and is most reliable over short adaptations.",
+      "published": "2026-12-17T13:13:33Z",
+      "updated": "2026-12-17T13:13:33Z",
+      "arxiv_id": "2612.28623v1",
+      "abs_url": "http://arxiv.org/abs/2612.28623v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28623v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "Accepted at ICLR 2027. 20 pages. Project page: https://idonithid.github.io/tangent-forgetting/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高效微调与轻量化"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 3,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA"
+      ],
+      "title_zh": "Tangent Geometry Structures Fine-Tuning Forgetting",
+      "summary_zh": "Fine-tuning can degrade capabilities that a model acquired before adaptation, but it is usually unclear before training which capabilities will be affected. We study this problem in the model's local tangent space and show that forgetting has a structured geometry there. Under gradient flow, the change in old-task outputs admits an exact decomposition: the new-task loss gradient is transported into the old-task function space through the cross-task tangent kernel $K_{AB}$. In small-output regimes, the resulting drift is strongly anisotropic and concentrates along leading eigendirections of the old-task kernel $K_{AA}$. This suggests a pre-adaptation diagnostic: evaluate the tangent geometry once, before any parameter update, and use it to rank which outputs or capabilities are most likely to move. For LoRA fine-tuning of four language-model families, the resulting unnormalised cross-task gradient score ranks held-out capability changes before training, including on three families not used during development, while cosine-normalised gradient similarity ranks them less accurately in every configuration. The formulation also predicts an optimizer dependence, confirmed by permutation controls: the AdamW preconditioner improves the one-step prediction under AdamW but not under SGD. For frozen representations, a Gauss-Newton correction for cross-entropy predicts realised drift better than a curvature-free predictor with an oracle ridge. When representations change, the tangent kernel rotates and the predictor has a measurable validity horizon. Finally, constraining the vulnerable eigenspace reduces forgetting in vision models and cross-entropy degradation in language models. The diagnostic predicts relative vulnerability rather than forgetting magnitude, and is most reliable over short adaptations."
+    },
+    {
+      "title": "Conceptual Plasticity for Online Domain-Incremental Vision Learning",
+      "authors": [
+        "Shruthi Gowda",
+        "Ashhar Aziz",
+        "Elahe Arani",
+        "Bahram Zonooz"
+      ],
+      "summary": "Learning in the wild requires vision models to adapt online to non-stationary data while staying robust to distribution shift. In this setting, each data sample is observed once and past data cannot be stored, making naive fine-tuning of pretrained models prone to forgetting and weak cross-domain generalization. Inspired by how the human brain organizes experiences around semantic concepts, we propose Concept Routing (CoR), a novel approach for online adaptation of frozen pretrained vision models that enforces targeted updates guided by semantic concepts. Instead of relying on domain identifiers or domain-specific modules, CoR routes each sample to a small set of concept-specific router heads, restricting optimization to concept-aligned subspaces. This mitigates gradient interference across unrelated samples while enabling transfer across shared concepts. For severe shifts, CoR++ version adds controlled plasticity by updating only the encoder tail using low-rank adaptations. Across multiple architectures and Domain-IL benchmarks, CoR and CoR++ consistently improve accuracy over prior continual learning baselines, while remaining parameter- and compute-efficient. Our results suggest that concept-level routing provides an effective and efficient mechanism for continual adaptation under realistic distribution shift.",
+      "published": "2026-12-17T13:03:01Z",
+      "updated": "2026-12-17T13:03:01Z",
+      "arxiv_id": "2612.28597v1",
+      "abs_url": "http://arxiv.org/abs/2612.28597v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28597v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "小样本与域泛化",
+      "score": 5,
+      "anchor_terms": [
+        "continual learning",
+        "domain generalization"
+      ],
+      "matched_terms": [
+        "continual learning",
+        "domain generalization",
+        "fine-tuning",
+        "robust"
+      ],
+      "title_zh": "Conceptual Plasticity for Online Domain-Incremental Vision Learning",
+      "summary_zh": "Learning in the wild requires vision models to adapt online to non-stationary data while staying robust to distribution shift. In this setting, each data sample is observed once and past data cannot be stored, making naive fine-tuning of pretrained models prone to forgetting and weak cross-domain generalization. Inspired by how the human brain organizes experiences around semantic concepts, we propose Concept Routing (CoR), a novel approach for online adaptation of frozen pretrained vision models that enforces targeted updates guided by semantic concepts. Instead of relying on domain identifiers or domain-specific modules, CoR routes each sample to a small set of concept-specific router heads, restricting optimization to concept-aligned subspaces. This mitigates gradient interference across unrelated samples while enabling transfer across shared concepts. For severe shifts, CoR++ version adds controlled plasticity by updating only the encoder tail using low-rank adaptations. Across multiple architectures and Domain-IL benchmarks, CoR and CoR++ consistently improve accuracy over prior continual learning baselines, while remaining parameter- and compute-efficient. Our results suggest that concept-level routing provides an effective and efficient mechanism for continual adaptation under realistic distribution shift."
+    },
+    {
+      "title": "Label-Free Adaptation of Indic Printed OCR",
+      "authors": [
+        "Akash Manna",
+        "Radha Krishna Deshpande",
+        "Ajoy Mondal",
+        "C. V. Jawahar"
+      ],
+      "summary": "Optical Character Recognition (OCR) for Indic scripts faces severe performance drops when models are deployed in domains with unseen fonts, degraded print quality, or complex background common in historical and low-resource archives. Annotating new data for each domain is costly and often impractical. We present a label-free adaptation framework for Indic printed OCR requiring zero manual annotations. Our method uses an iterative semi-supervised training pipeline, starting from a pre-trained OCR model and refining it with high-confidence pseudo-labels from large unlabeled word-image corpora. A confidence-based selection mechanism filters noisy predictions, enabling effective domain adaptation even under heavy image degradation. Our adapted OCR demonstrates superior performance on degraded, historically significant documents featuring diverse printed fonts and multiple Indic languages. The proposed approach enables scalable and efficient OCR adaptation across varied domains and archive conditions by eliminating the need for manual annotations. It is particularly suited for large-scale digitization projects in multilingual, resource-constrained settings. All code and models will be publicly released to foster further research and real-world adoption.",
+      "published": "2026-12-17T11:27:53Z",
+      "updated": "2026-12-17T11:27:53Z",
+      "arxiv_id": "2612.28429v1",
+      "abs_url": "http://arxiv.org/abs/2612.28429v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28429v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "9 pages, 10 Figures, 4 table, ICVGIP2025 poster accepted",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "小样本与域泛化",
+        "无监督与弱监督",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 3,
+      "anchor_terms": [
+        "semi-supervised"
+      ],
+      "matched_terms": [
+        "domain adaptation",
+        "semi-supervised"
+      ],
+      "title_zh": "Label-Free Adaptation of Indic Printed OCR",
+      "summary_zh": "Optical Character Recognition (OCR) for Indic scripts faces severe performance drops when models are deployed in domains with unseen fonts, degraded print quality, or complex background common in historical and low-resource archives. Annotating new data for each domain is costly and often impractical. We present a label-free adaptation framework for Indic printed OCR requiring zero manual annotations. Our method uses an iterative semi-supervised training pipeline, starting from a pre-trained OCR model and refining it with high-confidence pseudo-labels from large unlabeled word-image corpora. A confidence-based selection mechanism filters noisy predictions, enabling effective domain adaptation even under heavy image degradation. Our adapted OCR demonstrates superior performance on degraded, historically significant documents featuring diverse printed fonts and multiple Indic languages. The proposed approach enables scalable and efficient OCR adaptation across varied domains and archive conditions by eliminating the need for manual annotations. It is particularly suited for large-scale digitization projects in multilingual, resource-constrained settings. All code and models will be publicly released to foster further research and real-world adoption."
+    },
+    {
+      "title": "AI-Powered Text-to-SQL System for Large Databases",
+      "authors": [
+        "Mukesh Kumar Singh"
+      ],
+      "summary": "Enterprise Resource Planning (ERP) databases are large, highly interconnected, and encoded with domain-specific terminology, making them challenging for conventional Text-to-SQL approaches. This paper presents an end-to-end AI-powered Text-to-SQL system for a real enterprise ERP application spanning 68 tables and 1,078 columns across two functional modules. The system comprises four phases: (1) ingestion of ERP design documents into an SME-reviewed schema and business-vocabulary store; (2) hybrid retrieval combining BM25 and a dense embedding model (BAAI/bge-m3) through Reciprocal Rank Fusion (RRF); (3) runtime inference covering module detection, ambiguity resolution, structured intent generation, deterministic SQL compilation, and validation; and (4) local Small Language Model (SLM) training using Qwen2.5-3B-Instruct with LoRA supervised fine-tuning followed by RLVR using Group Relative Policy Optimization (GRPO). Deterministic SQL compilation enforces critical, non-derivable business rules such as a default revision-sequence filter. On a 50-question held-out evaluation set, the trained SLM achieved 92% table-selection accuracy and 98% rule compliance, matching the key production metrics of a hosted frontier-LLM baseline across two independent RLVR runs. RLVR increased the training reward from approximately 1.27 after SFT to above 2.2, at a total training cost of approximately USD 1-2 using free-tier GPU credits. The results demonstrate that schema grounding, hybrid retrieval, deterministic SQL generation, and verifiable reinforcement learning can enable a small, locally deployable model to provide an accurate and cost-effective alternative to hosted LLMs for well-scoped enterprise Text-to-SQL tasks, while keeping proprietary schema and query data entirely within the deploying organization's own environment.",
+      "published": "2026-12-17T10:48:15Z",
+      "updated": "2026-12-17T10:48:15Z",
+      "arxiv_id": "2612.28376v1",
+      "abs_url": "http://arxiv.org/abs/2612.28376v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28376v1",
+      "primary_category": "cs.DB",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "comment": "20 pages, 10 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "视觉-语言模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 3,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LLM",
+        "LoRA"
+      ],
+      "title_zh": "AI-Powered Text-to-SQL System for Large Databases",
+      "summary_zh": "Enterprise Resource Planning (ERP) databases are large, highly interconnected, and encoded with domain-specific terminology, making them challenging for conventional Text-to-SQL approaches. This paper presents an end-to-end AI-powered Text-to-SQL system for a real enterprise ERP application spanning 68 tables and 1,078 columns across two functional modules. The system comprises four phases: (1) ingestion of ERP design documents into an SME-reviewed schema and business-vocabulary store; (2) hybrid retrieval combining BM25 and a dense embedding model (BAAI/bge-m3) through Reciprocal Rank Fusion (RRF); (3) runtime inference covering module detection, ambiguity resolution, structured intent generation, deterministic SQL compilation, and validation; and (4) local Small Language Model (SLM) training using Qwen2.5-3B-Instruct with LoRA supervised fine-tuning followed by RLVR using Group Relative Policy Optimization (GRPO). Deterministic SQL compilation enforces critical, non-derivable business rules such as a default revision-sequence filter. On a 50-question held-out evaluation set, the trained SLM achieved 92% table-selection accuracy and 98% rule compliance, matching the key production metrics of a hosted frontier-LLM baseline across two independent RLVR runs. RLVR increased the training reward from approximately 1.27 after SFT to above 2.2, at a total training cost of approximately USD 1-2 using free-tier GPU credits. The results demonstrate that schema grounding, hybrid retrieval, deterministic SQL generation, and verifiable reinforcement learning can enable a small, locally deployable model to provide an accurate and cost-effective alternative to hosted LLMs for well-scoped enterprise Text-to-SQL tasks, while keeping proprietary schema and query data entirely within the deploying organization's own environment."
+    },
+    {
+      "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
+      "authors": [
+        "Civitarese Gabriele"
+      ],
+      "summary": "Self-supervised learning and sensor foundation models mitigate label scarcity in sensor-based Human Activity Recognition (HAR) by learning representations from unlabeled sensor datasets. Recently, Weight-Space Programming (WSP) emerged as an alternative to construct neural networks by translating domain knowledge into numerical weights through a large language model (LLM). In this paper, we investigate whether LLMs can program neural HAR encoders using domain knowledge about inertial sensing and movement. We conduct an investigation across seven neural architectures, six wearable HAR datasets, and five labeled training budgets, evaluating linear probing, nonlinear probing with frozen encoders, and end-to-end fine-tuning. We compare with random initialization, LLM-assisted handcrafted features, self-supervised encoders, and sensor foundation models. With the full validation partition, six of seven programmed encoders outperform matched random initialization under nonlinear probing on each dataset. In an exploratory case study of iSPLInception, with ten labeled training windows per class, WSP improves nonlinear-probe macro-F1 by 26.89 percentage points over random initialization and by 4.21 points over architecture-matched self-supervised pre-training. The programmed encoder also provides an advantageous initialization for fine-tuning under limited labeled training data, despite exhibiting weaker linear accessibility than its self-supervised counterpart. Controlled weight permutation experiments show that the downstream utility of the evaluated programmed encoders depends on the organization of their numerical parameters. These findings demonstrate the feasibility of constructing reusable neural representations without sensor-data pre-training.",
+      "published": "2026-12-17T10:31:10Z",
+      "updated": "2026-12-17T10:31:10Z",
+      "arxiv_id": "2612.28354v1",
+      "abs_url": "http://arxiv.org/abs/2612.28354v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28354v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "视觉-语言模型",
+        "无监督与弱监督",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 8,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "foundation model",
+        "large language model",
+        "LLM",
+        "LoRA",
+        "pre-training",
+        "self-supervised",
+        "self-supervised learning"
+      ],
+      "title_zh": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
+      "summary_zh": "Self-supervised learning and sensor foundation models mitigate label scarcity in sensor-based Human Activity Recognition (HAR) by learning representations from unlabeled sensor datasets. Recently, Weight-Space Programming (WSP) emerged as an alternative to construct neural networks by translating domain knowledge into numerical weights through a large language model (LLM). In this paper, we investigate whether LLMs can program neural HAR encoders using domain knowledge about inertial sensing and movement. We conduct an investigation across seven neural architectures, six wearable HAR datasets, and five labeled training budgets, evaluating linear probing, nonlinear probing with frozen encoders, and end-to-end fine-tuning. We compare with random initialization, LLM-assisted handcrafted features, self-supervised encoders, and sensor foundation models. With the full validation partition, six of seven programmed encoders outperform matched random initialization under nonlinear probing on each dataset. In an exploratory case study of iSPLInception, with ten labeled training windows per class, WSP improves nonlinear-probe macro-F1 by 26.89 percentage points over random initialization and by 4.21 points over architecture-matched self-supervised pre-training. The programmed encoder also provides an advantageous initialization for fine-tuning under limited labeled training data, despite exhibiting weaker linear accessibility than its self-supervised counterpart. Controlled weight permutation experiments show that the downstream utility of the evaluated programmed encoders depends on the organization of their numerical parameters. These findings demonstrate the feasibility of constructing reusable neural representations without sensor-data pre-training."
+    },
+    {
+      "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
+      "authors": [
+        "Soumyajyoti Mohanta",
+        "Sasmit Shashwat",
+        "Shresth Kasyap",
+        "Ayush Bansal",
+        "Tejas Tanmay Singh",
+        "Abhay V. Hegde",
+        "Saba Akram",
+        "Kumari Priya",
+        "Utsav Kumar Nareti",
+        "Bibek Das",
+        "Chandranath Adak"
+      ],
+      "summary": "The competition \"Beyond Visible Spectrum: AI for Agriculture 2026\" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independent solution frameworks, two for Task 1 and one for Task 2. Task 1, \"Automated Multimodal Crop Disease Diagnosis from Multimodal Remote Sensing Imagery,\" involved crop disease recognition from co-registered RGB, multispectral, and hyperspectral UAV imagery. Two of our submitted solutions, represented by the teams 21XA Soumyajyoti Mohanta and IITP_CV_1, achieved 1st and 3rd positions, respectively, on the final Task 1 leaderboard. These solutions explored complementary strategies, including temperature-calibrated multimodal ensemble fusion with physical modeling and optimal transport, and multimodal deep representation learning with hard-voting ensembles. Task 2, \"Boosting Automatic Crop Diseases Classification Using Sentinel Satellite Data and Self-Supervised Learning,\" addressed crop disease classification from multispectral Sentinel satellite imagery. Our third solution, submitted by IITP CV TEAM 9, employed a hierarchical classification framework based on a pretrained Swin Transformer, combining a parent classifier with specialized child classifiers to address fine-grained class confusion, and achieved 10th position on the final Task 2 leaderboard. This report provides a concise overview of the three approaches, their underlying methodologies, and their competition results, highlighting the effectiveness of multimodal fusion, spectral representation learning, ensemble methods, and hierarchical classification for agricultural disease recognition.",
+      "published": "2026-12-17T09:43:18Z",
+      "updated": "2026-12-17T09:43:18Z",
+      "arxiv_id": "2612.28273v1",
+      "abs_url": "http://arxiv.org/abs/2612.28273v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28273v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "无监督与弱监督",
+        "多模态融合",
+        "高光谱/多光谱",
+        "无人机/UAV"
+      ],
+      "topic": "基础模型",
+      "score": 13,
+      "anchor_terms": [
+        "crop",
+        "remote sensing",
+        "satellite image",
+        "satellite imagery",
+        "UAV"
+      ],
+      "matched_terms": [
+        "crop",
+        "hyperspectral",
+        "modal fusion",
+        "multispectral",
+        "remote sensing",
+        "satellite",
+        "satellite image",
+        "satellite imagery",
+        "self-supervised",
+        "self-supervised learning",
+        "Swin Transformer",
+        "transformer"
+      ],
+      "title_zh": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
+      "summary_zh": "The competition \"Beyond Visible Spectrum: AI for Agriculture 2026\" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independent solution frameworks, two for Task 1 and one for Task 2. Task 1, \"Automated Multimodal Crop Disease Diagnosis from Multimodal Remote Sensing Imagery,\" involved crop disease recognition from co-registered RGB, multispectral, and hyperspectral UAV imagery. Two of our submitted solutions, represented by the teams 21XA Soumyajyoti Mohanta and IITP_CV_1, achieved 1st and 3rd positions, respectively, on the final Task 1 leaderboard. These solutions explored complementary strategies, including temperature-calibrated multimodal ensemble fusion with physical modeling and optimal transport, and multimodal deep representation learning with hard-voting ensembles. Task 2, \"Boosting Automatic Crop Diseases Classification Using Sentinel Satellite Data and Self-Supervised Learning,\" addressed crop disease classification from multispectral Sentinel satellite imagery. Our third solution, submitted by IITP CV TEAM 9, employed a hierarchical classification framework based on a pretrained Swin Transformer, combining a parent classifier with specialized child classifiers to address fine-grained class confusion, and achieved 10th position on the final Task 2 leaderboard. This report provides a concise overview of the three approaches, their underlying methodologies, and their competition results, highlighting the effectiveness of multimodal fusion, spectral representation learning, ensemble methods, and hierarchical classification for agricultural disease recognition."
+    },
+    {
+      "title": "SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps",
+      "authors": [
+        "Jingfeng Wang",
+        "Ganchao Liu",
+        "Zikang Yang",
+        "Cheng Bi",
+        "Dandan Ma"
+      ],
+      "summary": "Joint urban reconstruction from aerial images and satellite maps requires surface geometry and consistent placement in a common metric frame. Ground alignment in terrain-corrected maps leaves height-dependent building displacement, complicating association across imaging geometries. We present SkyVGGT and its paired benchmark, AeroSat3D. Building on Sat3D satellite observations and labels, we register separately acquired rendered aerial views, their cameras and surfaces at 1,838 locations in four cities. SkyVGGT adapts early features separately to each modality, shares later geometric reasoning, and connects perspective aerial geometry to a height-displacement satellite surface through a fitted bridge. Satellite ground sampling distance supplies physical scale. We evaluate shape, placement and metric accuracy with 1/2/4/6 aerial views on the Seattle test set. Across 881 real satellite observations with two aerial inputs, SkyVGGT reduces satellite-shape and common metric errors by 58.7% and 26.9% relative to direct point-cloud regression with the same backbone and training budget. Common metric error is 22.1% lower than independent expert reconstruction followed by predicted-correspondence registration. View-count, real-observation and controlled-projection studies characterize how cross-modal benefits depend on input evidence and visible surfaces. We will soon make the SkyVGGT inference code, model weights, and AeroSat3D dataset publicly available.",
+      "published": "2026-12-17T08:41:12Z",
+      "updated": "2026-12-17T08:41:12Z",
+      "arxiv_id": "2612.28188v1",
+      "abs_url": "http://arxiv.org/abs/2612.28188v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28188v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "多模态融合",
+        "LiDAR/点云",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "多模态融合",
+      "score": 7,
+      "anchor_terms": [
+        "3D reconstruction",
+        "aerial image",
+        "aerial images"
+      ],
+      "matched_terms": [
+        "3D reconstruction",
+        "aerial",
+        "aerial image",
+        "aerial images",
+        "satellite"
+      ],
+      "title_zh": "SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps",
+      "summary_zh": "Joint urban reconstruction from aerial images and satellite maps requires surface geometry and consistent placement in a common metric frame. Ground alignment in terrain-corrected maps leaves height-dependent building displacement, complicating association across imaging geometries. We present SkyVGGT and its paired benchmark, AeroSat3D. Building on Sat3D satellite observations and labels, we register separately acquired rendered aerial views, their cameras and surfaces at 1,838 locations in four cities. SkyVGGT adapts early features separately to each modality, shares later geometric reasoning, and connects perspective aerial geometry to a height-displacement satellite surface through a fitted bridge. Satellite ground sampling distance supplies physical scale. We evaluate shape, placement and metric accuracy with 1/2/4/6 aerial views on the Seattle test set. Across 881 real satellite observations with two aerial inputs, SkyVGGT reduces satellite-shape and common metric errors by 58.7% and 26.9% relative to direct point-cloud regression with the same backbone and training budget. Common metric error is 22.1% lower than independent expert reconstruction followed by predicted-correspondence registration. View-count, real-observation and controlled-projection studies characterize how cross-modal benefits depend on input evidence and visible surfaces. We will soon make the SkyVGGT inference code, model weights, and AeroSat3D dataset publicly available."
+    },
+    {
+      "title": "Evaluating Semantic Reliability of Text-to-Image Diffusion Models via Compact Adversarial Triggers",
+      "authors": [
+        "Roie Kazoom",
+        "Ofer Hadar"
+      ],
+      "summary": "Text-to-image diffusion models can generate visually convincing images while failing to preserve the semantic intent of their prompts. We study how robust this semantic alignment is to extremely short textual perturbations. We introduce a training-free black-box framework that discovers compact prompt triggers through a tree-structured search over the text-conditioning space. Instead of accessing gradients, model weights, or relying on long adversarial instructions, the method expands candidate strings and retains those that induce the strongest semantic deviation in generated images. The resulting triggers are short and often human-uninterpretable, yet can substantially disrupt prompt-image consistency while leaving the original prompt unchanged. We evaluate these failures using vision-language alignment, image-classification feedback, cross-model transfer, and independent external evaluators. Our results show that compact discrete perturbations can expose strong semantic fragility in text-to-image generation, motivating evaluation protocols that consider not only perceptual quality and natural prompt variation, but also the robustness of semantic prompt adherence.",
+      "published": "2026-12-17T07:30:25Z",
+      "updated": "2026-12-17T07:30:25Z",
+      "arxiv_id": "2612.28092v1",
+      "abs_url": "http://arxiv.org/abs/2612.28092v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28092v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "视觉-语言模型",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 5,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "diffusion model",
+        "image generation",
+        "robust"
+      ],
+      "title_zh": "Evaluating Semantic Reliability of Text-to-Image Diffusion Models via Compact Adversarial Triggers",
+      "summary_zh": "Text-to-image diffusion models can generate visually convincing images while failing to preserve the semantic intent of their prompts. We study how robust this semantic alignment is to extremely short textual perturbations. We introduce a training-free black-box framework that discovers compact prompt triggers through a tree-structured search over the text-conditioning space. Instead of accessing gradients, model weights, or relying on long adversarial instructions, the method expands candidate strings and retains those that induce the strongest semantic deviation in generated images. The resulting triggers are short and often human-uninterpretable, yet can substantially disrupt prompt-image consistency while leaving the original prompt unchanged. We evaluate these failures using vision-language alignment, image-classification feedback, cross-model transfer, and independent external evaluators. Our results show that compact discrete perturbations can expose strong semantic fragility in text-to-image generation, motivating evaluation protocols that consider not only perceptual quality and natural prompt variation, but also the robustness of semantic prompt adherence."
+    },
+    {
+      "title": "Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection",
+      "authors": [
+        "Wuzhou Quan",
+        "Fulong Cai",
+        "Liqun Cao",
+        "Wen Guo",
+        "Mingqiang Wei"
+      ],
+      "summary": "Event-based tiny object detection is challenged by sparse, intermittent target responses amid overwhelming background activity. Existing methods incorporate motion and structural relationships into learned representations or training objectives, but final recognition typically relies on predicted classification scores. Weak target events may consequently remain undetected despite their compatibility with coherent target trajectories. We present TraCE (Trajectory-Centric Evidence Modeling), which addresses this ambiguity by making trajectory geometry an explicit part of event assignment. Its key principle is to separate the events that define a trajectory from those that may be assigned to it. Motion-Constrained History Retrieval (MCHR) uses motion-guided backtracing to retrieve historical features and aggregates them chronologically to enhance current event representations. A history-enhanced head proposes recovery candidates, while only events on which it confidently agrees with a reference head serve as trajectory anchors. Trajectory-Constrained Decoding (TCD) links these anchors into local trajectories, assigns geometrically consistent candidates to them, and suppresses spurious fragments through spatiotemporal filtering. Candidates can thus enter the final detection without shaping the trajectories that admit them. On EV-UAV, TraCE achieves 89.61% IoU, exceeding the best competing method by 10.59 percentage points. When trained on EV-UAV's original test set (24 sequences) and evaluated on its original training set (99 sequences), TraCE achieves 77.86% IoU, outperforming the next-best method by 21.87 percentage points. These results suggest that event-based tiny object detection benefits from our trajectory-centric formulation. Code will be released.",
+      "published": "2026-12-17T07:24:34Z",
+      "updated": "2026-12-17T07:24:34Z",
+      "arxiv_id": "2612.28083v1",
+      "abs_url": "http://arxiv.org/abs/2612.28083v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28083v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "无人机/UAV"
+      ],
+      "topic": "目标检测",
+      "score": 4,
+      "anchor_terms": [
+        "object detection",
+        "UAV"
+      ],
+      "matched_terms": [
+        "object detection",
+        "UAV"
+      ],
+      "title_zh": "Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection",
+      "summary_zh": "Event-based tiny object detection is challenged by sparse, intermittent target responses amid overwhelming background activity. Existing methods incorporate motion and structural relationships into learned representations or training objectives, but final recognition typically relies on predicted classification scores. Weak target events may consequently remain undetected despite their compatibility with coherent target trajectories. We present TraCE (Trajectory-Centric Evidence Modeling), which addresses this ambiguity by making trajectory geometry an explicit part of event assignment. Its key principle is to separate the events that define a trajectory from those that may be assigned to it. Motion-Constrained History Retrieval (MCHR) uses motion-guided backtracing to retrieve historical features and aggregates them chronologically to enhance current event representations. A history-enhanced head proposes recovery candidates, while only events on which it confidently agrees with a reference head serve as trajectory anchors. Trajectory-Constrained Decoding (TCD) links these anchors into local trajectories, assigns geometrically consistent candidates to them, and suppresses spurious fragments through spatiotemporal filtering. Candidates can thus enter the final detection without shaping the trajectories that admit them. On EV-UAV, TraCE achieves 89.61% IoU, exceeding the best competing method by 10.59 percentage points. When trained on EV-UAV's original test set (24 sequences) and evaluated on its original training set (99 sequences), TraCE achieves 77.86% IoU, outperforming the next-best method by 21.87 percentage points. These results suggest that event-based tiny object detection benefits from our trajectory-centric formulation. Code will be released."
+    },
+    {
+      "title": "TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes",
+      "authors": [
+        "Shuo Jin",
+        "Hao Zhu",
+        "Siyue Yu",
+        "Yi Dong",
+        "Meiqin Liu",
+        "Chao Yao",
+        "Jimin Xiao"
+      ],
+      "summary": "Open-vocabulary domain generalization in semantic segmentation (OVDG-SS) aims to segment objects under unseen categories and domains. Previous methods primarily address domain shifts by optimizing visual representations, either through source-domain training or training-free refinement. However, as visual representations become increasingly reliable, little attention is paid to whether text guidance remains reliable for image-text alignment under domain shifts. In this work, we address OVDG-SS from the perspective of text guidance in a training-free manner. Building on frozen dino.txt, which provides reliable visual representations, our analysis reveals that the static text template is a key bottleneck for image-text dense alignment under various domain shifts. To address this issue, we propose a simple yet effective Template Evolution-and-Allocation (TEA) framework. TEA first uses a large language model (LLM) to generate diverse candidate text templates, and then performs anchor-gated selection to construct a compact evolved template pool without annotated supervision. To further adapt the evolved templates to diverse visual representations under domain shifts, TEA introduces an adaptive-weighted allocation strategy, which dynamically reweights templates according to patch-template relations to reduce cross-modal mismatch. Extensive experiments across various benchmarks show that TEA substantially enhances image-text alignment, outperforming the training-free state-of-the-art (SOTA) method by 5.4% mIoU.",
+      "published": "2026-12-17T06:40:16Z",
+      "updated": "2026-12-17T06:40:16Z",
+      "arxiv_id": "2612.28023v1",
+      "abs_url": "http://arxiv.org/abs/2612.28023v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28023v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Accepted by AAAI2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "开放词汇与开放集",
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "多模态融合",
+        "城市与基础设施",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 9,
+      "anchor_terms": [
+        "open-vocabulary",
+        "semantic segmentation"
+      ],
+      "matched_terms": [
+        "domain generalization",
+        "large language model",
+        "LLM",
+        "open-vocabulary",
+        "semantic segmentation"
+      ],
+      "title_zh": "TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes",
+      "summary_zh": "Open-vocabulary domain generalization in semantic segmentation (OVDG-SS) aims to segment objects under unseen categories and domains. Previous methods primarily address domain shifts by optimizing visual representations, either through source-domain training or training-free refinement. However, as visual representations become increasingly reliable, little attention is paid to whether text guidance remains reliable for image-text alignment under domain shifts. In this work, we address OVDG-SS from the perspective of text guidance in a training-free manner. Building on frozen dino.txt, which provides reliable visual representations, our analysis reveals that the static text template is a key bottleneck for image-text dense alignment under various domain shifts. To address this issue, we propose a simple yet effective Template Evolution-and-Allocation (TEA) framework. TEA first uses a large language model (LLM) to generate diverse candidate text templates, and then performs anchor-gated selection to construct a compact evolved template pool without annotated supervision. To further adapt the evolved templates to diverse visual representations under domain shifts, TEA introduces an adaptive-weighted allocation strategy, which dynamically reweights templates according to patch-template relations to reduce cross-modal mismatch. Extensive experiments across various benchmarks show that TEA substantially enhances image-text alignment, outperforming the training-free state-of-the-art (SOTA) method by 5.4% mIoU."
+    },
+    {
+      "title": "Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection",
+      "authors": [
+        "Huaijie Wang",
+        "De Cheng",
+        "Lingfeng He",
+        "Zhipeng Xu",
+        "Jie Li",
+        "Nannan Wang",
+        "Xinbo Gao"
+      ],
+      "summary": "Incremental Vision-Language Object Detection (IVLOD) requires adapting a pre-trained open-vocabulary detector to sequential downstream tasks without accessing historical data, while learning new objects, mitigating catastrophic forgetting, and preserving inherited zero-shot generalization. Existing IVLOD methods mainly rely on parameter-efficient adaptation or modular updates, but largely overlook the discrete query selection process in GroundingDINO, which determines which visual tokens are forwarded to the decoder and supervised during training. Before current-task adaptation, the pre-update query policy is expected to retain more previous-task information, while directly optimizing deterministic Top-$N_q$ queries on current-task data may shift the query distribution toward the new task and cause forgetting. Inspired by the local KL-proximal property of on-policy reinforcement learning, we propose \\textbf{A}dvantage-guided \\textbf{Q}uery \\textbf{P}olicy \\textbf{O}ptimization (\\textbf{AQPO}), a plug-in training strategy that reformulates query selection as an on-policy discrete optimization problem. AQPO samples multiple query subsets from the detector-induced query policy with sequential probability decay, evaluates each subset by Hungarian-matched detection quality, and updates the query policy using group-relative advantages. This process can be interpreted as a soft local KL-proximal reweighting from the pre-update policy to the post-update policy, encouraging the adapted query policy to stay close to the original one and thereby helping preserve previous-task information to reduce forgetting. Meanwhile, advantage-guided reweighting reinforces detection-beneficial query subsets, largely maintaining current-task adaptation. Extensive experiments on multiple GroundingDINO-based IVLOD baselines demonstrate that AQPO improves overall performance.",
+      "published": "2026-12-17T06:11:48Z",
+      "updated": "2026-12-17T06:11:48Z",
+      "arxiv_id": "2612.27992v1",
+      "abs_url": "http://arxiv.org/abs/2612.27992v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27992v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "开放词汇与开放集",
+        "基础模型",
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "高效微调与轻量化"
+      ],
+      "topic": "目标检测",
+      "score": 7,
+      "anchor_terms": [
+        "object detection",
+        "open-vocabulary"
+      ],
+      "matched_terms": [
+        "catastrophic forgetting",
+        "object detection",
+        "open-vocabulary",
+        "zero-shot"
+      ],
+      "title_zh": "Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection",
+      "summary_zh": "Incremental Vision-Language Object Detection (IVLOD) requires adapting a pre-trained open-vocabulary detector to sequential downstream tasks without accessing historical data, while learning new objects, mitigating catastrophic forgetting, and preserving inherited zero-shot generalization. Existing IVLOD methods mainly rely on parameter-efficient adaptation or modular updates, but largely overlook the discrete query selection process in GroundingDINO, which determines which visual tokens are forwarded to the decoder and supervised during training. Before current-task adaptation, the pre-update query policy is expected to retain more previous-task information, while directly optimizing deterministic Top-$N_q$ queries on current-task data may shift the query distribution toward the new task and cause forgetting. Inspired by the local KL-proximal property of on-policy reinforcement learning, we propose \\textbf{A}dvantage-guided \\textbf{Q}uery \\textbf{P}olicy \\textbf{O}ptimization (\\textbf{AQPO}), a plug-in training strategy that reformulates query selection as an on-policy discrete optimization problem. AQPO samples multiple query subsets from the detector-induced query policy with sequential probability decay, evaluates each subset by Hungarian-matched detection quality, and updates the query policy using group-relative advantages. This process can be interpreted as a soft local KL-proximal reweighting from the pre-update policy to the post-update policy, encouraging the adapted query policy to stay close to the original one and thereby helping preserve previous-task information to reduce forgetting. Meanwhile, advantage-guided reweighting reinforces detection-beneficial query subsets, largely maintaining current-task adaptation. Extensive experiments on multiple GroundingDINO-based IVLOD baselines demonstrate that AQPO improves overall performance."
+    },
+    {
+      "title": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
+      "authors": [
+        "Yunan Liu",
+        "Yueming Hu",
+        "Man Wu",
+        "Chen Li",
+        "Hao Yang",
+        "Lu Wang"
+      ],
+      "summary": "Continuous super-resolution reconstructs a remote sensing image on a user-selected grid, where narrow gaps and repeated boundaries may occupy only a few pixels in the observation. A latent diffusion model can generate plausible detail at these scales, but the interpolated input provides little guidance about where individual edges should fall. We propose high-frequency prior-guided latent diffusion (HFPLD), which uses one learned detail prior to guide both latent generation and image reconstruction. A neural operator first predicts an image on the target grid from the low-resolution observation, and a lightweight adapter encodes this prediction to condition four reverse diffusion steps. The reconstruction branch receives the same prior on the input grid and combines its features with the decoded latent at the requested scale. Trained on AID and applied directly to DOTA and DIOR, HFPLD achieves the lowest learned perceptual image patch similarity (LPIPS) in all 24 dataset and scale combinations and the lowest Fréchet inception distance (FID) in 20 among the continuous methods evaluated. At eightfold magnification on AID, it reduces FID from 69.08 to 52.25 and LPIPS from 0.408 to 0.359 relative to the latent diffusion baseline LDCSR.",
+      "published": "2026-12-17T05:50:34Z",
+      "updated": "2026-12-17T05:50:34Z",
+      "arxiv_id": "2612.27968v1",
+      "abs_url": "http://arxiv.org/abs/2612.27968v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27968v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "场景分类",
+        "图像生成与重建",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "目标检测",
+      "score": 16,
+      "anchor_terms": [
+        "diffusion model",
+        "remote sensing",
+        "super-resolution"
+      ],
+      "matched_terms": [
+        "adapter",
+        "AID",
+        "diffusion model",
+        "DIOR",
+        "DOTA",
+        "remote sensing",
+        "remote sensing super-resolution",
+        "super-resolution"
+      ],
+      "title_zh": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
+      "summary_zh": "Continuous super-resolution reconstructs a remote sensing image on a user-selected grid, where narrow gaps and repeated boundaries may occupy only a few pixels in the observation. A latent diffusion model can generate plausible detail at these scales, but the interpolated input provides little guidance about where individual edges should fall. We propose high-frequency prior-guided latent diffusion (HFPLD), which uses one learned detail prior to guide both latent generation and image reconstruction. A neural operator first predicts an image on the target grid from the low-resolution observation, and a lightweight adapter encodes this prediction to condition four reverse diffusion steps. The reconstruction branch receives the same prior on the input grid and combines its features with the decoded latent at the requested scale. Trained on AID and applied directly to DOTA and DIOR, HFPLD achieves the lowest learned perceptual image patch similarity (LPIPS) in all 24 dataset and scale combinations and the lowest Fréchet inception distance (FID) in 20 among the continuous methods evaluated. At eightfold magnification on AID, it reduces FID from 69.08 to 52.25 and LPIPS from 0.408 to 0.359 relative to the latent diffusion baseline LDCSR."
+    },
+    {
+      "title": "Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting",
+      "authors": [
+        "Zhimin Mei",
+        "Gezheng Xu",
+        "Mohammad Hossein Moslemi",
+        "Ruiyi Fang",
+        "Nima Hosseini Dashtbayaz",
+        "Ziyan Wang",
+        "Jincheng Zhou",
+        "Haolin Jiang",
+        "Song Tang",
+        "Charles Ling",
+        "Boyu Wang"
+      ],
+      "summary": "Source-free domain adaptation (SFDA) adapts a pre-trained source model to an unlabeled target domain without access to source data. However, existing SFDA studies have predominantly focused on classification tasks, leaving time series forecasting (TSF), a fundamentally different problem with continuous outputs and complex temporal dependencies, largely unexplored. In this work, we identify unique characteristics and key challenges of SFDA in TSF: 1) forecasting labels correspond to future temporal segments of the same underlying signal, enabling us to split target input and construct a self-supervised learning task, thereby training an accurate short-term forecasting model to provide high-quality pseudo-labels; 2) however, such supervision remains inherently local rather than global for long-horizon source model adaptation. To fill this gap, we propose the notion of Spectral Energy Allocation (SEA) pattern, defined over a short-long signal pair. The SEA pattern provides a structured correspondence that bridges signals across different temporal horizons, enabling reliable short-horizon pseudo-labels to guide long-horizon adaptation. Extensive experiments demonstrate that our method substantially outperforms baselines across different forecasting backbones.",
+      "published": "2026-12-17T05:43:51Z",
+      "updated": "2026-12-17T05:43:51Z",
+      "arxiv_id": "2612.27960v1",
+      "abs_url": "http://arxiv.org/abs/2612.27960v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27960v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "comment": "NeurIPS 2026 (Oral)",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "小样本与域泛化",
+        "无监督与弱监督",
+        "高光谱/多光谱",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 6,
+      "anchor_terms": [
+        "source-free"
+      ],
+      "matched_terms": [
+        "domain adaptation",
+        "self-supervised",
+        "self-supervised learning",
+        "source-free",
+        "source-free domain adaptation"
+      ],
+      "title_zh": "Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting",
+      "summary_zh": "Source-free domain adaptation (SFDA) adapts a pre-trained source model to an unlabeled target domain without access to source data. However, existing SFDA studies have predominantly focused on classification tasks, leaving time series forecasting (TSF), a fundamentally different problem with continuous outputs and complex temporal dependencies, largely unexplored. In this work, we identify unique characteristics and key challenges of SFDA in TSF: 1) forecasting labels correspond to future temporal segments of the same underlying signal, enabling us to split target input and construct a self-supervised learning task, thereby training an accurate short-term forecasting model to provide high-quality pseudo-labels; 2) however, such supervision remains inherently local rather than global for long-horizon source model adaptation. To fill this gap, we propose the notion of Spectral Energy Allocation (SEA) pattern, defined over a short-long signal pair. The SEA pattern provides a structured correspondence that bridges signals across different temporal horizons, enabling reliable short-horizon pseudo-labels to guide long-horizon adaptation. Extensive experiments demonstrate that our method substantially outperforms baselines across different forecasting backbones."
+    },
+    {
+      "title": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models",
+      "authors": [
+        "Jinghong Xu",
+        "Shengdong Du",
+        "Xiuwen Yi",
+        "Jie Hu",
+        "Yan Yang",
+        "Junbo Zhang",
+        "Tianrui Li",
+        "Yu Zheng"
+      ],
+      "summary": "In urban computing, recent spatio-temporal foundation models (STFMs) have demonstrated strong transferability and forecasting capabilities in both zero-shot and few-shot settings. However, these models typically require large-scale spatio-temporal pre-training and substantial computational resources. Moreover, spatial dependencies are often highly domain-specific, making it difficult for a pre-trained spatio-temporal backbone to generalize across heterogeneous spatial structures. To address these limitations, we propose Graft, a framework that integrates lightweight graph adaptation into frozen time-series foundation models (TSFMs), extending them to downstream spatio-temporal forecasting without modifying the foundation backbone. Specifically, Graft extracts latent forecast tokens from the frozen TSFM while constructing temporally aligned relational graph tokens from historical observations, node attributes, and target-domain graph structures. The graph tokens are projected into the forecast-token space and adaptively integrated with the forecast tokens through gated temporal-graph fusion. We further develop a causal-mediated graph adapter (CMGA) that models hierarchical graph dependencies and dynamically injects graph-structured corrections into the temporal representations. Experiments on seven spatio-temporal forecasting benchmarks show that Graft achieves competitive few-shot forecasting performance, while substantially reducing GPU memory consumption compared with full TSFM fine-tuning. Additional experiments on multivariate time-series anomaly detection further demonstrate the applicability of the proposed graph adaptation design to inter-variable dependency graphs.",
+      "published": "2026-12-17T03:43:03Z",
+      "updated": "2026-12-17T03:43:03Z",
+      "arxiv_id": "2612.27840v1",
+      "abs_url": "http://arxiv.org/abs/2612.27840v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27840v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "时间序列与视频",
+        "基础模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "时间序列与视频",
+      "score": 9,
+      "anchor_terms": [
+        "temporal"
+      ],
+      "matched_terms": [
+        "adapter",
+        "anomaly detection",
+        "fine-tuning",
+        "foundation model",
+        "pre-training",
+        "temporal",
+        "time-series",
+        "zero-shot"
+      ],
+      "title_zh": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models",
+      "summary_zh": "In urban computing, recent spatio-temporal foundation models (STFMs) have demonstrated strong transferability and forecasting capabilities in both zero-shot and few-shot settings. However, these models typically require large-scale spatio-temporal pre-training and substantial computational resources. Moreover, spatial dependencies are often highly domain-specific, making it difficult for a pre-trained spatio-temporal backbone to generalize across heterogeneous spatial structures. To address these limitations, we propose Graft, a framework that integrates lightweight graph adaptation into frozen time-series foundation models (TSFMs), extending them to downstream spatio-temporal forecasting without modifying the foundation backbone. Specifically, Graft extracts latent forecast tokens from the frozen TSFM while constructing temporally aligned relational graph tokens from historical observations, node attributes, and target-domain graph structures. The graph tokens are projected into the forecast-token space and adaptively integrated with the forecast tokens through gated temporal-graph fusion. We further develop a causal-mediated graph adapter (CMGA) that models hierarchical graph dependencies and dynamically injects graph-structured corrections into the temporal representations. Experiments on seven spatio-temporal forecasting benchmarks show that Graft achieves competitive few-shot forecasting performance, while substantially reducing GPU memory consumption compared with full TSFM fine-tuning. Additional experiments on multivariate time-series anomaly detection further demonstrate the applicability of the proposed graph adaptation design to inter-variable dependency graphs."
+    },
+    {
+      "title": "Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval",
+      "authors": [
+        "Shubhanshu Mishra",
+        "Sourabh Kulkarni",
+        "Wenhan Gao",
+        "Wenjun Zhao",
+        "Alvin Chen",
+        "Jiarui Feng",
+        "Xiyuan Wang",
+        "Wenyu Wang",
+        "Luoshu Wang",
+        "Yao Wu",
+        "Zheng Wu",
+        "Nazanin Khosravani",
+        "Li Yu",
+        "Ke Pan",
+        "Haomin Yu",
+        "Chenglin Wei",
+        "Tao Jia",
+        "Dongqi Fu",
+        "Jerry Fu",
+        "Sri Reddy",
+        "Hong Li"
+      ],
+      "summary": "Large language models (LLMs) can be adapted to recommendation by fine-tuning directly on user interaction histories (UIHs), yet UIH serialization is usually treated as incidental. On Feed Recommendations, keeping the model, semantic IDs (SIDs), and training recipe fixed and changing only the UIH format lifts exact Recall@400 by up to 69.6% on photo and 32.7% on video posts. Five takeaways emerge: recency tokens help; media type is the largest single improvement; tagging every action gives the best semantic recall at slightly lower exact video recall; removing apparently weak events hurts; and longer or broader histories add little. In a matched comparison, supervising only new interactions further improves exact Recall@400 by 34.3%. These results motivate a structure-before-scale hypothesis: fix what the model sees before scaling what it sees.",
+      "published": "2026-12-16T23:27:33Z",
+      "updated": "2026-12-16T23:27:33Z",
+      "arxiv_id": "2612.27648v1",
+      "abs_url": "http://arxiv.org/abs/2612.27648v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27648v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "视觉-语言模型",
+        "高效微调与轻量化"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 6,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "large language model",
+        "LLM",
+        "LoRA"
+      ],
+      "title_zh": "Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval",
+      "summary_zh": "Large language models (LLMs) can be adapted to recommendation by fine-tuning directly on user interaction histories (UIHs), yet UIH serialization is usually treated as incidental. On Feed Recommendations, keeping the model, semantic IDs (SIDs), and training recipe fixed and changing only the UIH format lifts exact Recall@400 by up to 69.6% on photo and 32.7% on video posts. Five takeaways emerge: recency tokens help; media type is the largest single improvement; tagging every action gives the best semantic recall at slightly lower exact video recall; removing apparently weak events hurts; and longer or broader histories add little. In a matched comparison, supervising only new interactions further improves exact Recall@400 by 34.3%. These results motivate a structure-before-scale hypothesis: fix what the model sees before scaling what it sees."
+    },
+    {
+      "title": "Training-Free Label Ranking with Tabular Foundation Models",
+      "authors": [
+        "Goran Oreški"
+      ],
+      "summary": "Label ranking predicts, for each instance, a ranking of a fixed set of labels. Its methods have been refined for more than fifteen years on a standard benchmark, from pairwise decomposition and instance-based learning to forests, boosting and ensembles of distance-based trees. We show that a tabular foundation model, TabPFN, used without any training or tuning as the base learner of the two classic reductions, pairwise comparison and label-wise regression, ranks ahead of these methods. Compared with the published results under their own protocol, it achieves the best average rank in all four Friedman tests of our study, with complete training rankings and with 30% and 60% of the training labels removed, and it is significantly better than every method reported on all 21 datasets of the benchmark. In the same reduction, its advantage over gradient boosting grows as supervision becomes sparser, from 0.026 in Kendall's tau with complete rankings to 0.048 with 60% of the labels removed, and with a tenth of the training rows its lead is about twice as large as with all of them. The advantage holds against gradient boosting tuned on the training rows, and a second foundation model, TabICLv2, performs on par with TabPFN. TabPFN's pairwise probabilities have the lowest Brier score, and additions specific to label ranking, such as pooling all comparisons in one model, completing incomplete rankings or fine-tuning on the task, add little to its in-context learning. We release the code and a table of published results checked against the original papers.",
+      "published": "2026-12-16T20:32:38Z",
+      "updated": "2026-12-16T20:32:38Z",
+      "arxiv_id": "2612.27505v1",
+      "abs_url": "http://arxiv.org/abs/2612.27505v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27505v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "14 pages, 7 tables, 1 figure",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "视觉-语言模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 4,
+      "anchor_terms": [
+        "in-context learning"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "foundation model",
+        "in-context learning"
+      ],
+      "title_zh": "Training-Free Label Ranking with Tabular Foundation Models",
+      "summary_zh": "Label ranking predicts, for each instance, a ranking of a fixed set of labels. Its methods have been refined for more than fifteen years on a standard benchmark, from pairwise decomposition and instance-based learning to forests, boosting and ensembles of distance-based trees. We show that a tabular foundation model, TabPFN, used without any training or tuning as the base learner of the two classic reductions, pairwise comparison and label-wise regression, ranks ahead of these methods. Compared with the published results under their own protocol, it achieves the best average rank in all four Friedman tests of our study, with complete training rankings and with 30% and 60% of the training labels removed, and it is significantly better than every method reported on all 21 datasets of the benchmark. In the same reduction, its advantage over gradient boosting grows as supervision becomes sparser, from 0.026 in Kendall's tau with complete rankings to 0.048 with 60% of the labels removed, and with a tenth of the training rows its lead is about twice as large as with all of them. The advantage holds against gradient boosting tuned on the training rows, and a second foundation model, TabICLv2, performs on par with TabPFN. TabPFN's pairwise probabilities have the lowest Brier score, and additions specific to label ranking, such as pooling all comparisons in one model, completing incomplete rankings or fine-tuning on the task, add little to its in-context learning. We release the code and a table of published results checked against the original papers."
+    },
+    {
+      "title": "Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR",
+      "authors": [
+        "Artem Siryk",
+        "Roman Pflugfelder",
+        "Andraz Frelih",
+        "Daniel Cremers",
+        "Florian Holzapfel"
+      ],
+      "summary": "The ability to track rapidly moving drones in real time using Long-Wave Infrared (LWIR) videos is crucial for civil and military applications. Unfortunately, the behavior of current algorithms on tiny, rapidly moving targets in thermal video has rarely been studied on embedded hardware. This work therefore evaluates 16 trackers, from correlation filters to Siamese networks and a Transformer. Due to the scarcity of representative LWIR drone footage at the time of writing, this work in a first step varies target size and, separately, simulates rapid motion by temporal sub-sampling on two custom LWIR videos. The evaluation uses OpenVOT, our public fork of the VOT toolkit, with a corrected expected average overlap, crash recovery and failure-rate heatmaps. To test the real-time (60 FPS) requirement, speed was measured on an NVIDIA Jetson Orin NX at 15W and 25W. As a first result, at the original frame rate the deep learning trackers lose the target at most once on our videos, whereas KCF, MOSSE and ASMS are re-initialized 20 to 65 times per sequence, and CSRT, MIL and Boosting crash when started on drones below a 6-pixel diagonal; from a 12-pixel diagonal, every tracker can report a box that fits the target. At 25W, NanoTrack is the only deep learning tracker above 60 FPS (65 FPS), but it follows the target only up to a sub-sampling rate of 12, whereas the correlation filters lose it at rates of 2 to 6. Of the deep learning trackers, only SiamRPN++, at 45 FPS, shows no track loss up to the highest rate tested, 15. We repeat the evaluation on four public thermal anti-UAV benchmarks (1,147 sequences, 687 distinct), where, without sub-sampling, the Siamese trackers lose the target about ten times as often above 0.8 diagonals of motion per frame as at 0.4 to 0.8. Rapid motion therefore remains the main open problem.",
+      "published": "2026-12-16T17:58:01Z",
+      "updated": "2026-12-16T17:58:01Z",
+      "arxiv_id": "2612.27072v1",
+      "abs_url": "http://arxiv.org/abs/2612.27072v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27072v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "无人机/UAV",
+      "score": 5,
+      "anchor_terms": [
+        "drone",
+        "UAV"
+      ],
+      "matched_terms": [
+        "drone",
+        "transformer",
+        "UAV"
+      ],
+      "title_zh": "Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR",
+      "summary_zh": "The ability to track rapidly moving drones in real time using Long-Wave Infrared (LWIR) videos is crucial for civil and military applications. Unfortunately, the behavior of current algorithms on tiny, rapidly moving targets in thermal video has rarely been studied on embedded hardware. This work therefore evaluates 16 trackers, from correlation filters to Siamese networks and a Transformer. Due to the scarcity of representative LWIR drone footage at the time of writing, this work in a first step varies target size and, separately, simulates rapid motion by temporal sub-sampling on two custom LWIR videos. The evaluation uses OpenVOT, our public fork of the VOT toolkit, with a corrected expected average overlap, crash recovery and failure-rate heatmaps. To test the real-time (60 FPS) requirement, speed was measured on an NVIDIA Jetson Orin NX at 15W and 25W. As a first result, at the original frame rate the deep learning trackers lose the target at most once on our videos, whereas KCF, MOSSE and ASMS are re-initialized 20 to 65 times per sequence, and CSRT, MIL and Boosting crash when started on drones below a 6-pixel diagonal; from a 12-pixel diagonal, every tracker can report a box that fits the target. At 25W, NanoTrack is the only deep learning tracker above 60 FPS (65 FPS), but it follows the target only up to a sub-sampling rate of 12, whereas the correlation filters lose it at rates of 2 to 6. Of the deep learning trackers, only SiamRPN++, at 45 FPS, shows no track loss up to the highest rate tested, 15. We repeat the evaluation on four public thermal anti-UAV benchmarks (1,147 sequences, 687 distinct), where, without sub-sampling, the Siamese trackers lose the target about ten times as often above 0.8 diagonals of motion per frame as at 0.4 to 0.8. Rapid motion therefore remains the main open problem."
+    },
+    {
+      "title": "Sampling Rate Scaling in Automatic Modulation Classification",
+      "authors": [
+        "Andr{é}a Joly",
+        "Ana Luiza Girio Berlingieri",
+        "Leonardo S. Cardoso"
+      ],
+      "summary": "Receiver oversampling increases the number of \\ac{IQ} samples within a fixed observation interval. We compare a Transformer and a bidirectional Mamba for \\ac{AMC} using paired \\ac{OTA} recordings collected over four days. At sampling rates from 0.5 to 20~MS/s, Mamba achieves 56.9--58.4\\% test accuracy, while Transformer accuracy ranges from 46.0\\% to 53.7\\%. Inference benchmarks cover sequence lengths from 250 to 10,000 tokens. The Transformer is faster on shorter sequences, while Mamba is faster at 10,000 tokens. Higher sampling rate shows no systematic accuracy gain, while inference latency depends on the architecture and sequence length.",
+      "published": "2026-12-16T17:45:19Z",
+      "updated": "2026-12-16T17:45:19Z",
+      "arxiv_id": "2612.27042v1",
+      "abs_url": "http://arxiv.org/abs/2612.27042v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27042v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.NI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 2,
+      "anchor_terms": [
+        "Mamba"
+      ],
+      "matched_terms": [
+        "Mamba",
+        "transformer"
+      ],
+      "title_zh": "Sampling Rate Scaling in Automatic Modulation Classification",
+      "summary_zh": "Receiver oversampling increases the number of \\ac{IQ} samples within a fixed observation interval. We compare a Transformer and a bidirectional Mamba for \\ac{AMC} using paired \\ac{OTA} recordings collected over four days. At sampling rates from 0.5 to 20~MS/s, Mamba achieves 56.9--58.4\\% test accuracy, while Transformer accuracy ranges from 46.0\\% to 53.7\\%. Inference benchmarks cover sequence lengths from 250 to 10,000 tokens. The Transformer is faster on shorter sequences, while Mamba is faster at 10,000 tokens. Higher sampling rate shows no systematic accuracy gain, while inference latency depends on the architecture and sequence length."
+    }
+  ]
+}
