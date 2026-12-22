@@ -1,0 +1,1196 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T08:14:28.331786+00:00",
+  "timezone": "Asia/Shanghai",
+  "source": "arXiv",
+  "source_url": "https://arxiv.org/",
+  "query": "(cat:cs.CV OR cat:eess.IV OR cat:cs.AI OR cat:cs.LG OR cat:cs.MM OR cat:stat.ML)",
+  "total_fetched": 700,
+  "total_matched": 29,
+  "papers": [
+    {
+      "title": "Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis",
+      "authors": [
+        "Liangyu Yuan",
+        "Dongyang Liu",
+        "Zheng Xiong"
+      ],
+      "summary": "Distribution Matching Distillation (DMD) accelerates diffusion and flow-matching models by compressing their iterative sampling process into a few steps. Recent work shows that its gradient can be decomposed into a DM term and a CFG-augmentation (CA) term, with CA providing a particularly strong distillation signal in text-to-image generation. Yet why CA is effective, and what constraints are needed to stabilize it, remain underexplored. To analyze its effectiveness, we first conduct synthetic experiments illustrating that finer condition groupings yield more discriminative classifier-score directions. We then probe the corresponding score-space mechanism in text-to-image models through interpolation, where retaining more fine-condition score information prolongs the effective distillation phase. These findings further support repositioning classifier score as the central distillation signal, motivating a reconsideration of stabilization within the classifier score distillation (CSD) framework. Within this framing, we ask whether sustaining CA necessarily requires online estimation of the evolving student distribution. We compare distribution matching, including fake and student side tracking strategies, with transition anchoring, which instead constrains student transitions using frozen teacher dynamics without maintaining an online fake-score model. We further equip transition-anchoring variants with a final-step perceptual loss to alleviate CA-induced oversaturation and local-detail degradation. Empirical analysis across SD3.5-M/L and FLUX.2-Klein-4B/9B demonstrates that both families improve training stability, while revealing trade-offs among preference-oriented quality, teacher agreement, and computational cost. Code: https://github.com/851695e35/ASCSD.",
+      "published": "2026-12-21T15:25:34Z",
+      "updated": "2026-12-21T15:25:34Z",
+      "arxiv_id": "2612.35009v1",
+      "abs_url": "http://arxiv.org/abs/2612.35009v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35009v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "https://github.com/851695e35/ASCSD",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "图像生成与重建"
+      ],
+      "topic": "图像生成与重建",
+      "score": 2,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "image generation"
+      ],
+      "title_zh": "Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis",
+      "summary_zh": "Distribution Matching Distillation (DMD) accelerates diffusion and flow-matching models by compressing their iterative sampling process into a few steps. Recent work shows that its gradient can be decomposed into a DM term and a CFG-augmentation (CA) term, with CA providing a particularly strong distillation signal in text-to-image generation. Yet why CA is effective, and what constraints are needed to stabilize it, remain underexplored. To analyze its effectiveness, we first conduct synthetic experiments illustrating that finer condition groupings yield more discriminative classifier-score directions. We then probe the corresponding score-space mechanism in text-to-image models through interpolation, where retaining more fine-condition score information prolongs the effective distillation phase. These findings further support repositioning classifier score as the central distillation signal, motivating a reconsideration of stabilization within the classifier score distillation (CSD) framework. Within this framing, we ask whether sustaining CA necessarily requires online estimation of the evolving student distribution. We compare distribution matching, including fake and student side tracking strategies, with transition anchoring, which instead constrains student transitions using frozen teacher dynamics without maintaining an online fake-score model. We further equip transition-anchoring variants with a final-step perceptual loss to alleviate CA-induced oversaturation and local-detail degradation. Empirical analysis across SD3.5-M/L and FLUX.2-Klein-4B/9B demonstrates that both families improve training stability, while revealing trade-offs among preference-oriented quality, teacher agreement, and computational cost. Code: https://github.com/851695e35/ASCSD."
+    },
+    {
+      "title": "Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models",
+      "authors": [
+        "Xiang Chen",
+        "Zhiwen Tang",
+        "Jiahui Wang",
+        "Hao Peng",
+        "Kun Yue"
+      ],
+      "summary": "Multi-domain graph pre-training is essential for developing graph foundation models (GFMs) capable of cross-domain generalization. Previous works primarily focus on designing adaptation strategies to mitigate distribution shifts across graph domains, but overlook the sensitivity of feature transformation layers in the shared graph neural network (GNN) encoder to inconsistent coordinate semantics, as well as the generalization potential of graph propagation. To investigate these issues, we revisit the standard text-free GFM pipeline of feature alignment, graph encoding, and pre-training objectives. We find that (i) feature dimensional alignment alone cannot guarantee consistent coordinate semantics across domains; (ii) a neighboring subgraph discrimination objective can induce two-hop structural affinity without encoder-side propagation; and (iii) removing propagation layers during source pre-training improves transfer performance. Motivated by these insights, we propose DISPEL, a GFM based on the Discretize First, Propagate Later strategy. Specifically, DISPEL maps continuous multi-domain graph features into discrete tokens via vector quantization to establish a unified binary interface across diverse domains, and defers GNN propagation to downstream target-graph adaptation without explicit message passing during pre-training. Theoretical analysis shows that this asymmetric encoder design effectively controls the propagation of source graph structural perturbations, thereby tightening the target-domain risk bound. Extensive experiments demonstrate that DISPEL consistently outperforms state-of-the-art GFM baselines across diverse few-shot tasks with favorable scalability. The code is available at https://github.com/chenx-hi/DISPEL/.",
+      "published": "2026-12-21T13:07:44Z",
+      "updated": "2026-12-21T13:07:44Z",
+      "arxiv_id": "2612.34730v1",
+      "abs_url": "http://arxiv.org/abs/2612.34730v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34730v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "12 pages, Accepted by KDD 2027",
+      "code_url": "https://github.com/chenx-hi/DISPEL/",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "基础模型",
+        "小样本与域泛化",
+        "高效微调与轻量化"
+      ],
+      "topic": "基础模型",
+      "score": 9,
+      "anchor_terms": [
+        "domain generalization"
+      ],
+      "matched_terms": [
+        "domain generalization",
+        "foundation model",
+        "GFM",
+        "GNN",
+        "graph neural network",
+        "pre-training"
+      ],
+      "title_zh": "Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models",
+      "summary_zh": "Multi-domain graph pre-training is essential for developing graph foundation models (GFMs) capable of cross-domain generalization. Previous works primarily focus on designing adaptation strategies to mitigate distribution shifts across graph domains, but overlook the sensitivity of feature transformation layers in the shared graph neural network (GNN) encoder to inconsistent coordinate semantics, as well as the generalization potential of graph propagation. To investigate these issues, we revisit the standard text-free GFM pipeline of feature alignment, graph encoding, and pre-training objectives. We find that (i) feature dimensional alignment alone cannot guarantee consistent coordinate semantics across domains; (ii) a neighboring subgraph discrimination objective can induce two-hop structural affinity without encoder-side propagation; and (iii) removing propagation layers during source pre-training improves transfer performance. Motivated by these insights, we propose DISPEL, a GFM based on the Discretize First, Propagate Later strategy. Specifically, DISPEL maps continuous multi-domain graph features into discrete tokens via vector quantization to establish a unified binary interface across diverse domains, and defers GNN propagation to downstream target-graph adaptation without explicit message passing during pre-training. Theoretical analysis shows that this asymmetric encoder design effectively controls the propagation of source graph structural perturbations, thereby tightening the target-domain risk bound. Extensive experiments demonstrate that DISPEL consistently outperforms state-of-the-art GFM baselines across diverse few-shot tasks with favorable scalability. The code is available at https://github.com/chenx-hi/DISPEL/."
+    },
+    {
+      "title": "FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval",
+      "authors": [
+        "Shuhuai Wang",
+        "Zhi Cao",
+        "Songwei Pei",
+        "Bingfeng Liu",
+        "Yuanzhou Huang",
+        "Duo Chai",
+        "Qian Li",
+        "Shangguang Wang"
+      ],
+      "summary": "Remote Sensing Composed Image Retrieval (RSCIR) aims to retrieve target images using a reference image and a textual modification. Compared with natural images, remote sensing images contain complex scenes with numerous small objects, requiring greater attention to fine-grained details. Existing methods struggle to preserve and compose these details according to textual modifications, while more targeted benchmarks are needed to assess such fine-grained capabilities. To address these challenges, we propose a novel Fine-Grained Semantic Composition Framework (FGSC-RSCIR) together with the Attribute-guided Remote-sensing Composed Image Retrieval (ARCIR) benchmark. Specifically, we first propose a Visual Detail Aggregation Module (VDAM) to enhance fine-grained visual representations via global and local feature aggregation for both reference and gallery images. Subsequently, we propose a Text-Guided Composition Module (TGCM) to capture and compose details relevant to the requested modification via image editing and text-guided integration of reference and edited visual information. Finally, we construct ARCIR, a benchmark designed to evaluate fine-grained composed retrieval through object and attribute changes specified by textual modifications. Extensive experiments on ARCIR, PatternCIR, and xView2-CIR demonstrate that FGSC-RSCIR substantially outperforms state-of-the-art methods. The ARCIR benchmark is available at https://github.com/achcyano/FGSC-RSCIR, where the code will also be released.",
+      "published": "2026-12-21T11:24:33Z",
+      "updated": "2026-12-21T11:24:33Z",
+      "arxiv_id": "2612.34560v1",
+      "abs_url": "http://arxiv.org/abs/2612.34560v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34560v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.MM"
+      ],
+      "comment": "",
+      "code_url": "https://github.com/achcyano/FGSC-RSCIR",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "目标检测",
+        "图像检索",
+        "数据集/评测"
+      ],
+      "topic": "目标检测",
+      "score": 11,
+      "anchor_terms": [
+        "image retrieval",
+        "remote sensing",
+        "small object"
+      ],
+      "matched_terms": [
+        "image retrieval",
+        "remote sensing",
+        "small object",
+        "xView"
+      ],
+      "title_zh": "FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval",
+      "summary_zh": "Remote Sensing Composed Image Retrieval (RSCIR) aims to retrieve target images using a reference image and a textual modification. Compared with natural images, remote sensing images contain complex scenes with numerous small objects, requiring greater attention to fine-grained details. Existing methods struggle to preserve and compose these details according to textual modifications, while more targeted benchmarks are needed to assess such fine-grained capabilities. To address these challenges, we propose a novel Fine-Grained Semantic Composition Framework (FGSC-RSCIR) together with the Attribute-guided Remote-sensing Composed Image Retrieval (ARCIR) benchmark. Specifically, we first propose a Visual Detail Aggregation Module (VDAM) to enhance fine-grained visual representations via global and local feature aggregation for both reference and gallery images. Subsequently, we propose a Text-Guided Composition Module (TGCM) to capture and compose details relevant to the requested modification via image editing and text-guided integration of reference and edited visual information. Finally, we construct ARCIR, a benchmark designed to evaluate fine-grained composed retrieval through object and attribute changes specified by textual modifications. Extensive experiments on ARCIR, PatternCIR, and xView2-CIR demonstrate that FGSC-RSCIR substantially outperforms state-of-the-art methods. The ARCIR benchmark is available at https://github.com/achcyano/FGSC-RSCIR, where the code will also be released."
+    },
+    {
+      "title": "Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3",
+      "authors": [
+        "Heyu Sun",
+        "Hao Zhu",
+        "Xinyuan Liu",
+        "Wei Zhang",
+        "Wenbin Liao",
+        "Feng Dai"
+      ],
+      "summary": "Comprehensive underwater scene understanding requires perceiving targets at both instance and semantic levels. While the recent Segment Anything Model 3 (SAM3) offers a promising foundation for training-free underwater open-vocabulary segmentation (TF-UOVS), directly applying it to complex aquatic environments yields suboptimal results. Our analysis reveals that evaluating text prompts in isolation induces target-level category misidentification and redundant masks alongside scene-level pixel assignment conflicts. To bridge this gap, we propose UOVSAM, a unified training-free framework that turns isolated SAM3 proposals into consistent predictions. Specifically, Vocabulary-Wide Regional Calibration leverages frozen SigLIP2 to re-evaluate candidate regions across the full vocabulary, coupling semantic likelihood with geometric objectness. Building on this, Collaborative Instance Arbitration eliminates duplicate masks via category-aligned priority decay, while Collaborative Semantic Aggregation fuses regional distributions with local crop completion and contextual responses to resolve pixel ownership across overlapping targets and background boundaries. Extensive experiments on MARIS and UOVSBench demonstrate that UOVSAM significantly outperforms existing methods across both instance and semantic segmentation tasks without extra training. Our code will be available at https://github.com/1upsteam1/UOVSAM.",
+      "published": "2026-12-21T10:45:09Z",
+      "updated": "2026-12-21T10:45:09Z",
+      "arxiv_id": "2612.34499v1",
+      "abs_url": "http://arxiv.org/abs/2612.34499v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34499v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Under review",
+      "code_url": "https://github.com/1upsteam1/UOVSAM",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "语义分割",
+        "实例分割",
+        "场景分类",
+        "开放词汇与开放集",
+        "视觉-语言模型"
+      ],
+      "topic": "语义分割",
+      "score": 7,
+      "anchor_terms": [
+        "open-vocabulary",
+        "semantic segmentation"
+      ],
+      "matched_terms": [
+        "open-vocabulary",
+        "Segment Anything Model",
+        "semantic segmentation"
+      ],
+      "title_zh": "Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3",
+      "summary_zh": "Comprehensive underwater scene understanding requires perceiving targets at both instance and semantic levels. While the recent Segment Anything Model 3 (SAM3) offers a promising foundation for training-free underwater open-vocabulary segmentation (TF-UOVS), directly applying it to complex aquatic environments yields suboptimal results. Our analysis reveals that evaluating text prompts in isolation induces target-level category misidentification and redundant masks alongside scene-level pixel assignment conflicts. To bridge this gap, we propose UOVSAM, a unified training-free framework that turns isolated SAM3 proposals into consistent predictions. Specifically, Vocabulary-Wide Regional Calibration leverages frozen SigLIP2 to re-evaluate candidate regions across the full vocabulary, coupling semantic likelihood with geometric objectness. Building on this, Collaborative Instance Arbitration eliminates duplicate masks via category-aligned priority decay, while Collaborative Semantic Aggregation fuses regional distributions with local crop completion and contextual responses to resolve pixel ownership across overlapping targets and background boundaries. Extensive experiments on MARIS and UOVSBench demonstrate that UOVSAM significantly outperforms existing methods across both instance and semantic segmentation tasks without extra training. Our code will be available at https://github.com/1upsteam1/UOVSAM."
+    },
+    {
+      "title": "Anchor-Constrained Generation for Reusing Sentinel-2 Models on Landsat",
+      "authors": [
+        "Yihe Tian",
+        "Zhengbo Zhang",
+        "Kwan Man Cheng",
+        "Bing Xu"
+      ],
+      "summary": "Reusing 10 m Sentinel-2 models on the longer 30 m Landsat record requires translating Landsat inputs into images that frozen models can read without retraining. Existing super-resolution (SR) methods either lack fine detail, alter coarse content or assume a 30 m measurement of the target image, which does not exist across sensors. We propose anchor-constrained generation (ACG), which fixes the 30 m view of every output to a regression anchor and generates only the missing detail. A rectified flow trained in the null space of the degradation operator supplies this detail without altering the anchor. ACG is trained without task labels or downstream supervision, so one generator serves all frozen models. We build a global benchmark that evaluates SR outputs with 15 frozen Sentinel-2 models across five tasks and three architectures. ACG improves all three regression backbones that we test. It beats every existing method on 14 of the 15 benchmark models and on all four public models released by others. In contrast, the output with the highest PSNR is among the least useful inputs for the frozen models. Furthermore, projecting an unconstrained generator onto the anchor after sampling does not recover the gains of constrained training. This projection gap shows that the constraint has to be imposed during training. The benchmark is available at https://huggingface.co/datasets/blossomiao/ACG-Landsat-Sentinel2-Benchmark.",
+      "published": "2026-12-21T08:42:34Z",
+      "updated": "2026-12-21T08:42:34Z",
+      "arxiv_id": "2612.34307v1",
+      "abs_url": "http://arxiv.org/abs/2612.34307v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34307v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "22 pages, 11 figures, 18 tables",
+      "code_url": "https://huggingface.co/datasets/blossomiao/ACG-Landsat-Sentinel2-Benchmark",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "图像生成与重建",
+        "高光谱/多光谱",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 6,
+      "anchor_terms": [
+        "Landsat",
+        "Sentinel-2"
+      ],
+      "matched_terms": [
+        "Landsat",
+        "Sentinel-2",
+        "super-resolution"
+      ],
+      "title_zh": "Anchor-Constrained Generation for Reusing Sentinel-2 Models on Landsat",
+      "summary_zh": "Reusing 10 m Sentinel-2 models on the longer 30 m Landsat record requires translating Landsat inputs into images that frozen models can read without retraining. Existing super-resolution (SR) methods either lack fine detail, alter coarse content or assume a 30 m measurement of the target image, which does not exist across sensors. We propose anchor-constrained generation (ACG), which fixes the 30 m view of every output to a regression anchor and generates only the missing detail. A rectified flow trained in the null space of the degradation operator supplies this detail without altering the anchor. ACG is trained without task labels or downstream supervision, so one generator serves all frozen models. We build a global benchmark that evaluates SR outputs with 15 frozen Sentinel-2 models across five tasks and three architectures. ACG improves all three regression backbones that we test. It beats every existing method on 14 of the 15 benchmark models and on all four public models released by others. In contrast, the output with the highest PSNR is among the least useful inputs for the frozen models. Furthermore, projecting an unconstrained generator onto the anchor after sampling does not recover the gains of constrained training. This projection gap shows that the constraint has to be imposed during training. The benchmark is available at https://huggingface.co/datasets/blossomiao/ACG-Landsat-Sentinel2-Benchmark."
+    },
+    {
+      "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+      "authors": [
+        "Jinwoo Lee",
+        "Suin Lee",
+        "Hyunjung Shim"
+      ],
+      "summary": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them through rendered 2D masks. However, this rendering-based formulation ties object identity to image-space supervision rather than complete 3D object structure, leaving occluded, partially visible and interior Gaussians poorly constrained. We introduce GAIN-GS (Geometry-Anchored INstance segmentation for Gaussian Splatting), a framework that reformulates 3D instance segmentation as a direct, in-scene Gaussian classification problem. First, a median-depth pixel-to-Gaussian correspondence anchors 2D mask evidence to the object surface. Second, the explicit Gaussians serve as cross-view anchors that align inconsistent mask identities and accumulate multi-view support into per-Gaussian labels. Finally, an in-scene classifier infers consistent identities for under constrained Gaussians. To directly evaluate 3D volumetric completeness, we score instance identities at the Gaussian level rather than only through rendered masks. Across challenging benchmarks, our method achieves superior per-Gaussian classification while also improving conventional mIoU and Panoptic Quality.",
+      "published": "2026-12-21T03:12:09Z",
+      "updated": "2026-12-21T03:12:09Z",
+      "arxiv_id": "2612.33904v1",
+      "abs_url": "http://arxiv.org/abs/2612.33904v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33904v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "Accepted to AAAI 2027 (Main Track). 33 pages, 15 figures, 17 tables. The first two authors contributed equally. Project page: https://adios42.github.io/The_Geometry_of_Identity_AAAI27-/ Code: https://github.com/SaintExup3ry/GAIN-GS",
+      "code_url": "https://github.com/SaintExup3ry/GAIN-GS",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "实例分割",
+        "数据集/评测"
+      ],
+      "topic": "实例分割",
+      "score": 3,
+      "anchor_terms": [
+        "instance segmentation"
+      ],
+      "matched_terms": [
+        "instance segmentation"
+      ],
+      "title_zh": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+      "summary_zh": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them through rendered 2D masks. However, this rendering-based formulation ties object identity to image-space supervision rather than complete 3D object structure, leaving occluded, partially visible and interior Gaussians poorly constrained. We introduce GAIN-GS (Geometry-Anchored INstance segmentation for Gaussian Splatting), a framework that reformulates 3D instance segmentation as a direct, in-scene Gaussian classification problem. First, a median-depth pixel-to-Gaussian correspondence anchors 2D mask evidence to the object surface. Second, the explicit Gaussians serve as cross-view anchors that align inconsistent mask identities and accumulate multi-view support into per-Gaussian labels. Finally, an in-scene classifier infers consistent identities for under constrained Gaussians. To directly evaluate 3D volumetric completeness, we score instance identities at the Gaussian level rather than only through rendered masks. Across challenging benchmarks, our method achieves superior per-Gaussian classification while also improving conventional mIoU and Panoptic Quality."
+    },
+    {
+      "title": "Diagnosing Information Dependence in Time-Series--Text Alignment",
+      "authors": [
+        "Ranyi Luo",
+        "Yuanyuan Deng",
+        "Songgaojun Deng"
+      ],
+      "summary": "Time-series--language models align numerical time series with natural language, enabling tasks such as retrieving a series from a description or answering questions about its patterns. They are typically evaluated by aggregate retrieval or question-answering scores, showing whether a model succeeds but not what information supports that success. For example, in a reproduced evaluation of CLaSP, a contrastive model for retrieving time series from text, a randomly initialized model scores as high as the trained one. We introduce three diagnostics to test what input information a model's performance relies on: swapping one semantic component of a description, perturbing temporal order, and progressively reducing sequence information. We apply the diagnostics to three models (CLaSP, TRACE, and ChatTS) across three datasets (SUSHI, TRUCE, and NOAA). Results show that models that reliably reject random distractors can fail when the distractor differs in only one semantic component. Shuffling the series hurts all three models, yet this alone does not show reliance on temporal order. When each series' values are randomly redrawn from that series, CLaSP still retrieves some correct matches on SUSHI, more than with Gaussian noise of the same mean and variance. On TRUCE, the remaining performance could be explained by series length alone. Together, the diagnostics form an information-dependence profile, which describes what information supports a model's performance. Code is available at: https://github.com/RaneeLuo/time-series-text-diagnostics",
+      "published": "2026-12-20T12:06:14Z",
+      "updated": "2026-12-20T12:06:14Z",
+      "arxiv_id": "2612.33178v1",
+      "abs_url": "http://arxiv.org/abs/2612.33178v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33178v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "15 pages. Accepted at the NeurIPS 2026 Workshop on Foundation Models for Temporal Systems (FMTS)",
+      "code_url": "https://github.com/RaneeLuo/time-series-text-diagnostics",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "时间序列与视频",
+        "基础模型",
+        "数据集/评测"
+      ],
+      "topic": "时间序列与视频",
+      "score": 3,
+      "anchor_terms": [
+        "temporal"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "temporal",
+        "time-series"
+      ],
+      "title_zh": "Diagnosing Information Dependence in Time-Series--Text Alignment",
+      "summary_zh": "Time-series--language models align numerical time series with natural language, enabling tasks such as retrieving a series from a description or answering questions about its patterns. They are typically evaluated by aggregate retrieval or question-answering scores, showing whether a model succeeds but not what information supports that success. For example, in a reproduced evaluation of CLaSP, a contrastive model for retrieving time series from text, a randomly initialized model scores as high as the trained one. We introduce three diagnostics to test what input information a model's performance relies on: swapping one semantic component of a description, perturbing temporal order, and progressively reducing sequence information. We apply the diagnostics to three models (CLaSP, TRACE, and ChatTS) across three datasets (SUSHI, TRUCE, and NOAA). Results show that models that reliably reject random distractors can fail when the distractor differs in only one semantic component. Shuffling the series hurts all three models, yet this alone does not show reliance on temporal order. When each series' values are randomly redrawn from that series, CLaSP still retrieves some correct matches on SUSHI, more than with Gaussian noise of the same mean and variance. On TRUCE, the remaining performance could be explained by series length alone. Together, the diagnostics form an information-dependence profile, which describes what information supports a model's performance. Code is available at: https://github.com/RaneeLuo/time-series-text-diagnostics"
+    },
+    {
+      "title": "Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective",
+      "authors": [
+        "Jiayuan Ding",
+        "Jieyi Bi",
+        "Yining Ma",
+        "Zhiguang Cao",
+        "Yue-Jiao Gong"
+      ],
+      "summary": "Recent advances toward foundation models for Vehicle Routing Problems (VRPs) predominantly focus on constructive methods, often overlooking the superior optimality of iterative search backed by decades of heuristic wisdom. While Learning-to-Search (L2S) offers a powerful alternative, its extension to multi-task routing is severely impeded by an inability to handle complex, heterogeneous constraints. To overcome this limitation, we propose a constraint-handling framework that systematically enhances the L2S paradigm across three perspectives. First, to restructure the search space, we introduce an adaptive dimensionless near-feasible region to safely guide exploration across an unmasked landscape. Second, to ensure search operator controllability, we introduce a granular remove-and-reinsert operator to prevent cascading constraint violations. Finally, to advance representation, we shift the policy from reactive to foresighted by equipping it with active constraint-impact awareness, utilizing analytic lookahead features to proactively anticipate the outcomes of candidate moves before execution. Together, these designs enhance the constraint handling of single-task L2S, unlocking its potential as a unified multi-task solver. We validate our framework on the highly complex OVRPBLTW (Open-route VRP with capacity, backhaul, duration, time-window constraints) before scaling it to MT-L2S, the first L2S-based multi-task solver. Evaluated across 16 diverse VRP variants, MT-L2S consistently outperforms state-of-the-art classical and neural baselines in solution quality. Our work establishes a concrete step toward foundational search models for Neural Combinatorial Optimization. The source code is publicly available at https://github.com/MetaEvo/MT-L2S.",
+      "published": "2026-12-20T08:39:29Z",
+      "updated": "2026-12-20T08:39:29Z",
+      "arxiv_id": "2612.33022v1",
+      "abs_url": "http://arxiv.org/abs/2612.33022v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33022v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "Accepted at KDD 2027 (Research Track). 12 pages, 9 figures, 7 tables. Code available at https://github.com/MetaEvo/MT-L2S",
+      "code_url": "https://github.com/MetaEvo/MT-L2S",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "基础模型",
+        "高效微调与轻量化"
+      ],
+      "topic": "基础模型",
+      "score": 2,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "LoRA"
+      ],
+      "title_zh": "Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective",
+      "summary_zh": "Recent advances toward foundation models for Vehicle Routing Problems (VRPs) predominantly focus on constructive methods, often overlooking the superior optimality of iterative search backed by decades of heuristic wisdom. While Learning-to-Search (L2S) offers a powerful alternative, its extension to multi-task routing is severely impeded by an inability to handle complex, heterogeneous constraints. To overcome this limitation, we propose a constraint-handling framework that systematically enhances the L2S paradigm across three perspectives. First, to restructure the search space, we introduce an adaptive dimensionless near-feasible region to safely guide exploration across an unmasked landscape. Second, to ensure search operator controllability, we introduce a granular remove-and-reinsert operator to prevent cascading constraint violations. Finally, to advance representation, we shift the policy from reactive to foresighted by equipping it with active constraint-impact awareness, utilizing analytic lookahead features to proactively anticipate the outcomes of candidate moves before execution. Together, these designs enhance the constraint handling of single-task L2S, unlocking its potential as a unified multi-task solver. We validate our framework on the highly complex OVRPBLTW (Open-route VRP with capacity, backhaul, duration, time-window constraints) before scaling it to MT-L2S, the first L2S-based multi-task solver. Evaluated across 16 diverse VRP variants, MT-L2S consistently outperforms state-of-the-art classical and neural baselines in solution quality. Our work establishes a concrete step toward foundational search models for Neural Combinatorial Optimization. The source code is publicly available at https://github.com/MetaEvo/MT-L2S."
+    },
+    {
+      "title": "360FST: Fusing Spherical and Style LoRAs for Stylized 360-Degree Panoramic Image Generation",
+      "authors": [
+        "Hai Wang",
+        "Mingzhi Dong",
+        "Stanislav Frolov",
+        "Xiaochen Yang",
+        "Jing-Hao Xue"
+      ],
+      "summary": "LoRA facilitates efficient customization of large text-to-image diffusion models and has inspired extensive research on composing multiple LoRA modules for content-style fusion in the perspective image domain. However, when these composition methods are applied to fusing a style LoRA with a spherical LoRA, which enforces global geometric structure required for 360-degree panoramic image synthesis, they often fail to faithfully transfer the target style due to the mismatch between perspective-trained style representations and the geometry-constrained panoramic generation domain. To address this, we propose \\emph{360FST}, a simple yet effective spherical-style LoRA composition method leveraging prompt rearrangement and feature injection via a dual-branch diffusion architecture. By injecting style-relevant features into a geometry-enforcing spherical branch, \\emph{360FST} enables high-fidelity stylized 360-degree panoramic image generation. Experiments show that \\emph{360FST} outperforms existing LoRA composition strategies in balancing geometric fidelity and stylistic expressiveness. Code is available at https://github.com/littlewhitesea/360FST.",
+      "published": "2026-12-20T08:33:25Z",
+      "updated": "2026-12-20T08:33:25Z",
+      "arxiv_id": "2612.33018v1",
+      "abs_url": "http://arxiv.org/abs/2612.33018v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33018v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project Page: https://littlewhitesea.github.io/360FST.github.io/",
+      "code_url": "https://github.com/littlewhitesea/360FST",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "图像生成与重建",
+        "高效微调与轻量化"
+      ],
+      "topic": "图像生成与重建",
+      "score": 6,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "diffusion model",
+        "image generation",
+        "LoRA"
+      ],
+      "title_zh": "360FST: Fusing Spherical and Style LoRAs for Stylized 360-Degree Panoramic Image Generation",
+      "summary_zh": "LoRA facilitates efficient customization of large text-to-image diffusion models and has inspired extensive research on composing multiple LoRA modules for content-style fusion in the perspective image domain. However, when these composition methods are applied to fusing a style LoRA with a spherical LoRA, which enforces global geometric structure required for 360-degree panoramic image synthesis, they often fail to faithfully transfer the target style due to the mismatch between perspective-trained style representations and the geometry-constrained panoramic generation domain. To address this, we propose \\emph{360FST}, a simple yet effective spherical-style LoRA composition method leveraging prompt rearrangement and feature injection via a dual-branch diffusion architecture. By injecting style-relevant features into a geometry-enforcing spherical branch, \\emph{360FST} enables high-fidelity stylized 360-degree panoramic image generation. Experiments show that \\emph{360FST} outperforms existing LoRA composition strategies in balancing geometric fidelity and stylistic expressiveness. Code is available at https://github.com/littlewhitesea/360FST."
+    },
+    {
+      "title": "Automatic Calibration for mm-Wave MIMO-SAR Imaging via Inverse Simulation",
+      "authors": [
+        "Mohamed Saleh",
+        "Matthias Kahl",
+        "Muhammad Sabir Sultan Nawaz",
+        "Peter Haring Bolívar",
+        "Andreas Kolb"
+      ],
+      "summary": "Millimeter-wave multiple-input multiple-output synthetic aperture radar (MIMO-SAR) systems enable high-resolution non-invasive imaging but require precise system calibration to mitigate hardware-induced phase offsets. Conventional calibration techniques typically rely on a measurement of an idealized scatterer such as a metallic plate as calibration target. The analytical compensation factors applied during calibration require precise prior knowledge of the target's distance, tilt, and scattering behavior, as well as of the transmitters' and receivers' phase centers. These requirements limit reconstruction quality in practice, as such prior knowledge always has limited accuracy. We present an inverse simulation calibration framework that jointly estimates the pose of a calibration target, the system phase offsets, and the phase centers, using a differentiable forward simulation of the target in place of the analytical model. We show that this joint problem is ill-posed unless the system phase is restricted to the form supported by the hardware: the phase contributions of the transmitter and receiver channels add separately. This restriction also allows correcting errors in the assumed pose of the calibration target and in the antenna phase centers, provided that such errors change the round-trip path length in a way that cannot be separated into independent transmitter- and receiver-dependent terms. This condition can be evaluated from the array geometry before any measurement is taken. Experimental validation with a $10\\times31$ MIMO-SAR system operating at 235--270~GHz shows that the plate-based auto-calibration improves the focused signal on an extended metallic object by 3.4 dB over a conventional calibration.",
+      "published": "2026-12-21T17:38:09Z",
+      "updated": "2026-12-21T17:38:09Z",
+      "arxiv_id": "2612.35312v1",
+      "abs_url": "http://arxiv.org/abs/2612.35312v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35312v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "eess.SP"
+      ],
+      "comment": "This work has been submitted to the IEEE JMW for possible publication",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "SAR遥感"
+      ],
+      "topic": "SAR遥感",
+      "score": 4,
+      "anchor_terms": [
+        "SAR",
+        "synthetic aperture radar"
+      ],
+      "matched_terms": [
+        "SAR",
+        "synthetic aperture radar"
+      ],
+      "title_zh": "Automatic Calibration for mm-Wave MIMO-SAR Imaging via Inverse Simulation",
+      "summary_zh": "Millimeter-wave multiple-input multiple-output synthetic aperture radar (MIMO-SAR) systems enable high-resolution non-invasive imaging but require precise system calibration to mitigate hardware-induced phase offsets. Conventional calibration techniques typically rely on a measurement of an idealized scatterer such as a metallic plate as calibration target. The analytical compensation factors applied during calibration require precise prior knowledge of the target's distance, tilt, and scattering behavior, as well as of the transmitters' and receivers' phase centers. These requirements limit reconstruction quality in practice, as such prior knowledge always has limited accuracy. We present an inverse simulation calibration framework that jointly estimates the pose of a calibration target, the system phase offsets, and the phase centers, using a differentiable forward simulation of the target in place of the analytical model. We show that this joint problem is ill-posed unless the system phase is restricted to the form supported by the hardware: the phase contributions of the transmitter and receiver channels add separately. This restriction also allows correcting errors in the assumed pose of the calibration target and in the antenna phase centers, provided that such errors change the round-trip path length in a way that cannot be separated into independent transmitter- and receiver-dependent terms. This condition can be evaluated from the array geometry before any measurement is taken. Experimental validation with a $10\\times31$ MIMO-SAR system operating at 235--270~GHz shows that the plate-based auto-calibration improves the focused signal on an extended metallic object by 3.4 dB over a conventional calibration."
+    },
+    {
+      "title": "Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?",
+      "authors": [
+        "Mousa Shaya"
+      ],
+      "summary": "Ships that switch off their AIS transponder (\"dark\" ships) can only be typed from the image. We ask how much a Sentinel-1 image adds to the one cue that can be measured from it with no AIS at all: ship length. We use 197,701 AIS-matched chips of 16,098 vessels from ten US regions in 2024-2025, plus 2,995 vessels in Danish waters, and test Cargo vs. Tanker. We split by vessel and hold out whole regions. Four results stand out. First, at 10 m pixel spacing most berthed ships cannot be found in the image (22% are found within 50 m of land, 86% beyond 300 m), so we evaluate open water only. Second, exact AIS length is a strong baseline partly because ships are built in series: 98.8% of vessels share their exact length with another vessel, so a length model works partly as a design lookup. Third, when length is known only to about 10 m, as it would be for a dark ship, adding a CNN raises AUC from 81.3 to 92.4 within the training regions and from 76.5 to 85.0 on an untouched New York test. Fourth, this gain is fragile. In the untouched Chesapeake region, where most cargo ships were large vessels at anchor (likely bulk carriers), the image model fell to 65.8 AUC and adding it made the length model worse (-6.3). A post-hoc check suggests the model had learned that stopped ships are usually tankers, which holds in the training regions (54% of stopped ships) but not in the test regions (14%). On higher-resolution Umbra and Capella images the image matches length within one sensor and falls below it across sensors. We recommend held-out regions, per-region reporting and length baselines for any ship-typing claim. Code and data are public.",
+      "published": "2026-12-21T17:36:58Z",
+      "updated": "2026-12-21T17:36:58Z",
+      "arxiv_id": "2612.35309v1",
+      "abs_url": "http://arxiv.org/abs/2612.35309v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35309v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "SAR遥感"
+      ],
+      "topic": "SAR遥感",
+      "score": 4,
+      "anchor_terms": [
+        "Sentinel-1"
+      ],
+      "matched_terms": [
+        "CNN",
+        "Sentinel-1"
+      ],
+      "title_zh": "Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?",
+      "summary_zh": "Ships that switch off their AIS transponder (\"dark\" ships) can only be typed from the image. We ask how much a Sentinel-1 image adds to the one cue that can be measured from it with no AIS at all: ship length. We use 197,701 AIS-matched chips of 16,098 vessels from ten US regions in 2024-2025, plus 2,995 vessels in Danish waters, and test Cargo vs. Tanker. We split by vessel and hold out whole regions. Four results stand out. First, at 10 m pixel spacing most berthed ships cannot be found in the image (22% are found within 50 m of land, 86% beyond 300 m), so we evaluate open water only. Second, exact AIS length is a strong baseline partly because ships are built in series: 98.8% of vessels share their exact length with another vessel, so a length model works partly as a design lookup. Third, when length is known only to about 10 m, as it would be for a dark ship, adding a CNN raises AUC from 81.3 to 92.4 within the training regions and from 76.5 to 85.0 on an untouched New York test. Fourth, this gain is fragile. In the untouched Chesapeake region, where most cargo ships were large vessels at anchor (likely bulk carriers), the image model fell to 65.8 AUC and adding it made the length model worse (-6.3). A post-hoc check suggests the model had learned that stopped ships are usually tankers, which holds in the training regions (54% of stopped ships) but not in the test regions (14%). On higher-resolution Umbra and Capella images the image matches length within one sensor and falls below it across sensors. We recommend held-out regions, per-region reporting and length baselines for any ship-typing claim. Code and data are public."
+    },
+    {
+      "title": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
+      "authors": [
+        "Iván del Pino",
+        "Anaís Garrell",
+        "Alberto Sanfeliu"
+      ],
+      "summary": "Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense geometric-semantic fusion tightly couples open-set features with metric geometry, leaving representations vulnerable to real-world localization noise, depth artifacts, and segmentation errors. These unmodeled perturbations trigger cascading metric failures, such as depth smearing and entity duplications, compromising map reliability under non-ideal conditions. To address these limitations, we present Semantic Topological Object Retrieval and Mapping (STORM), a novel viewpoint-centric paradigm that shifts focus from noise-sensitive 3D object reconstructions to a decoupled, topological memory anchored to observation poses. STORM organizes spatial knowledge into a hierarchical scene graph, enabling fine-grained disambiguation of similar objects through surrounding context and spatial relationships. Given an open-vocabulary query, an embedding-driven Retrieval-Augmented Generation (RAG) engine with adaptive query expansion resolves spatial intent into a navigation waypoint. Upon arrival, an in-situ VLM re-detection loop locks onto the target instance to establish a reliable staging pose for downstream controllers. Across real-world evaluations (spanning six VLM backbones) and the ScanNet benchmark, STORM substantially outperforms dense geometric-semantic baselines in mapping fidelity and Object Density Ratio (ODR) while constructing spatial graphs an order of magnitude faster. Furthermore, under severe viewpoint perturbations, camera orientation offsets, and terminal positioning tolerances, our framework maintains remarkably robust visual re-detection, demonstrating high operational resilience for embodied AI and mobile robotics.",
+      "published": "2026-12-21T17:03:15Z",
+      "updated": "2026-12-21T17:03:15Z",
+      "arxiv_id": "2612.35226v1",
+      "abs_url": "http://arxiv.org/abs/2612.35226v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35226v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "comment": "9 pages, 2 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "开放词汇与开放集",
+        "图像描述与视觉推理",
+        "视觉-语言模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "开放词汇与开放集",
+      "score": 7,
+      "anchor_terms": [
+        "open-set",
+        "open-vocabulary"
+      ],
+      "matched_terms": [
+        "open-set",
+        "open-vocabulary",
+        "robust",
+        "scene graph",
+        "VLM"
+      ],
+      "title_zh": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
+      "summary_zh": "Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense geometric-semantic fusion tightly couples open-set features with metric geometry, leaving representations vulnerable to real-world localization noise, depth artifacts, and segmentation errors. These unmodeled perturbations trigger cascading metric failures, such as depth smearing and entity duplications, compromising map reliability under non-ideal conditions. To address these limitations, we present Semantic Topological Object Retrieval and Mapping (STORM), a novel viewpoint-centric paradigm that shifts focus from noise-sensitive 3D object reconstructions to a decoupled, topological memory anchored to observation poses. STORM organizes spatial knowledge into a hierarchical scene graph, enabling fine-grained disambiguation of similar objects through surrounding context and spatial relationships. Given an open-vocabulary query, an embedding-driven Retrieval-Augmented Generation (RAG) engine with adaptive query expansion resolves spatial intent into a navigation waypoint. Upon arrival, an in-situ VLM re-detection loop locks onto the target instance to establish a reliable staging pose for downstream controllers. Across real-world evaluations (spanning six VLM backbones) and the ScanNet benchmark, STORM substantially outperforms dense geometric-semantic baselines in mapping fidelity and Object Density Ratio (ODR) while constructing spatial graphs an order of magnitude faster. Furthermore, under severe viewpoint perturbations, camera orientation offsets, and terminal positioning tolerances, our framework maintains remarkably robust visual re-detection, demonstrating high operational resilience for embodied AI and mobile robotics."
+    },
+    {
+      "title": "UniRL: A Unified Framework for Generative Reinforcement Learning",
+      "authors": [
+        "UniRL Team"
+      ],
+      "summary": "We present UniRL, a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. UniRL organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay states, while tracking parent--child lineage across stages for reward propagation and group-relative credit assignment; explicit stage contracts decouple model adapters from RL algorithms and training stacks for reuse across compatible architectures. Evaluating UniRL across language reasoning, image generation and editing, audio--video diffusion, and composed autoregressive-to-diffusion pipelines demonstrates three unified capabilities. First, under shared execution roles and stage contracts, UniRL improves autoregressive math reasoning via divergence-regularized RL, raises held-out text-to-image preference and compositional alignment, and reuses a single FlowGRPO stack across high-resolution image and joint audio--video models. Second, in composed prompt-rewrite-to-image RL behind a frozen rewriter, lineage-based root and rewrite credit groupings both substantially improve original-prompt preference over the base model and reproduce the group advantages of an explicit ID join without manual table joins. Finally, in distributed execution, reference transport eliminates coordinator payload serialization and colocated memory duplication with millisecond-scale overhead, while microbatched scoring accelerates image-editing rollouts with remote vision--language judges. On native colocated diffusion benchmarks, UniRL further achieves $1.71\\times$ the throughput of VeRL-Omni.",
+      "published": "2026-12-21T16:58:19Z",
+      "updated": "2026-12-21T16:58:19Z",
+      "arxiv_id": "2612.35213v1",
+      "abs_url": "http://arxiv.org/abs/2612.35213v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35213v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "高效微调与轻量化",
+        "多模态融合",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 2,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "adapter",
+        "image generation"
+      ],
+      "title_zh": "UniRL: A Unified Framework for Generative Reinforcement Learning",
+      "summary_zh": "We present UniRL, a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. UniRL organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay states, while tracking parent--child lineage across stages for reward propagation and group-relative credit assignment; explicit stage contracts decouple model adapters from RL algorithms and training stacks for reuse across compatible architectures. Evaluating UniRL across language reasoning, image generation and editing, audio--video diffusion, and composed autoregressive-to-diffusion pipelines demonstrates three unified capabilities. First, under shared execution roles and stage contracts, UniRL improves autoregressive math reasoning via divergence-regularized RL, raises held-out text-to-image preference and compositional alignment, and reuses a single FlowGRPO stack across high-resolution image and joint audio--video models. Second, in composed prompt-rewrite-to-image RL behind a frozen rewriter, lineage-based root and rewrite credit groupings both substantially improve original-prompt preference over the base model and reproduce the group advantages of an explicit ID join without manual table joins. Finally, in distributed execution, reference transport eliminates coordinator payload serialization and colocated memory duplication with millisecond-scale overhead, while microbatched scoring accelerates image-editing rollouts with remote vision--language judges. On native colocated diffusion benchmarks, UniRL further achieves $1.71\\times$ the throughput of VeRL-Omni."
+    },
+    {
+      "title": "CPTFNet: Category-Prototype Guided Attention and Task-Feedback Correction Network for HSI-LiDAR Classification",
+      "authors": [
+        "Qiya Song",
+        "Huiyun Liu",
+        "Shutao Li",
+        "Renwei Dian",
+        "Yuanfa Ji",
+        "Xiangbin Liu"
+      ],
+      "summary": "Although hyperspectral image (HSI) and Light Detection and Ranging (LiDAR) data capture complementary spectral and structural information, jointly classifying these two modalities remains challenging. Existing HSI-LiDAR fusion methods, however, primarily rely on feature- or token-level interactions, with limited use of category-associated semantic prototypes to guide cross-modal attention. Moreover, classification predictions are seldom fed back to correct misclassified fused representations using task-level prototypes. To address these limitations, we propose the Category-Prototype Guided Attention and Task-Feedback Correction Network (CPTFNet). The Category-Prototype Guided Attention (CPGA) module constructs modality-aware category-associated semantic prototypes, stabilizes them with a momentum-based memory, and uses them as semantic anchors to enhance HSI features through cross-modal attention. The Task-Feedback Correction (TFC) module integrates HSI and CPGA features through joint-gated fusion. It uses preliminary predictions to identify misclassified training samples. Their fused features are then adaptively corrected toward target-class prototypes based on prototype distortion and prediction confidence. Correctly classified samples update the task-level prototypes during training, and the explicit correction branch is disabled during inference. Experiments on three public HSI-LiDAR datasets demonstrate the effectiveness of CPTFNet.",
+      "published": "2026-12-21T15:57:13Z",
+      "updated": "2026-12-21T15:57:13Z",
+      "arxiv_id": "2612.35077v1",
+      "abs_url": "http://arxiv.org/abs/2612.35077v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35077v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "多模态融合",
+        "高光谱/多光谱",
+        "LiDAR/点云",
+        "数据集/评测"
+      ],
+      "topic": "多模态融合",
+      "score": 4,
+      "anchor_terms": [
+        "hyperspectral image"
+      ],
+      "matched_terms": [
+        "hyperspectral",
+        "hyperspectral image",
+        "LiDAR"
+      ],
+      "title_zh": "CPTFNet: Category-Prototype Guided Attention and Task-Feedback Correction Network for HSI-LiDAR Classification",
+      "summary_zh": "Although hyperspectral image (HSI) and Light Detection and Ranging (LiDAR) data capture complementary spectral and structural information, jointly classifying these two modalities remains challenging. Existing HSI-LiDAR fusion methods, however, primarily rely on feature- or token-level interactions, with limited use of category-associated semantic prototypes to guide cross-modal attention. Moreover, classification predictions are seldom fed back to correct misclassified fused representations using task-level prototypes. To address these limitations, we propose the Category-Prototype Guided Attention and Task-Feedback Correction Network (CPTFNet). The Category-Prototype Guided Attention (CPGA) module constructs modality-aware category-associated semantic prototypes, stabilizes them with a momentum-based memory, and uses them as semantic anchors to enhance HSI features through cross-modal attention. The Task-Feedback Correction (TFC) module integrates HSI and CPGA features through joint-gated fusion. It uses preliminary predictions to identify misclassified training samples. Their fused features are then adaptively corrected toward target-class prototypes based on prototype distortion and prediction confidence. Correctly classified samples update the task-level prototypes during training, and the explicit correction branch is disabled during inference. Experiments on three public HSI-LiDAR datasets demonstrate the effectiveness of CPTFNet."
+    },
+    {
+      "title": "AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?",
+      "authors": [
+        "Vasileios Tzouras",
+        "Paraskevas Pegios",
+        "Lazaros Nalpantidis"
+      ],
+      "summary": "Agricultural robots need perception that works in the field, runs onboard with limited compute and energy, and learns from few labels. General-purpose vision foundation models (VFMs) transfer well, and agricultural VFMs have recently emerged, but each is evaluated under its own protocol and rarely on embedded hardware. We introduce AgriVFMBench, an open benchmark of five in-field tasks on nine datasets from ground robots, unmanned aerial vehicles (UAVs), and handheld and fixed cameras. We evaluate 17 backbones spanning general-purpose VFMs, agricultural VFMs, and ImageNet-pretrained models under a common protocol that addresses the perception and deployment requirements of agricultural robots. Our results show that general-purpose VFMs remain strong candidates for agricultural perception, although their suitability depends on the task and deployment constraints. Compact models such as ConvNeXt-T offer a favourable accuracy-efficiency trade-off for onboard deployment. Based on our findings, we provide practical guidelines for backbone selection and identify directions for future agricultural VFMs development. We release the benchmark for future research on agricultural VFMs at https://dtu-pas.github.io/agrivfmbench.",
+      "published": "2026-12-21T15:33:36Z",
+      "updated": "2026-12-21T15:33:36Z",
+      "arxiv_id": "2612.35027v1",
+      "abs_url": "http://arxiv.org/abs/2612.35027v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35027v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 6,
+      "anchor_terms": [
+        "foundation model"
+      ],
+      "matched_terms": [
+        "aerial",
+        "foundation model",
+        "unmanned aerial vehicle"
+      ],
+      "title_zh": "AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?",
+      "summary_zh": "Agricultural robots need perception that works in the field, runs onboard with limited compute and energy, and learns from few labels. General-purpose vision foundation models (VFMs) transfer well, and agricultural VFMs have recently emerged, but each is evaluated under its own protocol and rarely on embedded hardware. We introduce AgriVFMBench, an open benchmark of five in-field tasks on nine datasets from ground robots, unmanned aerial vehicles (UAVs), and handheld and fixed cameras. We evaluate 17 backbones spanning general-purpose VFMs, agricultural VFMs, and ImageNet-pretrained models under a common protocol that addresses the perception and deployment requirements of agricultural robots. Our results show that general-purpose VFMs remain strong candidates for agricultural perception, although their suitability depends on the task and deployment constraints. Compact models such as ConvNeXt-T offer a favourable accuracy-efficiency trade-off for onboard deployment. Based on our findings, we provide practical guidelines for backbone selection and identify directions for future agricultural VFMs development. We release the benchmark for future research on agricultural VFMs at https://dtu-pas.github.io/agrivfmbench."
+    },
+    {
+      "title": "Identity Leakage in Near-Infrared Eye Images for Driver Monitoring",
+      "authors": [
+        "Goran Oreški"
+      ],
+      "summary": "Driver-monitoring systems record near-infrared (NIR) images of the driver's eyes to detect eye closure and drowsiness, and such systems are becoming mandatory in new vehicles. We ask how much these eye crops reveal about who the driver is. On two NIR datasets, MRL Eye and LPW, we attack eye images with closed-set identification and open-set verification, separately for open and closed eyes, with and without glasses, across recordings, and at the resolutions eye-state models use. Within a session, a retrained attacker identifies 91.9% of MRL eye crops among 31 people (chance 3.2%), still 89.9% at $8\\times8$ pixels, and closed eyes as well as open ones. Across recordings made at different places, it identifies 64.1% of LPW frames among 22 people (chance 4.5%), where acquisition statistics alone reach 10.9%. An eye-state classifier trained only for open/closed encodes the identity of people it never saw: its features identify them 88.2% of the time among groups of six or seven (chance 16.2%), and even its two-dimensional output does so 46.3% of the time. Downsampling, blurring and adding noise to the images cost eye-state accuracy, while a retrained attacker still identifies at least 78.2% of the defended images among 31 people, and adversarial identity removal keeps eye-state accuracy but only partly removes identity from the features. Eye crops used for driver monitoring should therefore be treated as biometric data; we release our evaluation protocol.",
+      "published": "2026-12-21T14:28:18Z",
+      "updated": "2026-12-21T14:28:18Z",
+      "arxiv_id": "2612.34888v1",
+      "abs_url": "http://arxiv.org/abs/2612.34888v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34888v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.CR"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "开放词汇与开放集",
+        "数据集/评测"
+      ],
+      "topic": "开放词汇与开放集",
+      "score": 2,
+      "anchor_terms": [
+        "crop"
+      ],
+      "matched_terms": [
+        "crop",
+        "open-set"
+      ],
+      "title_zh": "Identity Leakage in Near-Infrared Eye Images for Driver Monitoring",
+      "summary_zh": "Driver-monitoring systems record near-infrared (NIR) images of the driver's eyes to detect eye closure and drowsiness, and such systems are becoming mandatory in new vehicles. We ask how much these eye crops reveal about who the driver is. On two NIR datasets, MRL Eye and LPW, we attack eye images with closed-set identification and open-set verification, separately for open and closed eyes, with and without glasses, across recordings, and at the resolutions eye-state models use. Within a session, a retrained attacker identifies 91.9% of MRL eye crops among 31 people (chance 3.2%), still 89.9% at $8\\times8$ pixels, and closed eyes as well as open ones. Across recordings made at different places, it identifies 64.1% of LPW frames among 22 people (chance 4.5%), where acquisition statistics alone reach 10.9%. An eye-state classifier trained only for open/closed encodes the identity of people it never saw: its features identify them 88.2% of the time among groups of six or seven (chance 16.2%), and even its two-dimensional output does so 46.3% of the time. Downsampling, blurring and adding noise to the images cost eye-state accuracy, while a retrained attacker still identifies at least 78.2% of the defended images among 31 people, and adversarial identity removal keeps eye-state accuracy but only partly removes identity from the features. Eye crops used for driver monitoring should therefore be treated as biometric data; we release our evaluation protocol."
+    },
+    {
+      "title": "ANCHOR: Adaptive Non-parametric Continual Hyperspherical Open-set Recognition for Home-Robot Object Recognition",
+      "authors": [
+        "Rishav Kumar",
+        "Darshita Jain",
+        "Anima Majumder"
+      ],
+      "summary": "Continual open-set domain adaptation requires a system to adapt across a domain shift, reject unknown objects, and learn new classes without forgetting. The standard approach of aligning target features to the source pulls unknown objects into the known region and compromises the open-set boundary; updating the network online further causes catastrophic forgetting of earlier classes. On the COSDA-HR benchmark, even a carefully tuned gradient-trained pipeline reaches only $17\\%$ known-class accuracy once $90\\%$ of unknowns must be rejected. We propose ANCHOR to resolve both conflicts without updating the network: on a frozen backbone, it decouples classification and open-set rejection into separate feature spaces, classifying in a domain-aligned space to bridge the domain gap while scoring rejection in the raw feature space so the source-calibrated boundary is never corrupted by alignment. Evaluated on COSDA-HR with a DINOv2-B backbone, ANCHOR reaches an H-Score of $63.58$, outperforming all baselines, and is the only method to achieve positive backward transfer, doing so across both self-supervised transformer and supervised CNN backbones. On a constructed CORe50 protocol it again leads on H-Score, with positive backward transfer on the same backbone. The framework requires no backpropagation on the target stream.",
+      "published": "2026-12-21T14:10:44Z",
+      "updated": "2026-12-21T14:10:44Z",
+      "arxiv_id": "2612.34851v1",
+      "abs_url": "http://arxiv.org/abs/2612.34851v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34851v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "comment": "Accepted at WACV 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "开放词汇与开放集",
+        "基础模型",
+        "小样本与域泛化",
+        "无监督与弱监督",
+        "数据集/评测"
+      ],
+      "topic": "开放词汇与开放集",
+      "score": 8,
+      "anchor_terms": [
+        "open-set"
+      ],
+      "matched_terms": [
+        "catastrophic forgetting",
+        "CNN",
+        "domain adaptation",
+        "open-set",
+        "self-supervised",
+        "transformer"
+      ],
+      "title_zh": "ANCHOR: Adaptive Non-parametric Continual Hyperspherical Open-set Recognition for Home-Robot Object Recognition",
+      "summary_zh": "Continual open-set domain adaptation requires a system to adapt across a domain shift, reject unknown objects, and learn new classes without forgetting. The standard approach of aligning target features to the source pulls unknown objects into the known region and compromises the open-set boundary; updating the network online further causes catastrophic forgetting of earlier classes. On the COSDA-HR benchmark, even a carefully tuned gradient-trained pipeline reaches only $17\\%$ known-class accuracy once $90\\%$ of unknowns must be rejected. We propose ANCHOR to resolve both conflicts without updating the network: on a frozen backbone, it decouples classification and open-set rejection into separate feature spaces, classifying in a domain-aligned space to bridge the domain gap while scoring rejection in the raw feature space so the source-calibrated boundary is never corrupted by alignment. Evaluated on COSDA-HR with a DINOv2-B backbone, ANCHOR reaches an H-Score of $63.58$, outperforming all baselines, and is the only method to achieve positive backward transfer, doing so across both self-supervised transformer and supervised CNN backbones. On a constructed CORe50 protocol it again leads on H-Score, with positive backward transfer on the same backbone. The framework requires no backpropagation on the target stream."
+    },
+    {
+      "title": "Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer",
+      "authors": [
+        "Viktor Walter",
+        "Andreas Wagner"
+      ],
+      "summary": "Wind and photovoltaic generation rest on measured wind speed and irradiance. In one German station network, 94 irradiance and 204 wind stations carry 3260 interior gaps over three years, and gaps beyond 48 hours hold 76 and 80 % of the missing time. Temporal interpolation, the state of practice, fails on long gaps, where it must give way to a meteorological source that covers the gap: the ERA5 reanalysis for wind speed, and for irradiance the CAMS satellite retrieval, closer to the measurement than ERA5. We formulate gap filling as masked imputation with that source as covariate and train one temporal fusion transformer per resource for a national network, with the station identity as a learned embedding, where earlier work fits one model per site. On held-out test data the wind model reaches a skill of 0.60 against the reanalysis in a one-hour gap and 0.46 with the window fully masked. Against the satellite the irradiance skill is 0.29 and 0.24 for the global and 0.45 and 0.36 for the diffuse component. The model holds the wind distribution where pointwise regressions deflate it. At a site never seen in training the irradiance model keeps a skill of 0.18 where it has 0.23 at a known station, while the wind model falls from 0.47 to 0.06.",
+      "published": "2026-12-21T13:26:40Z",
+      "updated": "2026-12-21T13:26:40Z",
+      "arxiv_id": "2612.34764v1",
+      "abs_url": "http://arxiv.org/abs/2612.34764v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34764v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "多模态融合"
+      ],
+      "topic": "多模态融合",
+      "score": 4,
+      "anchor_terms": [
+        "temporal"
+      ],
+      "matched_terms": [
+        "satellite",
+        "temporal",
+        "transformer"
+      ],
+      "title_zh": "Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer",
+      "summary_zh": "Wind and photovoltaic generation rest on measured wind speed and irradiance. In one German station network, 94 irradiance and 204 wind stations carry 3260 interior gaps over three years, and gaps beyond 48 hours hold 76 and 80 % of the missing time. Temporal interpolation, the state of practice, fails on long gaps, where it must give way to a meteorological source that covers the gap: the ERA5 reanalysis for wind speed, and for irradiance the CAMS satellite retrieval, closer to the measurement than ERA5. We formulate gap filling as masked imputation with that source as covariate and train one temporal fusion transformer per resource for a national network, with the station identity as a learned embedding, where earlier work fits one model per site. On held-out test data the wind model reaches a skill of 0.60 against the reanalysis in a one-hour gap and 0.46 with the window fully masked. Against the satellite the irradiance skill is 0.29 and 0.24 for the global and 0.45 and 0.36 for the diffuse component. The model holds the wind distribution where pointwise regressions deflate it. At a site never seen in training the irradiance model keeps a skill of 0.18 where it has 0.23 at a known station, while the wind model falls from 0.47 to 0.06."
+    },
+    {
+      "title": "Beyond Source Agreement: Tracing Facts in Multimodal Telephone Games",
+      "authors": [
+        "Mengni Zhou",
+        "Rui Zhang",
+        "Xinyi Mao",
+        "Jie Xiang",
+        "Rui Cao",
+        "Fangxin Shang"
+      ],
+      "summary": "Repeated image captioning and text-to-image generation form a multimodal telephone game in which objects, attributes and relations pass between representations. Source-referenced scores quantify divergence, but do not identify how a currently supported fact reached that outcome. It may have remained explicit, been reconstructed after a caption evidence gap, or replaced a conflicting input value. We introduce a fact-level protocol that follows fixed semantic targets through long chains, comparing each output separately with the original source and the readable evidence in its immediate input. Across three scene cohorts, 479 trajectories and 20 round trips, the protocol identifies source-aligned outputs following both evidence gaps and explicit contradictions. Context-conditioned detail analysis shows why these paths matter: a caption can retain the scene context without establishing a detail, and the next image can either recover the source value or contradict it. Matched embedding analysis provides a complementary view: when both readers detect a loss of support for the same fact, family-equal conditional shares with nondecreasing raw source cosine range from 64.7% to 100% across affected source families. A TIFA-style endpoint QA control declines from 0.948 to 0.823 for Z-Image and from 0.938 to 0.802 for Qwen-Image between rounds 1 and 20, while remaining unable to distinguish continuous support from later reconstruction. Controlled checks further change a repair assessment: grounding the intended object part reveals a benefit hidden by generic evaluation, while input checks show that broader description comparisons need not manipulate the omission they purport to repair. These results distinguish reconstruction success from evidence continuity and motivate reporting source agreement, immediate-input following and the actual target-fact change when assessing preservation and repair.",
+      "published": "2026-12-21T13:14:45Z",
+      "updated": "2026-12-21T13:14:45Z",
+      "arxiv_id": "2612.34741v1",
+      "abs_url": "http://arxiv.org/abs/2612.34741v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34741v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "图像描述与视觉推理",
+        "多模态融合",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 3,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "image captioning",
+        "image generation"
+      ],
+      "title_zh": "Beyond Source Agreement: Tracing Facts in Multimodal Telephone Games",
+      "summary_zh": "Repeated image captioning and text-to-image generation form a multimodal telephone game in which objects, attributes and relations pass between representations. Source-referenced scores quantify divergence, but do not identify how a currently supported fact reached that outcome. It may have remained explicit, been reconstructed after a caption evidence gap, or replaced a conflicting input value. We introduce a fact-level protocol that follows fixed semantic targets through long chains, comparing each output separately with the original source and the readable evidence in its immediate input. Across three scene cohorts, 479 trajectories and 20 round trips, the protocol identifies source-aligned outputs following both evidence gaps and explicit contradictions. Context-conditioned detail analysis shows why these paths matter: a caption can retain the scene context without establishing a detail, and the next image can either recover the source value or contradict it. Matched embedding analysis provides a complementary view: when both readers detect a loss of support for the same fact, family-equal conditional shares with nondecreasing raw source cosine range from 64.7% to 100% across affected source families. A TIFA-style endpoint QA control declines from 0.948 to 0.823 for Z-Image and from 0.938 to 0.802 for Qwen-Image between rounds 1 and 20, while remaining unable to distinguish continuous support from later reconstruction. Controlled checks further change a repair assessment: grounding the intended object part reveals a benefit hidden by generic evaluation, while input checks show that broader description comparisons need not manipulate the omission they purport to repair. These results distinguish reconstruction success from evidence continuity and motivate reporting source agreement, immediate-input following and the actual target-fact change when assessing preservation and repair."
+    },
+    {
+      "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+      "authors": [
+        "Han Qi",
+        "Wenhao Ding",
+        "Shuhong Zheng",
+        "Chaowei Xiao",
+        "Xinshuo Weng",
+        "Boris Ivanovic",
+        "Marco Pavone",
+        "Heng Yang",
+        "Sushant Veer"
+      ],
+      "summary": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful. Our study covers a broad range of WMs, including generative, like Cosmos Predict and Vista, and representation-predictive models, such as VJEPA-2. In our experiments, where we predict whether a safety critical scenario will occur or not using only pre-event observations on the Nexar dashcam dataset, we show that predictive features contributed by WMs improve safety assessment across all evaluated WM-VLM pairings. This benefit also transfers beyond the training dataset to unseen datasets. Our exploration of the design space to combine VLMs and WMs revealed that a simple latent-token concatenation achieves performance comparable to image-space conditioning and supports natural-language safety explanations. WM features improve F1 by 5.2-24.3 percentage points over matched VLM-only baselines across all nine WM-VLM pairings. Cosmos Predict + Qwen3-2B improves F1 over Qwen3-2B alone by up to 15.1 percentage points across three unseen datasets without target-dataset fine-tuning. These findings highlight the value of combining semantic reasoning and learned prediction for anticipatory driving safety.",
+      "published": "2026-12-21T12:57:26Z",
+      "updated": "2026-12-21T12:57:26Z",
+      "arxiv_id": "2612.34715v1",
+      "abs_url": "http://arxiv.org/abs/2612.34715v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34715v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "场景分类",
+        "视觉-语言模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "场景分类",
+      "score": 6,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA",
+        "vision language model",
+        "VLM"
+      ],
+      "title_zh": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+      "summary_zh": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful. Our study covers a broad range of WMs, including generative, like Cosmos Predict and Vista, and representation-predictive models, such as VJEPA-2. In our experiments, where we predict whether a safety critical scenario will occur or not using only pre-event observations on the Nexar dashcam dataset, we show that predictive features contributed by WMs improve safety assessment across all evaluated WM-VLM pairings. This benefit also transfers beyond the training dataset to unseen datasets. Our exploration of the design space to combine VLMs and WMs revealed that a simple latent-token concatenation achieves performance comparable to image-space conditioning and supports natural-language safety explanations. WM features improve F1 by 5.2-24.3 percentage points over matched VLM-only baselines across all nine WM-VLM pairings. Cosmos Predict + Qwen3-2B improves F1 over Qwen3-2B alone by up to 15.1 percentage points across three unseen datasets without target-dataset fine-tuning. These findings highlight the value of combining semantic reasoning and learned prediction for anticipatory driving safety."
+    },
+    {
+      "title": "Where Safety Lives in Joint Attention: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers",
+      "authors": [
+        "Wenchao Zhang",
+        "Dongjie Zhang",
+        "Wangjia Yu",
+        "Yimeng Zhou",
+        "Jizhong Han",
+        "Wei Mi",
+        "Xiaodan Zhang",
+        "Yangfan Zhou",
+        "Longtao Huang"
+      ],
+      "summary": "Multimodal Diffusion Transformers (MM-DiTs) have become a strong foundation for text-to-image generation, yet they can still produce unsafe content. Existing safety methods are primarily designed for U-Net diffusion models, where explicit cross-attention offers a natural interface for locating and editing unsafe concepts. In contrast, MM-DiTs instead mix text and image tokens through joint attention, leaving it unclear where unsafe semantics are represented and which components should be edited. To address this gap, we study safety in MM-DiTs from a localize-then-align perspective: we first use activation patching to identify the joint-attention components that control unsafe generation, and then restrict safety fine-tuning to them. Our analysis reveals that control over unsafe generation is highly localized. Across joint-attention components, the key-value (content-transport) projections are the most effective intervention targets, and patching them in only a few critical transformer blocks steers generation toward safe content nearly as effectively as patching all blocks. We then use this localization to guide safety fine-tuning. The text-side key-value projections prove to be the most reliable alignment target across multiple MM-DiT backbones and harm categories, so we restrict fine-tuning to them within their critical blocks. On SD3-M, this localized alignment matches or surpasses global fine-tuning on three of five safety benchmarks while better preserving benign quality with only a fraction of the trainable parameters, and it remains competitive with prior safety methods. These results provide mechanistic insight into where unsafe generation is controlled in MM-DiTs, together with a targeted, parameter-efficient strategy for safety alignment.",
+      "published": "2026-12-21T12:53:57Z",
+      "updated": "2026-12-21T12:53:57Z",
+      "arxiv_id": "2612.34704v1",
+      "abs_url": "http://arxiv.org/abs/2612.34704v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34704v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Accepted by AAAI 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "图像生成与重建",
+        "高效微调与轻量化",
+        "多模态融合",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 8,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "cross-attention",
+        "diffusion model",
+        "fine-tuning",
+        "image generation",
+        "transformer",
+        "U-Net"
+      ],
+      "title_zh": "Where Safety Lives in Joint Attention: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers",
+      "summary_zh": "Multimodal Diffusion Transformers (MM-DiTs) have become a strong foundation for text-to-image generation, yet they can still produce unsafe content. Existing safety methods are primarily designed for U-Net diffusion models, where explicit cross-attention offers a natural interface for locating and editing unsafe concepts. In contrast, MM-DiTs instead mix text and image tokens through joint attention, leaving it unclear where unsafe semantics are represented and which components should be edited. To address this gap, we study safety in MM-DiTs from a localize-then-align perspective: we first use activation patching to identify the joint-attention components that control unsafe generation, and then restrict safety fine-tuning to them. Our analysis reveals that control over unsafe generation is highly localized. Across joint-attention components, the key-value (content-transport) projections are the most effective intervention targets, and patching them in only a few critical transformer blocks steers generation toward safe content nearly as effectively as patching all blocks. We then use this localization to guide safety fine-tuning. The text-side key-value projections prove to be the most reliable alignment target across multiple MM-DiT backbones and harm categories, so we restrict fine-tuning to them within their critical blocks. On SD3-M, this localized alignment matches or surpasses global fine-tuning on three of five safety benchmarks while better preserving benign quality with only a fraction of the trainable parameters, and it remains competitive with prior safety methods. These results provide mechanistic insight into where unsafe generation is controlled in MM-DiTs, together with a targeted, parameter-efficient strategy for safety alignment."
+    },
+    {
+      "title": "Each Camera Teaches the Other: Cross-Sensor Feature Prediction for Semi-Supervised Visible-Infrared Perception",
+      "authors": [
+        "Prashant Pandey"
+      ],
+      "summary": "Labeling paired visible and infrared images is slow and costly. Semi-supervised learning eases this burden, yet current frameworks learn from unlabeled pairs only through task predictions such as pseudo-labels, and overlook a simple fact: the two images are pixel-aligned views of the same scene. We propose Cross-Sensor Supervision (CroSS), a training-only objective that turns this alignment into a dense, label-free target. At aligned locations, the features of each sensor learn to predict the teacher's features of the other sensor, whether or not a confident pseudo-label exists there. We show that, when the two sensors' noise is independent given the scene, this objective separates into an irreducible sensor-specific term and a term that only the shared scene content can lower. A complementary contrastive term organizes pseudo-labeled regions by class. Added to three semi-supervised frameworks, CroSS improves semantic segmentation on FMB in every setting, by up to 0.87 points of mean intersection-over-union, and object detection on M3FD by 0.86 points of average precision at 50% overlap, with no change to the deployed network.",
+      "published": "2026-12-21T11:27:35Z",
+      "updated": "2026-12-21T11:27:35Z",
+      "arxiv_id": "2612.34564v1",
+      "abs_url": "http://arxiv.org/abs/2612.34564v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34564v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "语义分割",
+        "小样本与域泛化",
+        "无监督与弱监督",
+        "数据集/评测"
+      ],
+      "topic": "目标检测",
+      "score": 5,
+      "anchor_terms": [
+        "semi-supervised"
+      ],
+      "matched_terms": [
+        "object detection",
+        "semantic segmentation",
+        "semi-supervised"
+      ],
+      "title_zh": "Each Camera Teaches the Other: Cross-Sensor Feature Prediction for Semi-Supervised Visible-Infrared Perception",
+      "summary_zh": "Labeling paired visible and infrared images is slow and costly. Semi-supervised learning eases this burden, yet current frameworks learn from unlabeled pairs only through task predictions such as pseudo-labels, and overlook a simple fact: the two images are pixel-aligned views of the same scene. We propose Cross-Sensor Supervision (CroSS), a training-only objective that turns this alignment into a dense, label-free target. At aligned locations, the features of each sensor learn to predict the teacher's features of the other sensor, whether or not a confident pseudo-label exists there. We show that, when the two sensors' noise is independent given the scene, this objective separates into an irreducible sensor-specific term and a term that only the shared scene content can lower. A complementary contrastive term organizes pseudo-labeled regions by class. Added to three semi-supervised frameworks, CroSS improves semantic segmentation on FMB in every setting, by up to 0.87 points of mean intersection-over-union, and object detection on M3FD by 0.86 points of average precision at 50% overlap, with no change to the deployed network."
+    },
+    {
+      "title": "UniCross: Unified Understanding and Generation across Satellite and Street Views",
+      "authors": [
+        "Zhexiao Xiong",
+        "Helen Lei",
+        "Tianyi Gao",
+        "Feng Qiao",
+        "Nathan Jacobs"
+      ],
+      "summary": "A model can relate a satellite image to a street-level panorama of the same place in two ways: it can reason about how the two views correspond, or it can generate one view from the other. Existing methods address the two abilities separately, and the unified multimodal model we build on answers cross-view orientation questions close to chance level. We observe that both abilities rest on one correspondence that the known camera position and heading determine in closed form. Cross-view questions supervise this correspondence at single points, and cross-view generation supervises it in every direction. We therefore present UniCross, a single model trained jointly on a family of cross-view understanding tasks and on cross-view generation. For understanding, UniCross answers cross-view questions on orientation, camera localization, image retrieval, object matching and object attribute recognition. For generation, it completes the full 360-degree panorama from the satellite image, a quarter of the panorama and a text description. On UrBench, at locations excluded from our training questions, UniCross raises the accuracy on the five corresponding tasks from 38.5% for its base model to 64.4%, and on orientation from 25.5% to 90.6%. On CVG-Text, the LPIPS of its generated region is 0.46, below the 0.56 of the best general image generator given the same inputs. Compared with single-task training on the same number of samples, joint training raises orientation accuracy by 7.6 points and brings the generated panoramas closer to the real ones in DINOv2 similarity. Our code will be publicly available.",
+      "published": "2026-12-20T23:00:02Z",
+      "updated": "2026-12-20T23:00:02Z",
+      "arxiv_id": "2612.33724v1",
+      "abs_url": "http://arxiv.org/abs/2612.33724v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33724v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "25 pages, 10 figures. Equal contribution: Zhexiao Xiong, Helen Lei, Tianyi Gao",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像检索",
+        "多模态融合"
+      ],
+      "topic": "图像检索",
+      "score": 5,
+      "anchor_terms": [
+        "image retrieval",
+        "satellite image"
+      ],
+      "matched_terms": [
+        "image retrieval",
+        "satellite",
+        "satellite image"
+      ],
+      "title_zh": "UniCross: Unified Understanding and Generation across Satellite and Street Views",
+      "summary_zh": "A model can relate a satellite image to a street-level panorama of the same place in two ways: it can reason about how the two views correspond, or it can generate one view from the other. Existing methods address the two abilities separately, and the unified multimodal model we build on answers cross-view orientation questions close to chance level. We observe that both abilities rest on one correspondence that the known camera position and heading determine in closed form. Cross-view questions supervise this correspondence at single points, and cross-view generation supervises it in every direction. We therefore present UniCross, a single model trained jointly on a family of cross-view understanding tasks and on cross-view generation. For understanding, UniCross answers cross-view questions on orientation, camera localization, image retrieval, object matching and object attribute recognition. For generation, it completes the full 360-degree panorama from the satellite image, a quarter of the panorama and a text description. On UrBench, at locations excluded from our training questions, UniCross raises the accuracy on the five corresponding tasks from 38.5% for its base model to 64.4%, and on orientation from 25.5% to 90.6%. On CVG-Text, the LPIPS of its generated region is 0.46, below the 0.56 of the best general image generator given the same inputs. Compared with single-task training on the same number of samples, joint training raises orientation accuracy by 7.6 points and brings the generated panoramas closer to the real ones in DINOv2 similarity. Our code will be publicly available."
+    },
+    {
+      "title": "Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins",
+      "authors": [
+        "Lucas Coimbra",
+        "Gustavo Moreira"
+      ],
+      "summary": "Promptable concept segmentation models such as SAM 3 can return geometrically precise masks for semantically wrong concepts: a poster person segmented as person, a statue, a reflection. CAFE established this dissociation in controlled benchmarks; we address the operational counterpart -- datasets these models have already produced. Re-querying the frozen generator with explicit confusable concepts yields a per-instance semantic competition margin (target score minus best confusable score on the same region) that ranks semantic errors far better than the model's own confidence. For person against {poster, statue, reflection, mannequin}, margin AUC is 0.933 in London (generator score 0.417, worse than chance), replicated without tuning in Brno (0.926 vs. 0.694; precision@10 1.00 vs. 0.20), and 0.875 on the full retail population. Negative margin occurred in 16/44 LLM-adjudicated errors and 0/251 real annotations (London+Brno). Blind human review by the authors, with metrics recomputed from the preserved labels for all 473 items behind these numbers, reproduces or exceeds them (margin AUC 0.939 in Brno; trigger precision 24/26 = 0.92, so the point criterion >= 0.90 passes but statistical superiority over 0.90 is not demonstrated). At the same review budget, the margin queue beats a DINO embedding kNN queue, the generator score, and random in every scope. On CAFE's human ground truth, an oracle competitor reaches AUC 0.904, while generic competitors fall below the generator score (0.739 vs. 0.865): the competitor must be an error hypothesis, not a guess. The validated contribution is restricted to person and, under a frozen protocol, car (AUC 0.846); bicycle and bench fail their gates. No inter-rater agreement statistic is claimed; the blinded 593-item package is released for independent checking.",
+      "published": "2026-12-20T18:13:21Z",
+      "updated": "2026-12-20T18:13:21Z",
+      "arxiv_id": "2612.33540v1",
+      "abs_url": "http://arxiv.org/abs/2612.33540v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33540v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "14 pages, 2 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "实例分割",
+        "开放词汇与开放集",
+        "视觉-语言模型",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 7,
+      "anchor_terms": [
+        "open-vocabulary"
+      ],
+      "matched_terms": [
+        "LLM",
+        "open-vocabulary",
+        "SAM"
+      ],
+      "title_zh": "Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins",
+      "summary_zh": "Promptable concept segmentation models such as SAM 3 can return geometrically precise masks for semantically wrong concepts: a poster person segmented as person, a statue, a reflection. CAFE established this dissociation in controlled benchmarks; we address the operational counterpart -- datasets these models have already produced. Re-querying the frozen generator with explicit confusable concepts yields a per-instance semantic competition margin (target score minus best confusable score on the same region) that ranks semantic errors far better than the model's own confidence. For person against {poster, statue, reflection, mannequin}, margin AUC is 0.933 in London (generator score 0.417, worse than chance), replicated without tuning in Brno (0.926 vs. 0.694; precision@10 1.00 vs. 0.20), and 0.875 on the full retail population. Negative margin occurred in 16/44 LLM-adjudicated errors and 0/251 real annotations (London+Brno). Blind human review by the authors, with metrics recomputed from the preserved labels for all 473 items behind these numbers, reproduces or exceeds them (margin AUC 0.939 in Brno; trigger precision 24/26 = 0.92, so the point criterion >= 0.90 passes but statistical superiority over 0.90 is not demonstrated). At the same review budget, the margin queue beats a DINO embedding kNN queue, the generator score, and random in every scope. On CAFE's human ground truth, an oracle competitor reaches AUC 0.904, while generic competitors fall below the generator score (0.739 vs. 0.865): the competitor must be an error hypothesis, not a guess. The validated contribution is restricted to person and, under a frozen protocol, car (AUC 0.846); bicycle and bench fail their gates. No inter-rater agreement statistic is claimed; the blinded 593-item package is released for independent checking."
+    },
+    {
+      "title": "Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era",
+      "authors": [
+        "Shichao Li",
+        "Xinyu Li",
+        "Jinghang Li"
+      ],
+      "summary": "Weakly-supervised video highlight detection (WSVHD) aims to localize highlight moments using only video-level labels. While Multimodal Large Language Models (MLLMs) possess strong reasoning capabilities, adapting them to WSVHD remains underexplored and is severely bottlenecked by sparse supervision and complex topic semantics. Conventional supervised fine-tuning (SFT) struggles under this signal scarcity, whereas semi-supervised approaches are constrained by static unlabeled datasets and laborious manual curation that stall rapid model iteration. To address this problem, we introduce a novel generative-adversarial post-training framework that drives MLLM performance improvement for WSVHD without human-curated unlabeled data. Rather than relying on isolated multiple instance learning, we introduce a generative model that co-evolves with the MLLM using an efficient video synthesis tool. Through parameter updates guided by Group Relative Policy Optimization (GRPO), the generative model moves beyond a static data generator and synthesizes realistic, topic-relevant training video clips to increase the MLLM's discriminative capability for WSVHD. Extensive experiments demonstrate that our co-evolutionary paradigm consistently outperforms standard supervised fine-tuning and classical semi-supervised learning, establishing new state-of-the-art performance for WSVHD across three public benchmarks. Code will be made publicly available.",
+      "published": "2026-12-20T14:12:32Z",
+      "updated": "2026-12-20T14:12:32Z",
+      "arxiv_id": "2612.33287v1",
+      "abs_url": "http://arxiv.org/abs/2612.33287v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33287v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "视觉-语言模型",
+        "无监督与弱监督",
+        "高效微调与轻量化",
+        "多模态融合",
+        "数据集/评测"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 8,
+      "anchor_terms": [
+        "semi-supervised"
+      ],
+      "matched_terms": [
+        "CLIP",
+        "fine-tuning",
+        "large language model",
+        "MLLM",
+        "multimodal large language model",
+        "semi-supervised"
+      ],
+      "title_zh": "Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era",
+      "summary_zh": "Weakly-supervised video highlight detection (WSVHD) aims to localize highlight moments using only video-level labels. While Multimodal Large Language Models (MLLMs) possess strong reasoning capabilities, adapting them to WSVHD remains underexplored and is severely bottlenecked by sparse supervision and complex topic semantics. Conventional supervised fine-tuning (SFT) struggles under this signal scarcity, whereas semi-supervised approaches are constrained by static unlabeled datasets and laborious manual curation that stall rapid model iteration. To address this problem, we introduce a novel generative-adversarial post-training framework that drives MLLM performance improvement for WSVHD without human-curated unlabeled data. Rather than relying on isolated multiple instance learning, we introduce a generative model that co-evolves with the MLLM using an efficient video synthesis tool. Through parameter updates guided by Group Relative Policy Optimization (GRPO), the generative model moves beyond a static data generator and synthesizes realistic, topic-relevant training video clips to increase the MLLM's discriminative capability for WSVHD. Extensive experiments demonstrate that our co-evolutionary paradigm consistently outperforms standard supervised fine-tuning and classical semi-supervised learning, establishing new state-of-the-art performance for WSVHD across three public benchmarks. Code will be made publicly available."
+    },
+    {
+      "title": "MapMT: Boosting Label Efficiency of Vectorized HD Map Construction via Semi-Supervised Learning",
+      "authors": [
+        "Jonas Merkert",
+        "Jan-Hendrik Pauls",
+        "Nils Alexander Rack",
+        "Alexander Blumberg",
+        "Richard Schwarzkopf",
+        "Frank Bieder",
+        "Christoph Stiller"
+      ],
+      "summary": "Online HD map construction predicts vectorized map elements from onboard camera images, but supervised training requires costly map annotations. Recent semi-supervised methods exploit unlabeled driving data through task-specific components such as scene reconstruction, temporal refinement, or repeated traversals of the same location. We show that generic semi-supervised learning principles achieve stronger results once they are adapted to vectorized maps. We present MapMT, a mean-teacher framework that combines consistency between clean teacher and strongly augmented student views, masking in image and BEV space, BEV feature consistency, and pseudo-label filtering with a Chamfer-distance NMS, together with a training schedule tailored to the EMA teacher. MapMT requires no architectural changes and applies to the single-shot MapTRv2 and MapQR as well as the temporal StreamMapNet. On Argoverse 2, it consistently improves all three models across all fractions of labeled data, by up to 8.6, 6.4, and 8.7 mAP points, respectively, and increases label efficiency by up to 2.5x. On nuScenes, MapTRv2 with MapMT matches the fully supervised baseline using half the labels and outperforms PseudoMapTrainer, which leverages additional datasets, sensors and models, across the majority of evaluation bins.",
+      "published": "2026-12-20T12:29:50Z",
+      "updated": "2026-12-20T12:29:50Z",
+      "arxiv_id": "2612.33195v1",
+      "abs_url": "http://arxiv.org/abs/2612.33195v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33195v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "无监督与弱监督",
+        "数据集/评测"
+      ],
+      "topic": "无监督与弱监督",
+      "score": 3,
+      "anchor_terms": [
+        "semi-supervised"
+      ],
+      "matched_terms": [
+        "semi-supervised"
+      ],
+      "title_zh": "MapMT: Boosting Label Efficiency of Vectorized HD Map Construction via Semi-Supervised Learning",
+      "summary_zh": "Online HD map construction predicts vectorized map elements from onboard camera images, but supervised training requires costly map annotations. Recent semi-supervised methods exploit unlabeled driving data through task-specific components such as scene reconstruction, temporal refinement, or repeated traversals of the same location. We show that generic semi-supervised learning principles achieve stronger results once they are adapted to vectorized maps. We present MapMT, a mean-teacher framework that combines consistency between clean teacher and strongly augmented student views, masking in image and BEV space, BEV feature consistency, and pseudo-label filtering with a Chamfer-distance NMS, together with a training schedule tailored to the EMA teacher. MapMT requires no architectural changes and applies to the single-shot MapTRv2 and MapQR as well as the temporal StreamMapNet. On Argoverse 2, it consistently improves all three models across all fractions of labeled data, by up to 8.6, 6.4, and 8.7 mAP points, respectively, and increases label efficiency by up to 2.5x. On nuScenes, MapTRv2 with MapMT matches the fully supervised baseline using half the labels and outperforms PseudoMapTrainer, which leverages additional datasets, sensors and models, across the majority of evaluation bins."
+    },
+    {
+      "title": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
+      "authors": [
+        "Deepank Kumar Singh",
+        "Anurag Nihal",
+        "Vedhus Hoskere"
+      ],
+      "summary": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric prompts, but each input creates distinct limitations for domain-specific applications. Text prompts fail for concepts outside the model's learned semantic space, while geometric prompts incorporating points and boxes require specifying the target in every query image. Few-shot semantic segmentation (FSS) addresses this challenge by specifying a novel category at inference from a small set of annotated support examples. Existing FSS methods follow one of two routes: (i) converting support examples into geometric prompts by matching support and query patch features in a frozen VFM, which improves generalization but underperforms on fine-grained targets due to coarse patch features; or (ii) learning an explicit concept representation through meta-learning on base classes, tens of labeled images, or learned text-token conditioning, which improves performance but limits cross-domain generalization. We therefore ask whether a single annotated example can define a transferable concept directly, without meta-learning, additional annotated data, or a class name. We show that a frozen SAM-3 can hold such a concept in its prompt space, a shared token sequence into which its text, geometric, and visual-exemplar encoders write. Fitting concept tokens in this space bypasses the text encoder entirely, and thus the language prior that limits generalization. We introduce AwSAM, a vocabulary-free FSS framework that fits a set of concept tokens from a single annotated example by test-time optimization. We further study external localization cues by pairing the fitted tokens with point prompts from a simple closed-form discriminant on VFM features. AwSAM sets a new state-of-the-art in one-shot vocabulary-free FSS across 12 diverse benchmarks, outperforming the strongest prior method by 11.3 mIoU.",
+      "published": "2026-12-20T10:41:22Z",
+      "updated": "2026-12-20T10:41:22Z",
+      "arxiv_id": "2612.33114v1",
+      "abs_url": "http://arxiv.org/abs/2612.33114v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33114v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Accepted at ICLR 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "实例分割",
+        "开放词汇与开放集",
+        "基础模型",
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 6,
+      "anchor_terms": [
+        "domain generalization"
+      ],
+      "matched_terms": [
+        "domain generalization",
+        "foundation model",
+        "SAM",
+        "semantic segmentation"
+      ],
+      "title_zh": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
+      "summary_zh": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric prompts, but each input creates distinct limitations for domain-specific applications. Text prompts fail for concepts outside the model's learned semantic space, while geometric prompts incorporating points and boxes require specifying the target in every query image. Few-shot semantic segmentation (FSS) addresses this challenge by specifying a novel category at inference from a small set of annotated support examples. Existing FSS methods follow one of two routes: (i) converting support examples into geometric prompts by matching support and query patch features in a frozen VFM, which improves generalization but underperforms on fine-grained targets due to coarse patch features; or (ii) learning an explicit concept representation through meta-learning on base classes, tens of labeled images, or learned text-token conditioning, which improves performance but limits cross-domain generalization. We therefore ask whether a single annotated example can define a transferable concept directly, without meta-learning, additional annotated data, or a class name. We show that a frozen SAM-3 can hold such a concept in its prompt space, a shared token sequence into which its text, geometric, and visual-exemplar encoders write. Fitting concept tokens in this space bypasses the text encoder entirely, and thus the language prior that limits generalization. We introduce AwSAM, a vocabulary-free FSS framework that fits a set of concept tokens from a single annotated example by test-time optimization. We further study external localization cues by pairing the fitted tokens with point prompts from a simple closed-form discriminant on VFM features. AwSAM sets a new state-of-the-art in one-shot vocabulary-free FSS across 12 diverse benchmarks, outperforming the strongest prior method by 11.3 mIoU."
+    },
+    {
+      "title": "EvoVAD: Data-Centric Recursive Self-Improvement for Video Anomaly Detection",
+      "authors": [
+        "Zihao Liu",
+        "Yulin Li",
+        "Li Jiang",
+        "Jian Zhao",
+        "Zhuotao Tian"
+      ],
+      "summary": "Real-world Video Anomaly Detection (VAD) requires detectors to adapt to dynamic environments, yet conventional models remain static during deployment. While recursive self-improvement (RSI) offers a promising solution, existing attempts face critical limitations: 1) relying on ground-truth supervision that is unavailable during deployment; 2) optimizing textual prompts, which is ineffective or impossible for lightweight detectors that remain irreplaceable in VAD; and 3) optimizing solely within training datasets, failing to adapt to unseen scenes. To overcome these limitations, we propose the first model-agnostic, data-centric RSI framework for VAD, EvoVAD, which shifts the optimizing target from prompts or memories to data. Guided by training-free uncertainty estimation, the proposed framework selects videos with high prediction uncertainty during deployment, and an Evolver Agent analyzes the scene and frame-level uncertainty to diagnose potential causes of misjudgment and synthesizes videos with different activities in the same scene. The synthesized videos form a dedicated dataset targeting the model's weaknesses, which is used to fine-tune the detector and initiate the next round of self-improvement. Extensive experiments on four mainstream VAD architectures across cross-domain, open-vocabulary, and open-world paradigms demonstrate that EvoVAD consistently achieves substantial performance gains. Code and models will be released to the public.",
+      "published": "2026-12-20T08:41:48Z",
+      "updated": "2026-12-20T08:41:48Z",
+      "arxiv_id": "2612.33025v1",
+      "abs_url": "http://arxiv.org/abs/2612.33025v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33025v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "10 pages, 9 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "开放词汇与开放集",
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "开放词汇与开放集",
+      "score": 5,
+      "anchor_terms": [
+        "open-vocabulary"
+      ],
+      "matched_terms": [
+        "anomaly detection",
+        "open-vocabulary"
+      ],
+      "title_zh": "EvoVAD: Data-Centric Recursive Self-Improvement for Video Anomaly Detection",
+      "summary_zh": "Real-world Video Anomaly Detection (VAD) requires detectors to adapt to dynamic environments, yet conventional models remain static during deployment. While recursive self-improvement (RSI) offers a promising solution, existing attempts face critical limitations: 1) relying on ground-truth supervision that is unavailable during deployment; 2) optimizing textual prompts, which is ineffective or impossible for lightweight detectors that remain irreplaceable in VAD; and 3) optimizing solely within training datasets, failing to adapt to unseen scenes. To overcome these limitations, we propose the first model-agnostic, data-centric RSI framework for VAD, EvoVAD, which shifts the optimizing target from prompts or memories to data. Guided by training-free uncertainty estimation, the proposed framework selects videos with high prediction uncertainty during deployment, and an Evolver Agent analyzes the scene and frame-level uncertainty to diagnose potential causes of misjudgment and synthesizes videos with different activities in the same scene. The synthesized videos form a dedicated dataset targeting the model's weaknesses, which is used to fine-tune the detector and initiate the next round of self-improvement. Extensive experiments on four mainstream VAD architectures across cross-domain, open-vocabulary, and open-world paradigms demonstrate that EvoVAD consistently achieves substantial performance gains. Code and models will be released to the public."
+    },
+    {
+      "title": "A Shared Causal Interface for Variable Binding Across Language Model Architectures",
+      "authors": [
+        "Xinlong Xu",
+        "Yoshua Y. Li"
+      ],
+      "summary": "Independently trained language models share compatible geometry for static factual knowledge, yet dynamic working memory (binding entities to mutable contextual roles) relies on low-rank representations whose underlying circuits vary across architectures. We ask whether independent models still converge on a shared causal interface for updating contextual state. Using role-contrast Procrustes alignment ($Φ_{\\mathrm{bind}}$), a closed-form scaled-orthogonal map fitted to residual differences for the same entity across roles, we test whether a mapped donor edit substitutes for a recipient's native counterfactual intervention. Across five 7B-12B families and 1.7B-30.5B scales spanning 2.5x residual width, $Φ_{\\mathrm{bind}}$ matches recipient-native edits across four core binding tasks (53-77% flip rates), tracks logical roles over surface order, and generalizes zero-shot to updating a seen role with an unseen fourth role. This binding subspace saturates by rank 32, survives erasing the top-128 semantic directions, and exhibits a functional double dissociation from entity-key alignment on factual versus contextual two-hop tasks. Transfer holds without self-attention (Mamba, RWKV-7), across sparse MoE (Qwen3-30B-A3B), across weight-tied looped depth (Ouro-2.6B) and their combination (Inkling-2-Mini), and without rotation across autoregressive post-training lineages. Finally, comparing from-scratch (LLaDA-1.5) and autoregressive-initialized (Dream-7B) masked-diffusion models shows that iterative denoising retains a compatible interface once edits persist across steps instead of being overwritten after a single pass. Representational convergence extends from static knowledge to a shared causal interface for dynamic working memory across modern sequence-modeling paradigms.",
+      "published": "2026-12-20T06:45:31Z",
+      "updated": "2026-12-20T06:45:31Z",
+      "arxiv_id": "2612.32943v1",
+      "abs_url": "http://arxiv.org/abs/2612.32943v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32943v1",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "基础模型",
+        "小样本与域泛化",
+        "高效微调与轻量化"
+      ],
+      "topic": "图像生成与重建",
+      "score": 5,
+      "anchor_terms": [
+        "Mamba"
+      ],
+      "matched_terms": [
+        "denoising",
+        "diffusion model",
+        "Mamba",
+        "self-attention",
+        "zero-shot"
+      ],
+      "title_zh": "A Shared Causal Interface for Variable Binding Across Language Model Architectures",
+      "summary_zh": "Independently trained language models share compatible geometry for static factual knowledge, yet dynamic working memory (binding entities to mutable contextual roles) relies on low-rank representations whose underlying circuits vary across architectures. We ask whether independent models still converge on a shared causal interface for updating contextual state. Using role-contrast Procrustes alignment ($Φ_{\\mathrm{bind}}$), a closed-form scaled-orthogonal map fitted to residual differences for the same entity across roles, we test whether a mapped donor edit substitutes for a recipient's native counterfactual intervention. Across five 7B-12B families and 1.7B-30.5B scales spanning 2.5x residual width, $Φ_{\\mathrm{bind}}$ matches recipient-native edits across four core binding tasks (53-77% flip rates), tracks logical roles over surface order, and generalizes zero-shot to updating a seen role with an unseen fourth role. This binding subspace saturates by rank 32, survives erasing the top-128 semantic directions, and exhibits a functional double dissociation from entity-key alignment on factual versus contextual two-hop tasks. Transfer holds without self-attention (Mamba, RWKV-7), across sparse MoE (Qwen3-30B-A3B), across weight-tied looped depth (Ouro-2.6B) and their combination (Inkling-2-Mini), and without rotation across autoregressive post-training lineages. Finally, comparing from-scratch (LLaDA-1.5) and autoregressive-initialized (Dream-7B) masked-diffusion models shows that iterative denoising retains a compatible interface once edits persist across steps instead of being overwritten after a single pass. Representational convergence extends from static knowledge to a shared causal interface for dynamic working memory across modern sequence-modeling paradigms."
+    }
+  ]
+}
