@@ -1,0 +1,2047 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T08:23:03.771900+00:00",
+  "timezone": "Asia/Shanghai",
+  "source": "arXiv",
+  "source_url": "https://arxiv.org/",
+  "query": "(cat:cs.CV OR cat:eess.IV OR cat:cs.AI OR cat:cs.LG OR cat:cs.MM OR cat:stat.ML)",
+  "total_fetched": 700,
+  "total_matched": 47,
+  "papers": [
+    {
+      "title": "DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation",
+      "authors": [
+        "Bingyin Mei",
+        "Alexander Ye",
+        "Aziel Huang",
+        "Kaiqi Liu",
+        "Haoqin Hong",
+        "Yuzhuo Chen",
+        "Weibang Wang",
+        "Yifan Dai",
+        "Jun Huang",
+        "Jie Huang",
+        "Chen Gong",
+        "Peiling Liu",
+        "Jiahao Yuan",
+        "Jialin Li"
+      ],
+      "summary": "Prompt expansion for text-to-image generation typically decodes text first and re-encodes it for the image generator. We present DRAFT (Detail Representations As Flow-generated continuous Text-latents), which generates a detailed description $D$ directly in the continuous space of a frozen text encoder and feeds it alongside the prompt $P$ into a pixel-space image flow within one shared model, reading $D$ out as text only when needed. A single backbone with 956M trainable parameters performs continuous description generation, parallel text read-out, and pixel-space image synthesis without an external generative language model or a VAE. We train DRAFT for 400k steps on over 23M curated prompt-detail-image triples; to improve image synthesis with few-step sampled descriptions, we branch DRAFT-R for the final 50k steps by conditioning part of its image training on descriptions sampled online by the model. With 100 text steps, DRAFT scores 81.87 on DPG-Bench and 64.46 on GenEval; with eight text steps, DRAFT-R reaches 84.57 and 69.02 and cuts end-to-end latency by 32% on a single A800. At the default sampling budgets, the continuous description and its re-encoded text read-out produce closely matched prompt-following scores, allowing users to inspect and edit the description in text to steer visual details before synthesis. For DRAFT-R, more text steps can improve word retention without improving GenEval. The code and annotations for all eight source datasets are publicly available via https://github.com/wolfvoid/DRAFT.",
+      "published": "2026-12-24T13:37:42Z",
+      "updated": "2026-12-24T13:37:42Z",
+      "arxiv_id": "2612.40975v1",
+      "abs_url": "http://arxiv.org/abs/2612.40975v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40975v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "36 pages. Code and data annotations: https://github.com/wolfvoid/DRAFT",
+      "code_url": "https://github.com/wolfvoid/DRAFT",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "图像生成与重建",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 3,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "image generation"
+      ],
+      "title_zh": "DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation",
+      "summary_zh": "Prompt expansion for text-to-image generation typically decodes text first and re-encodes it for the image generator. We present DRAFT (Detail Representations As Flow-generated continuous Text-latents), which generates a detailed description $D$ directly in the continuous space of a frozen text encoder and feeds it alongside the prompt $P$ into a pixel-space image flow within one shared model, reading $D$ out as text only when needed. A single backbone with 956M trainable parameters performs continuous description generation, parallel text read-out, and pixel-space image synthesis without an external generative language model or a VAE. We train DRAFT for 400k steps on over 23M curated prompt-detail-image triples; to improve image synthesis with few-step sampled descriptions, we branch DRAFT-R for the final 50k steps by conditioning part of its image training on descriptions sampled online by the model. With 100 text steps, DRAFT scores 81.87 on DPG-Bench and 64.46 on GenEval; with eight text steps, DRAFT-R reaches 84.57 and 69.02 and cuts end-to-end latency by 32% on a single A800. At the default sampling budgets, the continuous description and its re-encoded text read-out produce closely matched prompt-following scores, allowing users to inspect and edit the description in text to steer visual details before synthesis. For DRAFT-R, more text steps can improve word retention without improving GenEval. The code and annotations for all eight source datasets are publicly available via https://github.com/wolfvoid/DRAFT."
+    },
+    {
+      "title": "How Much of the Satellite-Poverty Temporal Gap Is Survey Noise? Measuring and Respecting the Label-Noise Ceiling",
+      "authors": [
+        "Shammo Biswas",
+        "Md. Fahmid-Ul-Alam Juboraj",
+        "Md. Golam Rabiul Alam",
+        "Md. Ashraful Alam"
+      ],
+      "summary": "Satellite imagery can map local wealth where household surveys are sparse, but predicting wealth change, which program evaluation and monitoring require, is much harder. We show that much of this gap lies in the labels. Each \"ground truth\" averages the asset index of only about 20 surveyed households, so differencing two rounds compounds their sampling noise while the true signal is far weaker. We introduce SANE (Survey-Anchored Noise Estimation), which estimates the household variance behind this noise from public labels alone and fixes a deep regressor's label-noise variance at each cluster's survey sample size. The estimated variance yields a reliability bound on the $r^2$ any predictor can achieve and a decomposition attributing 30% of the level-to-change gap to sampling noise, and fused survey-satellite estimates have 12.2% lower MSE than the survey's own labels against later surveys at matched locations. Our foundation-model variant, SANE-F, reaches $r^2 = 0.74$ for wealth levels, yet cluster-level change prediction stays near zero across models: ResNet SANE reaches $r^2 = 0.004$ against a reliability bound of 0.678. Aggregated to time-stable districts, where labels are reliable, differenced predictions reach $r^2$ = 0.10-0.20. On SustainBench's five-country LSMS household panel, about half the change-label variance is still sampling noise, and differenced predictions of our DHS-trained models explain essentially none of it. Wealth change should therefore be reported only at scales the survey design supports: detecting a 0.2 SD change requires pooling about 140 clusters per round.",
+      "published": "2026-12-24T13:21:00Z",
+      "updated": "2026-12-24T13:21:00Z",
+      "arxiv_id": "2612.40961v1",
+      "abs_url": "http://arxiv.org/abs/2612.40961v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40961v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "comment": "Extended version of the paper accepted to AAAI 2027 (Special Track on AI for Social Impact), with supplementary Sections A-P. 38 pages. Code: https://github.com/shammo-biswas/survey-noise-ceiling",
+      "code_url": "https://github.com/shammo-biswas/survey-noise-ceiling",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "数据集/评测"
+      ],
+      "topic": "数据集/评测",
+      "score": 4,
+      "anchor_terms": [
+        "satellite image",
+        "satellite imagery",
+        "temporal"
+      ],
+      "matched_terms": [
+        "satellite",
+        "satellite image",
+        "satellite imagery",
+        "temporal"
+      ],
+      "title_zh": "How Much of the Satellite-Poverty Temporal Gap Is Survey Noise? Measuring and Respecting the Label-Noise Ceiling",
+      "summary_zh": "Satellite imagery can map local wealth where household surveys are sparse, but predicting wealth change, which program evaluation and monitoring require, is much harder. We show that much of this gap lies in the labels. Each \"ground truth\" averages the asset index of only about 20 surveyed households, so differencing two rounds compounds their sampling noise while the true signal is far weaker. We introduce SANE (Survey-Anchored Noise Estimation), which estimates the household variance behind this noise from public labels alone and fixes a deep regressor's label-noise variance at each cluster's survey sample size. The estimated variance yields a reliability bound on the $r^2$ any predictor can achieve and a decomposition attributing 30% of the level-to-change gap to sampling noise, and fused survey-satellite estimates have 12.2% lower MSE than the survey's own labels against later surveys at matched locations. Our foundation-model variant, SANE-F, reaches $r^2 = 0.74$ for wealth levels, yet cluster-level change prediction stays near zero across models: ResNet SANE reaches $r^2 = 0.004$ against a reliability bound of 0.678. Aggregated to time-stable districts, where labels are reliable, differenced predictions reach $r^2$ = 0.10-0.20. On SustainBench's five-country LSMS household panel, about half the change-label variance is still sampling noise, and differenced predictions of our DHS-trained models explain essentially none of it. Wealth change should therefore be reported only at scales the survey design supports: detecting a 0.2 SD change requires pooling about 140 clusters per round."
+    },
+    {
+      "title": "AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models",
+      "authors": [
+        "Tianyi Ma",
+        "Xinyi Xu",
+        "Xurui Li",
+        "Dayou Huang",
+        "Yu Zhou"
+      ],
+      "summary": "Large multimodal models for industrial anomaly detection use high-resolution multi-crop inputs to capture global structure and local details. However, the additional visual tokens substantially increase computational cost. Existing pruning methods exploit relationships among visual tokens or LLM attention. Yet uniform pruning across crops may discard anomaly evidence, and shallow attention can be affected by positional bias. We propose AnomalyPruning, a two-stage visual token pruning framework that consists of pre-LLM redundancy reduction and task-relevant token selection within the LLM. First, we introduce Redundancy-Aware Budget Allocation, which estimates the redundancy of each crop. Based on the redundancy of each crop, we adaptively allocate token budgets across crops for pre-LLM pruning. Second, Attention-Distilled Token Pruning trains a lightweight shallow branch to predict deep-layer text-to-vision attention, enabling accurate task-relevant selection at the shallow layer. Experiments with LLaVA-OneVision-7B on MVTec AD and MMAD demonstrate an improved trade-off between classification accuracy and latency. At a 70% target pruning ratio, AnomalyPruning achieves 91.01% accuracy on MVTec AD, only 0.17 percentage points below the unpruned model, while reducing latency by 67.63%. On MMAD, it increases accuracy from 60.85% to 62.02% and reduces latency by 64.21%. Code is available at https://github.com/HUST-SLOW/AnomalyPruning.",
+      "published": "2026-12-24T05:15:56Z",
+      "updated": "2026-12-24T05:15:56Z",
+      "arxiv_id": "2612.40326v1",
+      "abs_url": "http://arxiv.org/abs/2612.40326v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40326v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "https://github.com/HUST-SLOW/AnomalyPruning",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "视觉-语言模型",
+        "高效微调与轻量化",
+        "多模态融合"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 5,
+      "anchor_terms": [
+        "crop"
+      ],
+      "matched_terms": [
+        "anomaly detection",
+        "crop",
+        "LLaVA",
+        "LLM"
+      ],
+      "title_zh": "AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models",
+      "summary_zh": "Large multimodal models for industrial anomaly detection use high-resolution multi-crop inputs to capture global structure and local details. However, the additional visual tokens substantially increase computational cost. Existing pruning methods exploit relationships among visual tokens or LLM attention. Yet uniform pruning across crops may discard anomaly evidence, and shallow attention can be affected by positional bias. We propose AnomalyPruning, a two-stage visual token pruning framework that consists of pre-LLM redundancy reduction and task-relevant token selection within the LLM. First, we introduce Redundancy-Aware Budget Allocation, which estimates the redundancy of each crop. Based on the redundancy of each crop, we adaptively allocate token budgets across crops for pre-LLM pruning. Second, Attention-Distilled Token Pruning trains a lightweight shallow branch to predict deep-layer text-to-vision attention, enabling accurate task-relevant selection at the shallow layer. Experiments with LLaVA-OneVision-7B on MVTec AD and MMAD demonstrate an improved trade-off between classification accuracy and latency. At a 70% target pruning ratio, AnomalyPruning achieves 91.01% accuracy on MVTec AD, only 0.17 percentage points below the unpruned model, while reducing latency by 67.63%. On MMAD, it increases accuracy from 60.85% to 62.02% and reduces latency by 64.21%. Code is available at https://github.com/HUST-SLOW/AnomalyPruning."
+    },
+    {
+      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+      "authors": [
+        "Muhammad Fazlur Rahman",
+        "Kemas Zakaria",
+        "Joost Ellerbroek",
+        "Jacco Hoekstra"
+      ],
+      "summary": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target. This paper formulates the requirement as the set of CNS configurations for which the loss-of-separation (LoS) probability does not exceed $10^{-3}$ across a specified encounter domain. Its boundary is estimated using level-set estimation with a mixed-variable Gaussian process. Analytical benchmarks demonstrate the benefit of correlating discrete categories and support the selection of dimension-wise hypersphere correlations. A campaign of 500 simulated configurations over six variables then evaluates a CDR system using Modified Voltage Potential resolution and probabilistic recovery. Velocity accuracy is the principal constraint, while shallow encounters constrain reception probability and fast head-on encounters constrain surveillance range. A practical specification is selected with a reception probability of at least 0.8, a surveillance range of at least 1.25 km, and position and velocity accuracy bounds of 30 m and 3 m/s or better. Independent simulations support this specification at the tested configurations, although uncertainty remains elsewhere in the estimated set. The framework provides a system-design tool for deriving joint CNS requirements conditional on the CDR system, uncertainty models, and encounter domain.",
+      "published": "2026-12-23T18:37:43Z",
+      "updated": "2026-12-23T18:37:43Z",
+      "arxiv_id": "2612.39707v1",
+      "abs_url": "http://arxiv.org/abs/2612.39707v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39707v1",
+      "primary_category": "eess.SY",
+      "categories": [
+        "eess.SY",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "comment": "49 pages, 14 figures, 2 tables. Submitted to Transportation Research Part C: Emerging Technologies. Code: https://github.com/fazlurnu/MixedVarLSE",
+      "code_url": "https://github.com/fazlurnu/MixedVarLSE",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "无人机/UAV",
+      "score": 4,
+      "anchor_terms": [
+        "UAV"
+      ],
+      "matched_terms": [
+        "aerial",
+        "UAV"
+      ],
+      "title_zh": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+      "summary_zh": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target. This paper formulates the requirement as the set of CNS configurations for which the loss-of-separation (LoS) probability does not exceed $10^{-3}$ across a specified encounter domain. Its boundary is estimated using level-set estimation with a mixed-variable Gaussian process. Analytical benchmarks demonstrate the benefit of correlating discrete categories and support the selection of dimension-wise hypersphere correlations. A campaign of 500 simulated configurations over six variables then evaluates a CDR system using Modified Voltage Potential resolution and probabilistic recovery. Velocity accuracy is the principal constraint, while shallow encounters constrain reception probability and fast head-on encounters constrain surveillance range. A practical specification is selected with a reception probability of at least 0.8, a surveillance range of at least 1.25 km, and position and velocity accuracy bounds of 30 m and 3 m/s or better. Independent simulations support this specification at the tested configurations, although uncertainty remains elsewhere in the estimated set. The framework provides a system-design tool for deriving joint CNS requirements conditional on the CDR system, uncertainty models, and encounter domain."
+    },
+    {
+      "title": "Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models",
+      "authors": [
+        "Mehran Tarif",
+        "Fatemeh Moradi",
+        "Mohammadhossein Homaei",
+        "Davide Quaglia"
+      ],
+      "summary": "A crater lit from one side looks like a dome lit from the other. Humans resolve this ambiguity by assuming that light comes from above. We show that many monocular depth foundation models behave as if they made the same assumption, and that this has a practical cost. Maps and orthophotos are shown north up, so at northern latitudes the Sun is near the bottom of the image, and some of these models turn ridges into valleys. We use orbital images of Mars and the Moon and aerial images of Earth, where terrain models give the true relief. Each terrain tile is shown to a model in 12 orientations, and we count how often the sign of the predicted relief flips when the light moves from the top of the image to the bottom. The main tests were specified in advance, on sites chosen by written rules before any result was seen. On six new Mars sites, 17 of 21 models show a light-from-above prior. Of those 17, 14 show it again on six lunar sites and 12 on six Swiss sites in colour. Both meet the pre-specified 70%; the Moon falls below it under a Bonferroni correction and Earth under its pre-specified Holm correction. When we render the true terrain and move only the light, all 21 models show the prior on Mars. Turning the terrain under a fixed light also changes predictions, but about equally in both directions. In a post-hoc analysis, a plain 180-degree rotation raises accuracy on the Swiss tiles for 20 of 21 models, by up to 33 points. We release the planetary tiles, the code and all per-image results.",
+      "published": "2026-12-23T16:47:26Z",
+      "updated": "2026-12-23T16:47:26Z",
+      "arxiv_id": "2612.39485v1",
+      "abs_url": "http://arxiv.org/abs/2612.39485v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39485v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "22 pages, 7 figures, 23 tables, including supplementary material. Code: https://github.com/mehran-tarif/light-from-above-depth ; Data: https://doi.org/10.5281/zenodo.25573291",
+      "code_url": "https://github.com/mehran-tarif/light-from-above-depth",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "基础模型",
+        "光学遥感",
+        "无人机/UAV"
+      ],
+      "topic": "基础模型",
+      "score": 5,
+      "anchor_terms": [
+        "aerial image",
+        "aerial images",
+        "foundation model"
+      ],
+      "matched_terms": [
+        "aerial",
+        "aerial image",
+        "aerial images",
+        "foundation model"
+      ],
+      "title_zh": "Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models",
+      "summary_zh": "A crater lit from one side looks like a dome lit from the other. Humans resolve this ambiguity by assuming that light comes from above. We show that many monocular depth foundation models behave as if they made the same assumption, and that this has a practical cost. Maps and orthophotos are shown north up, so at northern latitudes the Sun is near the bottom of the image, and some of these models turn ridges into valleys. We use orbital images of Mars and the Moon and aerial images of Earth, where terrain models give the true relief. Each terrain tile is shown to a model in 12 orientations, and we count how often the sign of the predicted relief flips when the light moves from the top of the image to the bottom. The main tests were specified in advance, on sites chosen by written rules before any result was seen. On six new Mars sites, 17 of 21 models show a light-from-above prior. Of those 17, 14 show it again on six lunar sites and 12 on six Swiss sites in colour. Both meet the pre-specified 70%; the Moon falls below it under a Bonferroni correction and Earth under its pre-specified Holm correction. When we render the true terrain and move only the light, all 21 models show the prior on Mars. Turning the terrain under a fixed light also changes predictions, but about equally in both directions. In a post-hoc analysis, a plain 180-degree rotation raises accuracy on the Swiss tiles for 20 of 21 models, by up to 33 points. We release the planetary tiles, the code and all per-image results."
+    },
+    {
+      "title": "CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking",
+      "authors": [
+        "Hongrui Liang",
+        "Yunfeng Yan"
+      ],
+      "summary": "Dual-modality tracking over visible and thermal infrared imagery relies on current-frame appearance matching and therefore loses targets during prolonged simultaneous outages. To bridge such outages, we propose CoastWM, a 17.69M-parameter Cross-Modal Outage-Aware Spatiotemporal World Model pairing a frozen dual-modality observer with a learnable dynamics module. From a short observation history, CoastWM sequentially predicts optical flow, warps observer features via forward splatting to estimate relative 3D point maps, and generates future latent features. Differential template readout decodes these latent features into multi-step motion priors, followed by damped velocity extrapolation beyond the rollout horizon. During online inference, pixel-level self-detection, on-demand rollout, and anti-deadlock gating coordinate tracking, coasting, and relocking without external outage flags. Evaluations on LasHeR, zero-shot VTUAV sequences, and real-world unmanned aerial vehicle clips show that CoastWM outperforms larger Transformer trackers under dual-modality outages while preserving clean-sequence accuracy at low rollout overhead. The project page, code, and pretrained models are available at https://liang208263769-bit.github.io/CoastWM.",
+      "published": "2026-12-23T13:48:40Z",
+      "updated": "2026-12-23T13:48:40Z",
+      "arxiv_id": "2612.39117v1",
+      "abs_url": "http://arxiv.org/abs/2612.39117v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39117v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "10 pages, 7 figures, 6 tables. Project page: https://liang208263769-bit.github.io/CoastWM ; Code: https://github.com/liang208263769-bit/CoastWM ; Models: https://huggingface.co/liang208263769-bit/CoastWM",
+      "code_url": "https://github.com/liang208263769-bit/CoastWM",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "多模态融合",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 8,
+      "anchor_terms": [
+        "CLIP"
+      ],
+      "matched_terms": [
+        "aerial",
+        "CLIP",
+        "thermal infrared",
+        "transformer",
+        "unmanned aerial vehicle",
+        "zero-shot"
+      ],
+      "title_zh": "CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking",
+      "summary_zh": "Dual-modality tracking over visible and thermal infrared imagery relies on current-frame appearance matching and therefore loses targets during prolonged simultaneous outages. To bridge such outages, we propose CoastWM, a 17.69M-parameter Cross-Modal Outage-Aware Spatiotemporal World Model pairing a frozen dual-modality observer with a learnable dynamics module. From a short observation history, CoastWM sequentially predicts optical flow, warps observer features via forward splatting to estimate relative 3D point maps, and generates future latent features. Differential template readout decodes these latent features into multi-step motion priors, followed by damped velocity extrapolation beyond the rollout horizon. During online inference, pixel-level self-detection, on-demand rollout, and anti-deadlock gating coordinate tracking, coasting, and relocking without external outage flags. Evaluations on LasHeR, zero-shot VTUAV sequences, and real-world unmanned aerial vehicle clips show that CoastWM outperforms larger Transformer trackers under dual-modality outages while preserving clean-sequence accuracy at low rollout overhead. The project page, code, and pretrained models are available at https://liang208263769-bit.github.io/CoastWM."
+    },
+    {
+      "title": "IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation",
+      "authors": [
+        "Hong Hong",
+        "Feiyu Liao",
+        "Haitao Wang",
+        "Guowei Zou",
+        "Yukun Qian",
+        "Hejun Wu"
+      ],
+      "summary": "Aerial image-goal navigation requires a drone to fly to the location where a single goal image was taken. Existing world-model-based methods imagine the future views of many candidate trajectories, score each one against the goal image, and select the best. However, this score compresses the visual discrepancy between the imagined view and the goal image into a scalar, discarding the direction in which the trajectory should be corrected. As a result, these methods must evaluate many candidates to compensate, which leads to heavy computation and high planning latency. To address this limitation, we propose Imagine-Compare-Correct (IC$^2$), which reformulates trajectory planning as discrepancy-guided trajectory correction. Specifically, IC$^2$ imagines a trajectory's endpoint view with a frozen world model, and a lightweight comparator predicts a position and heading correction from its discrepancy with the goal image. This lets IC$^2$ directly use the directional information in the visual discrepancy to correct the trajectory, with very few world-model rollouts. Extensive offline and closed-loop simulation experiments show that IC$^2$ outperforms state-of-the-art methods, improving navigation performance substantially while using more than an order of magnitude fewer world-model rollouts.",
+      "published": "2026-12-23T09:26:15Z",
+      "updated": "2026-12-23T09:26:15Z",
+      "arxiv_id": "2612.38689v1",
+      "abs_url": "http://arxiv.org/abs/2612.38689v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38689v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "comment": "19 pages. Project page: https://honghongres.github.io/ic2/ Code: https://github.com/honghongdev/ic2",
+      "code_url": "https://github.com/honghongdev/ic2",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "高效微调与轻量化",
+        "无人机/UAV"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 5,
+      "anchor_terms": [
+        "aerial image",
+        "drone"
+      ],
+      "matched_terms": [
+        "aerial",
+        "aerial image",
+        "drone"
+      ],
+      "title_zh": "IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation",
+      "summary_zh": "Aerial image-goal navigation requires a drone to fly to the location where a single goal image was taken. Existing world-model-based methods imagine the future views of many candidate trajectories, score each one against the goal image, and select the best. However, this score compresses the visual discrepancy between the imagined view and the goal image into a scalar, discarding the direction in which the trajectory should be corrected. As a result, these methods must evaluate many candidates to compensate, which leads to heavy computation and high planning latency. To address this limitation, we propose Imagine-Compare-Correct (IC$^2$), which reformulates trajectory planning as discrepancy-guided trajectory correction. Specifically, IC$^2$ imagines a trajectory's endpoint view with a frozen world model, and a lightweight comparator predicts a position and heading correction from its discrepancy with the goal image. This lets IC$^2$ directly use the directional information in the visual discrepancy to correct the trajectory, with very few world-model rollouts. Extensive offline and closed-loop simulation experiments show that IC$^2$ outperforms state-of-the-art methods, improving navigation performance substantially while using more than an order of magnitude fewer world-model rollouts."
+    },
+    {
+      "title": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
+      "authors": [
+        "Georgios Athanasiou",
+        "Carmen Oliver Huidobro",
+        "Christian Lange",
+        "Choukouriyah Arinloye",
+        "Ioannis Papoutsis",
+        "Oscar J Pellicier",
+        "Gustau Camps Valls",
+        "Nikolaos Ioannis Bountos",
+        "Shruti Nath",
+        "Kai Hendrik Cohrs"
+      ],
+      "summary": "Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model. We treat every layer of every frozen GFM as one pool of candidate members and propose Mixture of Earths (MoEarths), a framework in which the downstream task decides which members to fuse and how many, by ranking members with the task's labels and choosing their number on validation. We compare its task-driven instances with fixed fusion and with selection by predefined rules or representation similarity, on Tessera, CopernicusFM and DINOv3-SAT, five GEO-Bench-2 tasks and a linear probe. The only family whose methods is not outperformed beyond seed noise by any single-model or concatenation baseline is the task-driven selection. Its best instance, a top-k router with learned gates, improves on it by up to 7.6 mIoU over the best single layer chosen on validation, matches or exceeds every single-model and concatenation baseline on all five tasks, and keeps only the dominant model when one suffices.",
+      "published": "2026-12-24T16:54:40Z",
+      "updated": "2026-12-24T16:54:40Z",
+      "arxiv_id": "2612.41252v1",
+      "abs_url": "http://arxiv.org/abs/2612.41252v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41252v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型"
+      ],
+      "topic": "基础模型",
+      "score": 16,
+      "anchor_terms": [
+        "earth observation",
+        "foundation model",
+        "geospatial",
+        "geospatial foundation",
+        "geospatial foundation model"
+      ],
+      "matched_terms": [
+        "earth observation",
+        "foundation model",
+        "geospatial",
+        "geospatial foundation",
+        "geospatial foundation model",
+        "GFM"
+      ],
+      "title_zh": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
+      "summary_zh": "Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model. We treat every layer of every frozen GFM as one pool of candidate members and propose Mixture of Earths (MoEarths), a framework in which the downstream task decides which members to fuse and how many, by ranking members with the task's labels and choosing their number on validation. We compare its task-driven instances with fixed fusion and with selection by predefined rules or representation similarity, on Tessera, CopernicusFM and DINOv3-SAT, five GEO-Bench-2 tasks and a linear probe. The only family whose methods is not outperformed beyond seed noise by any single-model or concatenation baseline is the task-driven selection. Its best instance, a top-k router with learned gates, improves on it by up to 7.6 mIoU over the best single layer chosen on validation, matches or exceeds every single-model and concatenation baseline on all five tasks, and keeps only the dominant model when one suffices."
+    },
+    {
+      "title": "$S^2$-POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection",
+      "authors": [
+        "Rongsheng Xie",
+        "Shiman He",
+        "Shun Zhao",
+        "Changan Li",
+        "Miao Li",
+        "Nuo Chen"
+      ],
+      "summary": "Event-based small object detection (EVSOD) is crucial for scenarios involving high-speed motion and complex backgrounds, such as anti-UAV applications. Since small objects lack appearance cues, existing methods formulate detection as spatiotemporal segmentation. However, they treat polarity merely as a binary input, overlooking the motion cues it encodes. To address this limitation, we propose $S^2$-POEM, a novel spiking sparse convolutional framework for EVSOD. At its core is a POlarity-Encoded Motion learning module (POEM), which decouples positive and negative polarities and leverages spiking neural dynamics to model their asynchronous interactions, thereby enhancing motion-consistent target responses. Moreover, we introduce an Adaptive Integer Leaky Integrate-and-Fire (AI-LIF) neuron, which adapts its leakage dynamics based on event features to accommodate heterogeneous motion patterns. By integrating polarity-encoded motion learning with sparse spike-driven computation, our framework significantly improves feature discrimination while preserving event sparsity, temporal acuity, and inference efficiency. Experiments on the EV-UAV dataset demonstrate that $S^2$-POEM consistently outperforms state-of-the-art methods, achieving improvements of 15.03% in IoU and 9.45% in accuracy while delivering superior computational efficiency. These results further validate the effectiveness of spiking neural dynamics as a native and parameter-efficient mechanism for polarity-encoded motion learning.",
+      "published": "2026-12-24T15:57:08Z",
+      "updated": "2026-12-24T15:57:08Z",
+      "arxiv_id": "2612.41171v1",
+      "abs_url": "http://arxiv.org/abs/2612.41171v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41171v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Accepted by AAAI 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "高效微调与轻量化",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "目标检测",
+      "score": 6,
+      "anchor_terms": [
+        "object detection",
+        "small object",
+        "UAV"
+      ],
+      "matched_terms": [
+        "object detection",
+        "small object",
+        "UAV"
+      ],
+      "title_zh": "$S^2$-POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection",
+      "summary_zh": "Event-based small object detection (EVSOD) is crucial for scenarios involving high-speed motion and complex backgrounds, such as anti-UAV applications. Since small objects lack appearance cues, existing methods formulate detection as spatiotemporal segmentation. However, they treat polarity merely as a binary input, overlooking the motion cues it encodes. To address this limitation, we propose $S^2$-POEM, a novel spiking sparse convolutional framework for EVSOD. At its core is a POlarity-Encoded Motion learning module (POEM), which decouples positive and negative polarities and leverages spiking neural dynamics to model their asynchronous interactions, thereby enhancing motion-consistent target responses. Moreover, we introduce an Adaptive Integer Leaky Integrate-and-Fire (AI-LIF) neuron, which adapts its leakage dynamics based on event features to accommodate heterogeneous motion patterns. By integrating polarity-encoded motion learning with sparse spike-driven computation, our framework significantly improves feature discrimination while preserving event sparsity, temporal acuity, and inference efficiency. Experiments on the EV-UAV dataset demonstrate that $S^2$-POEM consistently outperforms state-of-the-art methods, achieving improvements of 15.03% in IoU and 9.45% in accuracy while delivering superior computational efficiency. These results further validate the effectiveness of spiking neural dynamics as a native and parameter-efficient mechanism for polarity-encoded motion learning."
+    },
+    {
+      "title": "ARTIST: Acceleration-Regularized Trajectories for Joint Motion Deblurring and One-Step Generative Space-Time Video Super-Resolution",
+      "authors": [
+        "Alessio Spagnoletti",
+        "Yanhao Li",
+        "Pablo Arias",
+        "Gabriele Facciolo",
+        "Marcelo Pereyra",
+        "Andrés Almansa"
+      ],
+      "summary": "Videos recorded at a low frame rate with long exposures are often motion-blurred, temporally aliased and of poor spatial resolution. Recovering a sharp video from such observations is severely ill-posed: it requires jointly deblurring and super-resolving them to a higher frame rate and pixel resolution. We propose ARTIST, the first one-step generative model for joint motion deblurring and space-time video super-resolution. We first analyze the temporal problem with variational models. Total-variation regularization favors objects that jump or vanish between frames. Penalizing the curvature of space-time isosurfaces restores continuous motion, but only when objects move less than their own size between frames, a limit we trace to the discretization of the curvature. Regularizing the acceleration of explicit trajectories removes this limit. We parameterize these trajectories with forward and backward optical flows coupled by a consistency term, yielding a regularizer that needs no training beyond an off-the-shelf optical-flow estimator, outperforms all variational priors by a large margin, and adapts to any exposure and frame-rate factor. Building on this regularizer, ARTIST solves the temporal problem on the low-resolution grid, where the observations constrain the video most, and restores spatial detail with a one-step video diffusion transformer adapted to the task by LoRA fine-tuning. It sets the state of the art for joint $\\times4$ and $\\times8$ space-time super-resolution, generalizes to temporal factors unseen in training, and converts real blurry videos into sharp 4K footage at four times the original frame rate.",
+      "published": "2026-12-24T15:46:06Z",
+      "updated": "2026-12-24T15:46:06Z",
+      "arxiv_id": "2612.41152v1",
+      "abs_url": "http://arxiv.org/abs/2612.41152v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41152v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "31 pages",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "高效微调与轻量化"
+      ],
+      "topic": "图像生成与重建",
+      "score": 6,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA",
+        "super-resolution",
+        "transformer"
+      ],
+      "title_zh": "ARTIST: Acceleration-Regularized Trajectories for Joint Motion Deblurring and One-Step Generative Space-Time Video Super-Resolution",
+      "summary_zh": "Videos recorded at a low frame rate with long exposures are often motion-blurred, temporally aliased and of poor spatial resolution. Recovering a sharp video from such observations is severely ill-posed: it requires jointly deblurring and super-resolving them to a higher frame rate and pixel resolution. We propose ARTIST, the first one-step generative model for joint motion deblurring and space-time video super-resolution. We first analyze the temporal problem with variational models. Total-variation regularization favors objects that jump or vanish between frames. Penalizing the curvature of space-time isosurfaces restores continuous motion, but only when objects move less than their own size between frames, a limit we trace to the discretization of the curvature. Regularizing the acceleration of explicit trajectories removes this limit. We parameterize these trajectories with forward and backward optical flows coupled by a consistency term, yielding a regularizer that needs no training beyond an off-the-shelf optical-flow estimator, outperforms all variational priors by a large margin, and adapts to any exposure and frame-rate factor. Building on this regularizer, ARTIST solves the temporal problem on the low-resolution grid, where the observations constrain the video most, and restores spatial detail with a one-step video diffusion transformer adapted to the task by LoRA fine-tuning. It sets the state of the art for joint $\\times4$ and $\\times8$ space-time super-resolution, generalizes to temporal factors unseen in training, and converts real blurry videos into sharp 4K footage at four times the original frame rate."
+    },
+    {
+      "title": "SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation",
+      "authors": [
+        "Bikash C. Mahato",
+        "Gulab Singh"
+      ],
+      "summary": "Glacier facies segmentation in Synthetic Aperture Radar (SAR) images is critical for monitoring glacier health in all-weather conditions and understanding their response to climate change. SAR image segmentation is difficult due to high levels of coherent speckle noise, large within-class and small between-class variance in backscattering from glacier facies. Though U-Net models have revolutionized image segmentation by automating feature extraction, its training still suffers from lack of massive labelled and balanced dataset from glaciated region due to tough terrain and harsh weather conditions. To address this, we proposed a segmentation framework that, firstly learns to transforms pixels to a new representation, followed by pixel classification using a shallow feed-forward network. Our innovative approach of pixel transformation consists of a specialized U-Net model which is trained using contrastive loss calculated on pair of similar/dissimilar pixels randomly selected from pair of activation maps in a batch, to ensures that it learns to predict similar pixels close by and dissimilar ones are far apart in representation space. The model exhibited superior performance with an average accuracy of 99.42% and F1-Score of 0.96, when trained on limited and highly imbalanced dataset containing background, debris-cover and clean-ice pixels in the ratio of 68:1:7.",
+      "published": "2026-12-24T14:53:36Z",
+      "updated": "2026-12-24T14:53:36Z",
+      "arxiv_id": "2612.41081v1",
+      "abs_url": "http://arxiv.org/abs/2612.41081v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41081v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "5 pages 6 figures 1 table",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "SAR遥感",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 6,
+      "anchor_terms": [
+        "SAR",
+        "SAR image",
+        "synthetic aperture radar"
+      ],
+      "matched_terms": [
+        "SAR",
+        "SAR image",
+        "synthetic aperture radar",
+        "U-Net"
+      ],
+      "title_zh": "SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation",
+      "summary_zh": "Glacier facies segmentation in Synthetic Aperture Radar (SAR) images is critical for monitoring glacier health in all-weather conditions and understanding their response to climate change. SAR image segmentation is difficult due to high levels of coherent speckle noise, large within-class and small between-class variance in backscattering from glacier facies. Though U-Net models have revolutionized image segmentation by automating feature extraction, its training still suffers from lack of massive labelled and balanced dataset from glaciated region due to tough terrain and harsh weather conditions. To address this, we proposed a segmentation framework that, firstly learns to transforms pixels to a new representation, followed by pixel classification using a shallow feed-forward network. Our innovative approach of pixel transformation consists of a specialized U-Net model which is trained using contrastive loss calculated on pair of similar/dissimilar pixels randomly selected from pair of activation maps in a batch, to ensures that it learns to predict similar pixels close by and dissimilar ones are far apart in representation space. The model exhibited superior performance with an average accuracy of 99.42% and F1-Score of 0.96, when trained on limited and highly imbalanced dataset containing background, debris-cover and clean-ice pixels in the ratio of 68:1:7."
+    },
+    {
+      "title": "Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery",
+      "authors": [
+        "Artem Vrenev",
+        "Artem Malyshko",
+        "Anton Kanev"
+      ],
+      "summary": "Oil spill detection in synthetic aperture radar (SAR) imagery is hindered by a long-tailed class distribution and the systematic confusion of oil slicks with look-alike phenomena. Convolutional networks have limited receptive fields, whereas transformer- and state-space model (SSM)-based methods gain global context at the cost of large parameter budgets. We propose Mamba-oil, a hybrid network that augments a compact visual state-space (VSS) encoder with three priors: a local-variance input channel, a Haar low-frequency bottleneck branch, and prototype-based attention for the oil class. An asymmetric ConvSSM decoder with boundary-aware fusion and attention-gated skip connections restores spatial detail. The network is trained from scratch with a phase-scheduled composite loss designed to improve intersection over union (IoU). On the five-class Oil Spill Detection (M4D) benchmark, Mamba-oil achieves a mean intersection over union (mIoU) of 0.7251 and a look-alike IoU of 0.6123, outperforming the SSM-based OSDMamba by 2.26 and 13.66 percentage points, respectively, with 2.5 times fewer parameters (43.3 M vs. 110 M). Ablation studies quantify the contribution of each component. On the binary Deep-SAR Oil Spill (SOS) benchmark, it is the best of the methods compared under a common protocol on Sentinel-1 and ranks third on PALSAR. Explicit physical priors thus offer an efficient alternative to scaling model capacity.",
+      "published": "2026-12-24T14:27:31Z",
+      "updated": "2026-12-24T14:27:31Z",
+      "arxiv_id": "2612.41051v1",
+      "abs_url": "http://arxiv.org/abs/2612.41051v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41051v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "20 pages, 4 figures, 7 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "高效微调与轻量化",
+        "SAR遥感",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 9,
+      "anchor_terms": [
+        "Mamba",
+        "SAR",
+        "SAR image",
+        "SAR imagery",
+        "Sentinel-1",
+        "synthetic aperture radar"
+      ],
+      "matched_terms": [
+        "Mamba",
+        "SAR",
+        "SAR image",
+        "SAR imagery",
+        "Sentinel-1",
+        "SSM",
+        "synthetic aperture radar",
+        "transformer"
+      ],
+      "title_zh": "Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery",
+      "summary_zh": "Oil spill detection in synthetic aperture radar (SAR) imagery is hindered by a long-tailed class distribution and the systematic confusion of oil slicks with look-alike phenomena. Convolutional networks have limited receptive fields, whereas transformer- and state-space model (SSM)-based methods gain global context at the cost of large parameter budgets. We propose Mamba-oil, a hybrid network that augments a compact visual state-space (VSS) encoder with three priors: a local-variance input channel, a Haar low-frequency bottleneck branch, and prototype-based attention for the oil class. An asymmetric ConvSSM decoder with boundary-aware fusion and attention-gated skip connections restores spatial detail. The network is trained from scratch with a phase-scheduled composite loss designed to improve intersection over union (IoU). On the five-class Oil Spill Detection (M4D) benchmark, Mamba-oil achieves a mean intersection over union (mIoU) of 0.7251 and a look-alike IoU of 0.6123, outperforming the SSM-based OSDMamba by 2.26 and 13.66 percentage points, respectively, with 2.5 times fewer parameters (43.3 M vs. 110 M). Ablation studies quantify the contribution of each component. On the binary Deep-SAR Oil Spill (SOS) benchmark, it is the best of the methods compared under a common protocol on Sentinel-1 and ranks third on PALSAR. Explicit physical priors thus offer an efficient alternative to scaling model capacity."
+    },
+    {
+      "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+      "authors": [
+        "Peng Mi",
+        "Zhaoqing Wang",
+        "Enneng Yang",
+        "Li Shen",
+        "Tongliang Liu"
+      ],
+      "summary": "Large language models (LLMs) must continually acquire new capabilities during post-training without eroding prior ones. However, current continual learning benchmarks often rely on limited training data and narrow task formulations, leaving the post-training dynamics of complex capabilities poorly understood. To bridge this gap, we introduce \\textbf{CoLES}, a continual learning evaluation suite spanning six heterogeneous tasks with 520K curated training examples. Building on CoLES, we investigate forgetting and plasticity across four LLMs, evaluating both classical continual learning methods and modern post-training paradigms. Our experiments yield four main findings: (i) shared LoRA learns less and forgets more than full fine-tuning; (ii) sequential full fine-tuning can yield positive backward transfer and outperform joint training by 1.31 points on Qwen3-4B; (iii) \\emph{format hijacking} can mask retained capabilities, causing apparent forgetting without knowledge loss; and (iv) our proposed update-free, length-normalized gradient-based metric for task-specific plasticity exhibits an overall negative correlation with task performance.",
+      "published": "2026-12-24T13:17:20Z",
+      "updated": "2026-12-24T13:17:20Z",
+      "arxiv_id": "2612.40958v1",
+      "abs_url": "http://arxiv.org/abs/2612.40958v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40958v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "视觉-语言模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 7,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "continual learning",
+        "fine-tuning",
+        "large language model",
+        "LLM",
+        "LoRA"
+      ],
+      "title_zh": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+      "summary_zh": "Large language models (LLMs) must continually acquire new capabilities during post-training without eroding prior ones. However, current continual learning benchmarks often rely on limited training data and narrow task formulations, leaving the post-training dynamics of complex capabilities poorly understood. To bridge this gap, we introduce \\textbf{CoLES}, a continual learning evaluation suite spanning six heterogeneous tasks with 520K curated training examples. Building on CoLES, we investigate forgetting and plasticity across four LLMs, evaluating both classical continual learning methods and modern post-training paradigms. Our experiments yield four main findings: (i) shared LoRA learns less and forgets more than full fine-tuning; (ii) sequential full fine-tuning can yield positive backward transfer and outperform joint training by 1.31 points on Qwen3-4B; (iii) \\emph{format hijacking} can mask retained capabilities, causing apparent forgetting without knowledge loss; and (iv) our proposed update-free, length-normalized gradient-based metric for task-specific plasticity exhibits an overall negative correlation with task performance."
+    },
+    {
+      "title": "SGDG-MRE: Satellite-Guided Dual-Granularity Mixture of Radar Experts for Multi-Modal Precipitation Nowcasting",
+      "authors": [
+        "Qifeng Zhou",
+        "Baoquan Zhang",
+        "Xiang Fan",
+        "Kenghong Lin",
+        "Xutao Li",
+        "Yunming Ye"
+      ],
+      "summary": "Multimodal precipitation nowcasting integrates radar and satellite observations to predict precipitation evolution, yet accurate forecasting at longer lead times and during extreme events remains challenging. Recent methods have made progress by fusing spatially and temporally aligned observations from the two modalities. However, temporal alignment of observations does not necessarily imply synchronized predictive information. To figure out this issue, in this paper, we analyze precipitation evolution and identify two key findings: (1) the predictive signals from the two modalities exhibit temporal offsets, as satellite-observed cloud development can precede radar echo intensification; and (2) similar radar histories can lead to different futures, yet satellite histories already show distinct cloud development. These findings suggest that directly fusing radar and satellite features under the assumption of temporal synchrony overlooks their asymmetric predictive roles, whereas satellite-observed cloud development can serve as a predictive prior to guide subsequent radar modeling. To this end, we propose a novel Satellite-Guided Dual-Granularity Mixture of Radar Experts framework for multimodal precipitation nowcasting, called SGDG-MRE. Specifically, we first model cloud development from satellite observations to establish a predictive prior, and then use this prior to guide dual-granularity expert routing for radar dynamics modeling. Frame-wise routing selects radar attention experts for different future frames, while token-wise routing further selects local spatiotemporal experts at individual positions. Extensive experiments on SEVIR and MMGD demonstrate improved forecasting performance, particularly at longer lead times and for strong precipitation.",
+      "published": "2026-12-24T12:55:32Z",
+      "updated": "2026-12-24T12:55:32Z",
+      "arxiv_id": "2612.40933v1",
+      "abs_url": "http://arxiv.org/abs/2612.40933v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40933v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "14 pages, 9 figures, 2 tables, including supplementary material",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "多模态融合"
+      ],
+      "topic": "多模态融合",
+      "score": 4,
+      "anchor_terms": [
+        "temporal"
+      ],
+      "matched_terms": [
+        "satellite",
+        "temporal"
+      ],
+      "title_zh": "SGDG-MRE: Satellite-Guided Dual-Granularity Mixture of Radar Experts for Multi-Modal Precipitation Nowcasting",
+      "summary_zh": "Multimodal precipitation nowcasting integrates radar and satellite observations to predict precipitation evolution, yet accurate forecasting at longer lead times and during extreme events remains challenging. Recent methods have made progress by fusing spatially and temporally aligned observations from the two modalities. However, temporal alignment of observations does not necessarily imply synchronized predictive information. To figure out this issue, in this paper, we analyze precipitation evolution and identify two key findings: (1) the predictive signals from the two modalities exhibit temporal offsets, as satellite-observed cloud development can precede radar echo intensification; and (2) similar radar histories can lead to different futures, yet satellite histories already show distinct cloud development. These findings suggest that directly fusing radar and satellite features under the assumption of temporal synchrony overlooks their asymmetric predictive roles, whereas satellite-observed cloud development can serve as a predictive prior to guide subsequent radar modeling. To this end, we propose a novel Satellite-Guided Dual-Granularity Mixture of Radar Experts framework for multimodal precipitation nowcasting, called SGDG-MRE. Specifically, we first model cloud development from satellite observations to establish a predictive prior, and then use this prior to guide dual-granularity expert routing for radar dynamics modeling. Frame-wise routing selects radar attention experts for different future frames, while token-wise routing further selects local spatiotemporal experts at individual positions. Extensive experiments on SEVIR and MMGD demonstrate improved forecasting performance, particularly at longer lead times and for strong precipitation."
+    },
+    {
+      "title": "Cross-Class Interference in Streaming Open-Vocabulary Aerial Detection",
+      "authors": [
+        "Xizhe Zhang",
+        "Fan Shi",
+        "Mianzhao Wang",
+        "Jiangpeng Zheng",
+        "Xu Cheng",
+        "Shengyong Chen"
+      ],
+      "summary": "Updating a subset of query templates in a streaming open-vocabulary detector can suppress unchanged classes via two coupled mechanisms. Outer unit-sphere normalization rescales updated templates' projections onto a background subspace, causing signed background-score drift whose false positives crowd out unchanged classes across per-level top-$K_\\ell$ and final top-300 filters. On OpenRSD streams, our closed-form unit-norm update (Exact) locks background projections while holding the orthogonal direction fixed, raising unchanged-class recall by +4.5 pp on DOTA-v1.0 and +1.6 pp on DIOR-R with zero reverse losses. Reserving 10% of final slots recovers 92% (DOTA) and 66% (DIOR-R) of lost targets yet leaves 54-87 extra background false positives per unit. Removing the final cap still leaves 83 DIOR-R misses (82 at per-level filtering): raising per-level capacity alone recovers 77/82, versus 0/82 for the internal post-NMS limit. Across budgets, vocabularies, OWLv2, and LVIS, these results establish when static inference, slot reservation, or projection locking is preferable.",
+      "published": "2026-12-24T12:07:45Z",
+      "updated": "2026-12-24T12:07:45Z",
+      "arxiv_id": "2612.40868v1",
+      "abs_url": "http://arxiv.org/abs/2612.40868v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40868v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "27 pages, 6 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "开放词汇与开放集",
+        "视觉-语言模型",
+        "数据集/评测"
+      ],
+      "topic": "目标检测",
+      "score": 13,
+      "anchor_terms": [
+        "open-vocabulary"
+      ],
+      "matched_terms": [
+        "aerial",
+        "DIOR",
+        "DIOR-R",
+        "DOTA",
+        "open-vocabulary"
+      ],
+      "title_zh": "Cross-Class Interference in Streaming Open-Vocabulary Aerial Detection",
+      "summary_zh": "Updating a subset of query templates in a streaming open-vocabulary detector can suppress unchanged classes via two coupled mechanisms. Outer unit-sphere normalization rescales updated templates' projections onto a background subspace, causing signed background-score drift whose false positives crowd out unchanged classes across per-level top-$K_\\ell$ and final top-300 filters. On OpenRSD streams, our closed-form unit-norm update (Exact) locks background projections while holding the orthogonal direction fixed, raising unchanged-class recall by +4.5 pp on DOTA-v1.0 and +1.6 pp on DIOR-R with zero reverse losses. Reserving 10% of final slots recovers 92% (DOTA) and 66% (DIOR-R) of lost targets yet leaves 54-87 extra background false positives per unit. Removing the final cap still leaves 83 DIOR-R misses (82 at per-level filtering): raising per-level capacity alone recovers 77/82, versus 0/82 for the internal post-NMS limit. Across budgets, vocabularies, OWLv2, and LVIS, these results establish when static inference, slot reservation, or projection locking is preferable."
+    },
+    {
+      "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
+      "authors": [
+        "Wanyun Li",
+        "Zipeng Xu",
+        "Shiquan Liu",
+        "Yifei Yu",
+        "Tengfei Wang",
+        "Zongqian Zhan",
+        "Xin Wang"
+      ],
+      "summary": "Near real-time semantic TDOM (True Digital Orthophoto Map) generation from UAV imagery is crucial for disaster response, demanding active, low-latency processing during image acquisition. We present Semantic-ATDOM, a novel framework that actively generates semantic 2D panoramic maps via integrating online SfM, incremental 3D Gaussian Splatting (3DGS) optimization, and 2D open-vocabulary segmentation. Specifically, we enhance incremental 3D Gaussian optimization with a hierarchical structure, propagating pixel-wise semantic labels from foundation models to 3D Gaussians via reliability-weighted mapping. To address inconsistent cross-view semantic labels, we introduce a multi-view fusion mechanism that incrementally updates semantic states of Gaussians using historical and incoming image contexts. For robust orthographic output, a heuristic strategy eliminates Gaussians with excessive scale and insufficient viewing-direction support. Experiments show that our framework achieves competitive performance compared to state-of-the-art methods on indoor scenes, and consistently outperforms existing approaches in semantic accuracy and per-image latency on large-scale UAV scenes. Project page: https://semantic-atdom.pages.dev/",
+      "published": "2026-12-24T12:05:47Z",
+      "updated": "2026-12-24T12:05:47Z",
+      "arxiv_id": "2612.40864v1",
+      "abs_url": "http://arxiv.org/abs/2612.40864v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40864v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page: https://semantic-atdom.pages.dev/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "开放词汇与开放集",
+        "基础模型",
+        "视觉-语言模型",
+        "无人机/UAV",
+        "灾害与应急监测"
+      ],
+      "topic": "语义分割",
+      "score": 9,
+      "anchor_terms": [
+        "open-vocabulary",
+        "UAV"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "open-vocabulary",
+        "robust",
+        "UAV"
+      ],
+      "title_zh": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
+      "summary_zh": "Near real-time semantic TDOM (True Digital Orthophoto Map) generation from UAV imagery is crucial for disaster response, demanding active, low-latency processing during image acquisition. We present Semantic-ATDOM, a novel framework that actively generates semantic 2D panoramic maps via integrating online SfM, incremental 3D Gaussian Splatting (3DGS) optimization, and 2D open-vocabulary segmentation. Specifically, we enhance incremental 3D Gaussian optimization with a hierarchical structure, propagating pixel-wise semantic labels from foundation models to 3D Gaussians via reliability-weighted mapping. To address inconsistent cross-view semantic labels, we introduce a multi-view fusion mechanism that incrementally updates semantic states of Gaussians using historical and incoming image contexts. For robust orthographic output, a heuristic strategy eliminates Gaussians with excessive scale and insufficient viewing-direction support. Experiments show that our framework achieves competitive performance compared to state-of-the-art methods on indoor scenes, and consistently outperforms existing approaches in semantic accuracy and per-image latency on large-scale UAV scenes. Project page: https://semantic-atdom.pages.dev/"
+    },
+    {
+      "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
+      "authors": [
+        "Demao Zhao"
+      ],
+      "summary": "A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviations from normal behavioral patterns via trajectory distances, prediction errors, or reconstruction errors; however, normal trajectories often differ substantially across runs, whereas anomalous trajectories may still incur small reconstruction errors. We observe that trajectories of the same system under varying initial states and operating regimes differ in waveform yet obey shared dynamical laws. Based on this observation, we propose CISE (Constrained Initial State Estimation), an unsupervised anomaly detection method that tests whether a single initial state satisfying normal state constraints can simultaneously explain an entire observation window under shared dynamics. Geometrically, we orthogonally decompose the trajectory fitting residual into exterior and interior subspace components measuring departures from shared dynamics and violations of normal state constraints. Local affine approximation of the normal state manifold from finite historical observations reduces estimation to closed-form ridge regression on a CPU without model pretraining or gradient iterations. Under a unified trajectory representation, CISE supports both offline anomaly localization and online detection, achieving strong accuracy and cross-entity generalization across 350 univariate and 180 multivariate time series in TSB-AD.",
+      "published": "2026-12-24T12:05:25Z",
+      "updated": "2026-12-24T12:05:25Z",
+      "arxiv_id": "2612.40863v1",
+      "abs_url": "http://arxiv.org/abs/2612.40863v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40863v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.DB"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "无监督与弱监督"
+      ],
+      "topic": "无监督与弱监督",
+      "score": 3,
+      "anchor_terms": [
+        "unsupervised"
+      ],
+      "matched_terms": [
+        "anomaly detection",
+        "unsupervised"
+      ],
+      "title_zh": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
+      "summary_zh": "A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviations from normal behavioral patterns via trajectory distances, prediction errors, or reconstruction errors; however, normal trajectories often differ substantially across runs, whereas anomalous trajectories may still incur small reconstruction errors. We observe that trajectories of the same system under varying initial states and operating regimes differ in waveform yet obey shared dynamical laws. Based on this observation, we propose CISE (Constrained Initial State Estimation), an unsupervised anomaly detection method that tests whether a single initial state satisfying normal state constraints can simultaneously explain an entire observation window under shared dynamics. Geometrically, we orthogonally decompose the trajectory fitting residual into exterior and interior subspace components measuring departures from shared dynamics and violations of normal state constraints. Local affine approximation of the normal state manifold from finite historical observations reduces estimation to closed-form ridge regression on a CPU without model pretraining or gradient iterations. Under a unified trajectory representation, CISE supports both offline anomaly localization and online detection, achieving strong accuracy and cross-entity generalization across 350 univariate and 180 multivariate time series in TSB-AD."
+    },
+    {
+      "title": "Depth beats Breadth: Rethinking Data Curation for SSL",
+      "authors": [
+        "Nick Lechtenboerger",
+        "Peter Hirsch",
+        "Lisa Mais",
+        "Dagmar Kainmueller"
+      ],
+      "summary": "Self-supervised learning (SSL) models have demonstrated strong generalization capabilities, yet pre-training in specific target domains still yields considerable in-domain gains. To this end, current data curation practices often aim to cover as many concepts as possible and to balance them. In this work, we show that, once the coarse regions of a domain are covered, training on fewer concepts with more distinct samples per concept improves both downstream performance and generalization. We conduct controlled experiments on dataset composition using iNaturalist 2024 and ImageNet-21K-P, leveraging their hierarchical class labels to estimate concept proximity. Across four SSL architectures (DINOv3, VISReg, iBOT, and MAE), we consistently observe improvements when allocating more samples to fewer concepts at a fixed image budget, in-domain, on concepts left out of the training data, and on nearby natural image datasets, while on far out-of-domain data such as medical or satellite images both setups generalize equally. Which concepts are included still matters: performance on unseen concepts depends on their proximity to related concepts represented in the training data. Yet, if nearby regions of the concept space are sufficiently covered, depth beats breadth. Moreover, despite the theoretically motivated preference for balanced data distributions under a hidden uniform cluster prior, we find that long-tailed distributions in themselves are often not detrimental in practice when compared with balanced counterparts of equivalent size and class coverage. In some settings, they can even improve overall performance, as features learned from frequent classes may be sufficiently rich for rare classes to \"ride shotgun.\" Thus, when curating datasets for SSL, one should first cover the target domain coarsely, then go deep on a sparse set of concepts.",
+      "published": "2026-12-24T11:52:52Z",
+      "updated": "2026-12-24T11:52:52Z",
+      "arxiv_id": "2612.40846v1",
+      "abs_url": "http://arxiv.org/abs/2612.40846v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40846v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "基础模型",
+        "无监督与弱监督",
+        "数据集/评测"
+      ],
+      "topic": "目标检测",
+      "score": 8,
+      "anchor_terms": [
+        "satellite image",
+        "satellite images"
+      ],
+      "matched_terms": [
+        "DETR",
+        "MAE",
+        "pre-training",
+        "satellite",
+        "satellite image",
+        "satellite images",
+        "self-supervised",
+        "self-supervised learning"
+      ],
+      "title_zh": "Depth beats Breadth: Rethinking Data Curation for SSL",
+      "summary_zh": "Self-supervised learning (SSL) models have demonstrated strong generalization capabilities, yet pre-training in specific target domains still yields considerable in-domain gains. To this end, current data curation practices often aim to cover as many concepts as possible and to balance them. In this work, we show that, once the coarse regions of a domain are covered, training on fewer concepts with more distinct samples per concept improves both downstream performance and generalization. We conduct controlled experiments on dataset composition using iNaturalist 2024 and ImageNet-21K-P, leveraging their hierarchical class labels to estimate concept proximity. Across four SSL architectures (DINOv3, VISReg, iBOT, and MAE), we consistently observe improvements when allocating more samples to fewer concepts at a fixed image budget, in-domain, on concepts left out of the training data, and on nearby natural image datasets, while on far out-of-domain data such as medical or satellite images both setups generalize equally. Which concepts are included still matters: performance on unseen concepts depends on their proximity to related concepts represented in the training data. Yet, if nearby regions of the concept space are sufficiently covered, depth beats breadth. Moreover, despite the theoretically motivated preference for balanced data distributions under a hidden uniform cluster prior, we find that long-tailed distributions in themselves are often not detrimental in practice when compared with balanced counterparts of equivalent size and class coverage. In some settings, they can even improve overall performance, as features learned from frequent classes may be sufficiently rich for rare classes to \"ride shotgun.\" Thus, when curating datasets for SSL, one should first cover the target domain coarsely, then go deep on a sparse set of concepts."
+    },
+    {
+      "title": "RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification",
+      "authors": [
+        "Md. Nawab Yousuf Ali",
+        "Golam Sorwar",
+        "Fahad Ahammed",
+        "Omor Faruk Shikdar"
+      ],
+      "summary": "Rice is one of the major crops harvested around the world. It is the staple food in many countries of the world. There is a plethora of rice variants. Identifying the variant of rice grain is an important task for harvesting rice and creating new climate-resilient variants. The goal of this study is to leverage deep learning techniques to create a system that can detect a variety of rice on its own. A dataset of 19 thousand images comprising of 38 distinct rice variants was utilized for model training and evaluation. Three pre-trained convolutional neural networks (CNNs): DenseNet201, InceptionV3, and EfficientNetB4 were employed, with EfficientNetB4 exclusively integrated into an ensemble model. The images were pre-processed prior training. To fine tune the models, some of the layers of the model were frozen and hyperparameter tuning was performed. The ensemble model achieved the highest accuracy of 99.59%, which is the best result among all the models. To enhance model interpretability, Gradient-weighted Class Activation Mapping (Grad-CAM) was integrated, providing visual explanations of classification decisions.",
+      "published": "2026-12-24T09:23:31Z",
+      "updated": "2026-12-24T09:23:31Z",
+      "arxiv_id": "2612.40656v1",
+      "abs_url": "http://arxiv.org/abs/2612.40656v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40656v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "2025 4th International Conference on Smart Generation Computing, Communication and Networking (SMARTGEN) (SMARTGENCON 2025)",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 2,
+      "anchor_terms": [
+        "crop"
+      ],
+      "matched_terms": [
+        "convolutional neural network",
+        "crop"
+      ],
+      "title_zh": "RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification",
+      "summary_zh": "Rice is one of the major crops harvested around the world. It is the staple food in many countries of the world. There is a plethora of rice variants. Identifying the variant of rice grain is an important task for harvesting rice and creating new climate-resilient variants. The goal of this study is to leverage deep learning techniques to create a system that can detect a variety of rice on its own. A dataset of 19 thousand images comprising of 38 distinct rice variants was utilized for model training and evaluation. Three pre-trained convolutional neural networks (CNNs): DenseNet201, InceptionV3, and EfficientNetB4 were employed, with EfficientNetB4 exclusively integrated into an ensemble model. The images were pre-processed prior training. To fine tune the models, some of the layers of the model were frozen and hyperparameter tuning was performed. The ensemble model achieved the highest accuracy of 99.59%, which is the best result among all the models. To enhance model interpretability, Gradient-weighted Class Activation Mapping (Grad-CAM) was integrated, providing visual explanations of classification decisions."
+    },
+    {
+      "title": "DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery",
+      "authors": [
+        "Jinqi Bai",
+        "Chang Liu",
+        "Haimiao Zhang",
+        "Ligen Shi",
+        "Mohan Xu",
+        "Jun Qiu"
+      ],
+      "summary": "Distant small objects occupy few pixels in UAV imagery and are difficult to distinguish from cluttered backgrounds. Monocular depth estimation on the full image can also blur their depth boundaries. To address these problems, we propose DeCoRF-Net, a small object detector that enhances depth consistency and uses residual fusion across modalities. A monocular depth estimator with fixed weights predicts depth for both the full image and overlapping patches. The coarse depth trend of the full image and the agreement between adjacent predictions in overlapping regions are used to calibrate the scale and offset of each patch. The calibrated predictions are then blended to produce an enhanced depth map. Two backbones with separate parameters encode the RGB image and the enhanced depth map. Both combine spatial and wavelet frequency information to capture appearance textures and relative geometry. Before multiscale feature fusion, the network pairs RGB and depth features at each level from P2 to P5. It computes a residual correction from each pair and adds it to the corresponding RGB features. On VisDrone2019-DET, DeCoRF-Net achieves 55.30% \\(\\text{mAP}_{50}\\) and 35.44% \\(\\text{mAP}_{50-95}\\), exceeding the RGB baseline HSD-DETR by 1.88 and 1.72 percentage points, respectively. In the evaluation by object size, small object \\(\\text{AP}_s\\) increases by 1.71 percentage points. These results show that DeCoRF-Net improves small object detection in UAV imagery.",
+      "published": "2026-12-24T08:56:32Z",
+      "updated": "2026-12-24T08:56:32Z",
+      "arxiv_id": "2612.40617v1",
+      "abs_url": "http://arxiv.org/abs/2612.40617v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40617v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "多模态融合",
+        "LiDAR/点云",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "目标检测",
+      "score": 10,
+      "anchor_terms": [
+        "depth estimation",
+        "drone",
+        "object detection",
+        "small object",
+        "UAV"
+      ],
+      "matched_terms": [
+        "depth estimation",
+        "DETR",
+        "drone",
+        "feature fusion",
+        "object detection",
+        "small object",
+        "UAV"
+      ],
+      "title_zh": "DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery",
+      "summary_zh": "Distant small objects occupy few pixels in UAV imagery and are difficult to distinguish from cluttered backgrounds. Monocular depth estimation on the full image can also blur their depth boundaries. To address these problems, we propose DeCoRF-Net, a small object detector that enhances depth consistency and uses residual fusion across modalities. A monocular depth estimator with fixed weights predicts depth for both the full image and overlapping patches. The coarse depth trend of the full image and the agreement between adjacent predictions in overlapping regions are used to calibrate the scale and offset of each patch. The calibrated predictions are then blended to produce an enhanced depth map. Two backbones with separate parameters encode the RGB image and the enhanced depth map. Both combine spatial and wavelet frequency information to capture appearance textures and relative geometry. Before multiscale feature fusion, the network pairs RGB and depth features at each level from P2 to P5. It computes a residual correction from each pair and adds it to the corresponding RGB features. On VisDrone2019-DET, DeCoRF-Net achieves 55.30% \\(\\text{mAP}_{50}\\) and 35.44% \\(\\text{mAP}_{50-95}\\), exceeding the RGB baseline HSD-DETR by 1.88 and 1.72 percentage points, respectively. In the evaluation by object size, small object \\(\\text{AP}_s\\) increases by 1.71 percentage points. These results show that DeCoRF-Net improves small object detection in UAV imagery."
+    },
+    {
+      "title": "Repeat-pass interferometry for geosynchronous SAR: InSAR capability assessment of the LuTan-4 mission",
+      "authors": [
+        "Ke Wang",
+        "Ruikang Zhai",
+        "Qingjun Zhang",
+        "Zhibin Wang",
+        "Jian Chen",
+        "Weirong Chen",
+        "Yuxiao Qin"
+      ],
+      "summary": "Launched by China in 2023, LuTan-4 (LT-4) is the world's first operational geosynchronous synthetic aperture radar (GEO SAR) satellite. Its nominal one-day repeat cycle and broad single-pass coverage provide new opportunities for high-frequency and wide-area surface deformation monitoring. However, non-parallel repeat-pass orbits complicate image coregistration and interferometric processing. This study combines two-line element (TLE) data with real SAR observations to systematically evaluate the LT-4 mission's repeat-pass interferometric capability. Over two months, the mean TLE-derived separation between successive passes ranged from 1.86 to 4.50 km across four orbital positions, well below the theoretical critical perpendicular baseline of 317-1087 km. We further develop a novel interferometric processing algorithm for GEO SAR. The algorithm combines robust affine modeling and iterative local residual correction to compensate for large and spatially varying offsets. Using LT-4 acquisitions over Datong and Shuozhou, China, we generate a series of wrapped interferograms, with one interferogram spanning approximately 200 km in range. Compared with conventional coregistration, the proposed algorithm for GEO SAR markedly improves interferometric coherence over the urban area and parts of the surrounding mountainous regions. In the mining area, the one-day LT-4 and 12-day Sentinel-1 interferograms show localized phase anomalies at the same three sites. Field surveys documented ground collapse and fissures at the site of the most pronounced LT-4 anomaly. These results demonstrate that LT-4 supports the systematic generation of interferograms across a wide range of temporal baselines and highlight the potential of one-day, wide-area observations for monitoring anomalous ground deformation.",
+      "published": "2026-12-24T08:44:45Z",
+      "updated": "2026-12-24T08:44:45Z",
+      "arxiv_id": "2612.40593v1",
+      "abs_url": "http://arxiv.org/abs/2612.40593v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40593v1",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "eess.SP"
+      ],
+      "comment": "27 pages, 16 figures, 2 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "SAR遥感"
+      ],
+      "topic": "SAR遥感",
+      "score": 11,
+      "anchor_terms": [
+        "SAR",
+        "Sentinel-1",
+        "synthetic aperture radar",
+        "temporal"
+      ],
+      "matched_terms": [
+        "InSAR",
+        "robust",
+        "SAR",
+        "satellite",
+        "Sentinel-1",
+        "synthetic aperture radar",
+        "temporal"
+      ],
+      "title_zh": "Repeat-pass interferometry for geosynchronous SAR: InSAR capability assessment of the LuTan-4 mission",
+      "summary_zh": "Launched by China in 2023, LuTan-4 (LT-4) is the world's first operational geosynchronous synthetic aperture radar (GEO SAR) satellite. Its nominal one-day repeat cycle and broad single-pass coverage provide new opportunities for high-frequency and wide-area surface deformation monitoring. However, non-parallel repeat-pass orbits complicate image coregistration and interferometric processing. This study combines two-line element (TLE) data with real SAR observations to systematically evaluate the LT-4 mission's repeat-pass interferometric capability. Over two months, the mean TLE-derived separation between successive passes ranged from 1.86 to 4.50 km across four orbital positions, well below the theoretical critical perpendicular baseline of 317-1087 km. We further develop a novel interferometric processing algorithm for GEO SAR. The algorithm combines robust affine modeling and iterative local residual correction to compensate for large and spatially varying offsets. Using LT-4 acquisitions over Datong and Shuozhou, China, we generate a series of wrapped interferograms, with one interferogram spanning approximately 200 km in range. Compared with conventional coregistration, the proposed algorithm for GEO SAR markedly improves interferometric coherence over the urban area and parts of the surrounding mountainous regions. In the mining area, the one-day LT-4 and 12-day Sentinel-1 interferograms show localized phase anomalies at the same three sites. Field surveys documented ground collapse and fissures at the site of the most pronounced LT-4 anomaly. These results demonstrate that LT-4 supports the systematic generation of interferograms across a wide range of temporal baselines and highlight the potential of one-day, wide-area observations for monitoring anomalous ground deformation."
+    },
+    {
+      "title": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
+      "authors": [
+        "Trong-An Bui",
+        "Wei-Ming Chen",
+        "Shu-Hung Chou",
+        "Fang-Hao Hsu",
+        "Tien-Yu Chang",
+        "Hsin-Piao Lin",
+        "Yang-Lang Chang",
+        "Shih-Hsuan Yang"
+      ],
+      "summary": "Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries. This paper reports the deployment of a five-stage onboard processing chain on flight-representative hardware: the processing module of a 1U CubeSat remote-sensing instrument, a Zynq UltraScale+ XCZU4EV device with two physically separate INT8 deep-learning processor unit (DPU) cores. The chain is intended for the next CubeSat mission of the authors' institute, planned for launch in February 2028. Its stages are scene screening, detection and multi-object tracking, learned and reference-guided compression, rule-based downlink gating, and restoration of cloud-covered optical imagery guided by a synthetic-aperture-radar (SAR) image supplied to the module as an input. All results are measurements on the hardware. First, a two-part admission test for fixed-operator accelerators is established: a model is admitted only if it compiles to a single DPU subgraph counted on the device and its device output agrees with the quantizer's bit-level simulation. The second part follows from a fault found in this work, in which a graph that passes every upstream check executes incorrectly on the device; it is traced to an up-sampled tensor with two consumers and removed by a bit-exact workaround. Second, new measurements on the module are reported: two workloads on the two cores each retain at least 98.7% of their stand-alone throughput, and a complete tracking pipeline reaches a tracking accuracy (MOTA) of 74.07 at 1.74 frames/s with the DPU taking one fifth of each frame. Third, a deployment-maturity table and an operator-compatibility matrix record what is measured, compiled only, or cited. The second core provides separation and not speed, and the items still to be characterized before flight are listed.",
+      "published": "2026-12-24T08:30:35Z",
+      "updated": "2026-12-24T08:30:35Z",
+      "arxiv_id": "2612.40572v1",
+      "abs_url": "http://arxiv.org/abs/2612.40572v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40572v1",
+      "primary_category": "cs.AR",
+      "categories": [
+        "cs.AR",
+        "cs.CV",
+        "eess.IV"
+      ],
+      "comment": "13 pages, 7 figures, 6 tables. Accepted for presentation at the 2027 IEEE Aerospace Conference",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "光学遥感",
+        "SAR遥感",
+        "数据集/评测"
+      ],
+      "topic": "光学遥感",
+      "score": 4,
+      "anchor_terms": [
+        "earth observation",
+        "SAR"
+      ],
+      "matched_terms": [
+        "earth observation",
+        "SAR"
+      ],
+      "title_zh": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
+      "summary_zh": "Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries. This paper reports the deployment of a five-stage onboard processing chain on flight-representative hardware: the processing module of a 1U CubeSat remote-sensing instrument, a Zynq UltraScale+ XCZU4EV device with two physically separate INT8 deep-learning processor unit (DPU) cores. The chain is intended for the next CubeSat mission of the authors' institute, planned for launch in February 2028. Its stages are scene screening, detection and multi-object tracking, learned and reference-guided compression, rule-based downlink gating, and restoration of cloud-covered optical imagery guided by a synthetic-aperture-radar (SAR) image supplied to the module as an input. All results are measurements on the hardware. First, a two-part admission test for fixed-operator accelerators is established: a model is admitted only if it compiles to a single DPU subgraph counted on the device and its device output agrees with the quantizer's bit-level simulation. The second part follows from a fault found in this work, in which a graph that passes every upstream check executes incorrectly on the device; it is traced to an up-sampled tensor with two consumers and removed by a bit-exact workaround. Second, new measurements on the module are reported: two workloads on the two cores each retain at least 98.7% of their stand-alone throughput, and a complete tracking pipeline reaches a tracking accuracy (MOTA) of 74.07 at 1.74 frames/s with the DPU taking one fifth of each frame. Third, a deployment-maturity table and an operator-compatibility matrix record what is measured, compiled only, or cited. The second core provides separation and not speed, and the items still to be characterized before flight are listed."
+    },
+    {
+      "title": "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions",
+      "authors": [
+        "Junsung Park",
+        "Jaehwi Song",
+        "Byeongguk Jeon",
+        "Suchae Jeong",
+        "Sungdong Kim",
+        "Minjoon Seo",
+        "Hyungmok Son",
+        "Kimin Lee"
+      ],
+      "summary": "Human videos are a promising source of diverse and scalable data for vision-based robot learning, but they lack the action labels required to train robot policies. An inverse dynamics model (IDM), which infers the action between consecutive observations, can recover these labels. However, IDMs are typically trained on limited robot datasets, and the embodiment gap between humans and robots limits their accuracy on human videos. In this work, we present Semi-Supervised IDM, which leverages unlabeled human videos during IDM training. We first train a teacher IDM only on robot data to generate pseudo-actions for human videos, and then co-train a student IDM on robot actions and these human pseudo-actions. Across human videos from diverse tasks, the resulting IDM predicts actions closer to tracker-measured ground truth than an IDM trained only on robot data, and it also outperforms latent-action and visual SLAM baselines. This improved accuracy translates directly to real-world execution: replaying the predicted actions on a real robot reproduces the demonstrated tasks. Finally, we demonstrate that a flow-based policy trained only on IDM-labeled human videos achieves real-world bimanual manipulation performance approaching that of a policy fine-tuned on robot demonstrations. By recovering metric actions from unlabeled human videos, our method makes human video a more practical, scalable data source for robot learning. We also release 10,000 hours of human demonstrations with action labels generated by our IDM. Videos, code, and the dataset are available on our project page: https://semi-supervised-idm.github.io/",
+      "published": "2026-12-24T07:50:21Z",
+      "updated": "2026-12-24T07:50:21Z",
+      "arxiv_id": "2612.40520v1",
+      "abs_url": "http://arxiv.org/abs/2612.40520v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40520v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "comment": "18 pages, 9 figures, 7 tables. Project page: https://semi-supervised-idm.github.io/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "无监督与弱监督",
+        "数据集/评测"
+      ],
+      "topic": "无监督与弱监督",
+      "score": 3,
+      "anchor_terms": [
+        "semi-supervised"
+      ],
+      "matched_terms": [
+        "semi-supervised"
+      ],
+      "title_zh": "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions",
+      "summary_zh": "Human videos are a promising source of diverse and scalable data for vision-based robot learning, but they lack the action labels required to train robot policies. An inverse dynamics model (IDM), which infers the action between consecutive observations, can recover these labels. However, IDMs are typically trained on limited robot datasets, and the embodiment gap between humans and robots limits their accuracy on human videos. In this work, we present Semi-Supervised IDM, which leverages unlabeled human videos during IDM training. We first train a teacher IDM only on robot data to generate pseudo-actions for human videos, and then co-train a student IDM on robot actions and these human pseudo-actions. Across human videos from diverse tasks, the resulting IDM predicts actions closer to tracker-measured ground truth than an IDM trained only on robot data, and it also outperforms latent-action and visual SLAM baselines. This improved accuracy translates directly to real-world execution: replaying the predicted actions on a real robot reproduces the demonstrated tasks. Finally, we demonstrate that a flow-based policy trained only on IDM-labeled human videos achieves real-world bimanual manipulation performance approaching that of a policy fine-tuned on robot demonstrations. By recovering metric actions from unlabeled human videos, our method makes human video a more practical, scalable data source for robot learning. We also release 10,000 hours of human demonstrations with action labels generated by our IDM. Videos, code, and the dataset are available on our project page: https://semi-supervised-idm.github.io/"
+    },
+    {
+      "title": "Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence",
+      "authors": [
+        "Yuzhe Sun",
+        "Zhe Dong",
+        "Haochen Jiang",
+        "Yuchen Ma",
+        "Tianzhu Liu",
+        "Yanfeng Gu"
+      ],
+      "summary": "Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and framework that reformulates open-map quality assessment as object-level verification of geographic claims against co-registered overhead imagery, decoupling visible physical agreement from unobservable change timing. Across 19 regions in nine countries, OpenMapTrust pairs 49,786 human-audited OpenStreetMap claims in 2,576 scenes (buildings, omissions, road segments, and junctions) with national aerial and sub-decimeter drone orthophotos, recording verdicts, 30 physical failure causes, certainty, and review effort. Benchmarking 13 frozen foundation models across five paradigms via parameter-free spatial probing over each object and its 12-meter neighborhood reveals a clear cross-domain reversal: fine-stride aerial reconstruction and dense map supervision lead on matched national aerial imagery, open-world multi-scale self-distillation generalizes best across international aerial and drone surveys, and vision-language alignment maintains the most reliable cross-domain calibration. Guided by calibrated uncertainty, selective verification exceeds 91% in-domain and 84% zero-shot accuracy on decidable claims at half coverage while accelerating defect discovery nearly fivefold in-domain and threefold abroad. Project page and demo: https://hityzsun.github.io/OpenMapTrust/",
+      "published": "2026-12-24T07:19:20Z",
+      "updated": "2026-12-24T07:19:20Z",
+      "arxiv_id": "2612.40468v1",
+      "abs_url": "http://arxiv.org/abs/2612.40468v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40468v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "21 pages, 6 figures, 11 tables. Project page and interactive demo: https://hityzsun.github.io/OpenMapTrust/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "开放词汇与开放集",
+        "基础模型",
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "无人机/UAV",
+        "灾害与应急监测",
+        "数据集/评测"
+      ],
+      "topic": "开放词汇与开放集",
+      "score": 12,
+      "anchor_terms": [
+        "aerial image",
+        "aerial imagery",
+        "drone",
+        "earth observation",
+        "foundation model",
+        "geospatial"
+      ],
+      "matched_terms": [
+        "aerial",
+        "aerial image",
+        "aerial imagery",
+        "drone",
+        "earth observation",
+        "foundation model",
+        "geospatial",
+        "multi-scale",
+        "zero-shot"
+      ],
+      "title_zh": "Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence",
+      "summary_zh": "Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and framework that reformulates open-map quality assessment as object-level verification of geographic claims against co-registered overhead imagery, decoupling visible physical agreement from unobservable change timing. Across 19 regions in nine countries, OpenMapTrust pairs 49,786 human-audited OpenStreetMap claims in 2,576 scenes (buildings, omissions, road segments, and junctions) with national aerial and sub-decimeter drone orthophotos, recording verdicts, 30 physical failure causes, certainty, and review effort. Benchmarking 13 frozen foundation models across five paradigms via parameter-free spatial probing over each object and its 12-meter neighborhood reveals a clear cross-domain reversal: fine-stride aerial reconstruction and dense map supervision lead on matched national aerial imagery, open-world multi-scale self-distillation generalizes best across international aerial and drone surveys, and vision-language alignment maintains the most reliable cross-domain calibration. Guided by calibrated uncertainty, selective verification exceeds 91% in-domain and 84% zero-shot accuracy on decidable claims at half coverage while accelerating defect discovery nearly fivefold in-domain and threefold abroad. Project page and demo: https://hityzsun.github.io/OpenMapTrust/"
+    },
+    {
+      "title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
+      "authors": [
+        "Haoran Wang",
+        "Xu Yang",
+        "Jing Yao",
+        "Yang Zhang",
+        "Zhengchao Chen"
+      ],
+      "summary": "Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only part of this spectrum, merging binary and semantic detection or coupling detection with question answering, yet none handles all four paradigms in one model. We present InstructCD, an instruction-following framework that recasts every paradigm as one interface and extends referring change detection to simultaneous multi-category queries. A language query produces a set of <change> tokens, and each token decodes to a mask, so the number and meaning of the outputs follow the instruction. A multimodal large language model generates the queries, a Temporal Scale Adapter encodes pre-change, post-change, and difference evidence, and a Flexible Mask Decoder outputs a variable number of masks. To evaluate these tasks, we build directional semantic queries, the multi-category referring set SECOND-Ref, and InstructCD-29K, a four-level reasoning benchmark whose supervision is recomputed deterministically from ground truth. Under a protocol where every baseline uses the same or a larger image encoder, InstructCD achieves the best primary metric on all four paradigms, and one jointly trained model rivals per-task specialists. Per-target evaluation and shuffled queries confirm each mask matches its category.",
+      "published": "2026-12-24T07:07:42Z",
+      "updated": "2026-12-24T07:07:42Z",
+      "arxiv_id": "2612.40454v1",
+      "abs_url": "http://arxiv.org/abs/2612.40454v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40454v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "变化检测",
+        "视觉-语言模型",
+        "高效微调与轻量化",
+        "多模态融合",
+        "数据集/评测"
+      ],
+      "topic": "变化检测",
+      "score": 13,
+      "anchor_terms": [
+        "change detection",
+        "multimodal large language model",
+        "remote sensing",
+        "temporal"
+      ],
+      "matched_terms": [
+        "adapter",
+        "change detection",
+        "large language model",
+        "multimodal large language model",
+        "remote sensing",
+        "remote sensing change detection",
+        "temporal"
+      ],
+      "title_zh": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
+      "summary_zh": "Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only part of this spectrum, merging binary and semantic detection or coupling detection with question answering, yet none handles all four paradigms in one model. We present InstructCD, an instruction-following framework that recasts every paradigm as one interface and extends referring change detection to simultaneous multi-category queries. A language query produces a set of <change> tokens, and each token decodes to a mask, so the number and meaning of the outputs follow the instruction. A multimodal large language model generates the queries, a Temporal Scale Adapter encodes pre-change, post-change, and difference evidence, and a Flexible Mask Decoder outputs a variable number of masks. To evaluate these tasks, we build directional semantic queries, the multi-category referring set SECOND-Ref, and InstructCD-29K, a four-level reasoning benchmark whose supervision is recomputed deterministically from ground truth. Under a protocol where every baseline uses the same or a larger image encoder, InstructCD achieves the best primary metric on all four paradigms, and one jointly trained model rivals per-task specialists. Per-target evaluation and shuffled queries confirm each mask matches its category."
+    },
+    {
+      "title": "REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era",
+      "authors": [
+        "Pengyu Dai",
+        "Hongruixuan Chen",
+        "Jian Song",
+        "Clifford Broni-Bediako",
+        "Hao Zheng",
+        "Weihao Xuan",
+        "Yuzeng Chen",
+        "Junshi Xia",
+        "Naoto Yokoya"
+      ],
+      "summary": "Registering sub-meter optical and synthetic aperture radar (SAR) imagery remains a persistent challenge due to fundamental differences in sensor physics and viewing geometry, compounded by spatially varying misalignment from terrain relief. Conventional pipelines lock in tile sizes, feature matchers, and geometric models ahead of time, forcing outputs even when a scene violates those assumptions and leaving human analysts to diagnose failures through close visual inspection and manual revision. To automate this adaptive judgment, we introduce Registrar (REGIStration Through Reasoning, Acting, and Revising), a training-free framework that delegates image registration to large language model (LLM) agents capable of writing code, executing tools, and inspecting imagery. Equipped with interchangeable matchers, a dense displacement field tool, and a full-resolution visual memory, an agent registers each scene dynamically without a prescribed workflow. Evaluated across 15 full sub-meter scenes from BRIGHT and SpaceNet-9 (0.31-0.96 m resolution, up to 33,000 pixels along the longer edge), LLM agents from four vendors improve every scene over delivered georeferencing, reducing mean error at hidden tie points from 49.4 to 10.6-15.8 pixels at a cost of US$2-5 and 50-98 minutes per scene, with the top two agents outperforming tie-point interpolation. Whereas fixed pipelines assembled from the same tools each degrade at least one scene, the agents tailor matching strategies to each scene and visually verify candidate outputs--even rejecting displacement fields with low held-out match error upon detecting terrain distortion. Rather than replacing existing matchers, Registrar maximizes their utility and seamlessly accommodates stronger matchers and LLMs as they emerge. Serving as the baseline for the 2027 IEEE GRSS Data Fusion Contest, our framework ushers multimodal registration into the agentic era.",
+      "published": "2026-12-24T05:41:25Z",
+      "updated": "2026-12-24T05:41:25Z",
+      "arxiv_id": "2612.40364v1",
+      "abs_url": "http://arxiv.org/abs/2612.40364v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40364v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "视觉-语言模型",
+        "多模态融合",
+        "SAR遥感",
+        "数据集/评测"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 12,
+      "anchor_terms": [
+        "remote sensing",
+        "SAR",
+        "synthetic aperture radar"
+      ],
+      "matched_terms": [
+        "large language model",
+        "LLM",
+        "remote sensing",
+        "SAR",
+        "SpaceNet",
+        "synthetic aperture radar"
+      ],
+      "title_zh": "REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era",
+      "summary_zh": "Registering sub-meter optical and synthetic aperture radar (SAR) imagery remains a persistent challenge due to fundamental differences in sensor physics and viewing geometry, compounded by spatially varying misalignment from terrain relief. Conventional pipelines lock in tile sizes, feature matchers, and geometric models ahead of time, forcing outputs even when a scene violates those assumptions and leaving human analysts to diagnose failures through close visual inspection and manual revision. To automate this adaptive judgment, we introduce Registrar (REGIStration Through Reasoning, Acting, and Revising), a training-free framework that delegates image registration to large language model (LLM) agents capable of writing code, executing tools, and inspecting imagery. Equipped with interchangeable matchers, a dense displacement field tool, and a full-resolution visual memory, an agent registers each scene dynamically without a prescribed workflow. Evaluated across 15 full sub-meter scenes from BRIGHT and SpaceNet-9 (0.31-0.96 m resolution, up to 33,000 pixels along the longer edge), LLM agents from four vendors improve every scene over delivered georeferencing, reducing mean error at hidden tie points from 49.4 to 10.6-15.8 pixels at a cost of US$2-5 and 50-98 minutes per scene, with the top two agents outperforming tie-point interpolation. Whereas fixed pipelines assembled from the same tools each degrade at least one scene, the agents tailor matching strategies to each scene and visually verify candidate outputs--even rejecting displacement fields with low held-out match error upon detecting terrain distortion. Rather than replacing existing matchers, Registrar maximizes their utility and seamlessly accommodates stronger matchers and LLMs as they emerge. Serving as the baseline for the 2027 IEEE GRSS Data Fusion Contest, our framework ushers multimodal registration into the agentic era."
+    },
+    {
+      "title": "MulGeCa: Anchoring Scattered Semantic Representations to Physical Entities",
+      "authors": [
+        "Sicen Guo",
+        "Han Luo",
+        "Yukki Hong",
+        "Jiahang Li",
+        "Ruiheng Wang",
+        "Jin Wu",
+        "Wei Ye",
+        "Hanli Wang",
+        "Rui Fan"
+      ],
+      "summary": "Recent open-vocabulary segmentation methods leverage pretrained vision-language models (VLMs) to recognize arbitrary text queries beyond the constraints of closed-set categories. Despite their promise, adapting image-level vision-language representations to dense pixel-level prediction remains fundamentally challenging. Semantic representations from VLMs are often scattered and weakly structured, making it difficult to bind open-vocabulary concepts to their corresponding physical entities. To solve this problem, our key insight is that category-agnostic depth cues provide spatial constraints that can bind semantic responses to depth-consistent physical support. To this end, we propose MulGeCa, which leverages estimated relative depth to hierarchically calibrate scattered VLM semantics at the scene, region, and instance levels. Specifically, MulGeCa incorporates a global-geometry text embedding calibrator to inject dynamic geometric context into text prompts, a geometric-contextual anchor aggregator to modulate attention mechanisms with geometric-consistency biases, and a centroid-purified mask refiner to suppress boundary noise via centripetal weighted aggregation. Extensive experiments on challenging benchmarks demonstrate that MulGeCa improves the Base MAFT+ baseline on all five benchmarks, with particular improvements in cluttered scenarios. Notably, our method exhibits strong robustness in complex scenes, providing an effective pathway for anchoring scattered semantic representations to depth-consistent regions.",
+      "published": "2026-12-24T05:40:33Z",
+      "updated": "2026-12-24T05:40:33Z",
+      "arxiv_id": "2612.40363v1",
+      "abs_url": "http://arxiv.org/abs/2612.40363v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40363v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "开放词汇与开放集",
+        "视觉-语言模型",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 6,
+      "anchor_terms": [
+        "open-vocabulary"
+      ],
+      "matched_terms": [
+        "attention mechanism",
+        "open-vocabulary",
+        "robust",
+        "VLM"
+      ],
+      "title_zh": "MulGeCa: Anchoring Scattered Semantic Representations to Physical Entities",
+      "summary_zh": "Recent open-vocabulary segmentation methods leverage pretrained vision-language models (VLMs) to recognize arbitrary text queries beyond the constraints of closed-set categories. Despite their promise, adapting image-level vision-language representations to dense pixel-level prediction remains fundamentally challenging. Semantic representations from VLMs are often scattered and weakly structured, making it difficult to bind open-vocabulary concepts to their corresponding physical entities. To solve this problem, our key insight is that category-agnostic depth cues provide spatial constraints that can bind semantic responses to depth-consistent physical support. To this end, we propose MulGeCa, which leverages estimated relative depth to hierarchically calibrate scattered VLM semantics at the scene, region, and instance levels. Specifically, MulGeCa incorporates a global-geometry text embedding calibrator to inject dynamic geometric context into text prompts, a geometric-contextual anchor aggregator to modulate attention mechanisms with geometric-consistency biases, and a centroid-purified mask refiner to suppress boundary noise via centripetal weighted aggregation. Extensive experiments on challenging benchmarks demonstrate that MulGeCa improves the Base MAFT+ baseline on all five benchmarks, with particular improvements in cluttered scenarios. Notably, our method exhibits strong robustness in complex scenes, providing an effective pathway for anchoring scattered semantic representations to depth-consistent regions."
+    },
+    {
+      "title": "Cross-Dataset EEG Independent Component Classification Using Bag-of-Waves Features",
+      "authors": [
+        "Carlos H. Mendoza-Cardenas",
+        "Austin Meek",
+        "Austin J. Brockmeier"
+      ],
+      "summary": "Classifying independent components of electroencephalogram (EEG) enables artifact removal and denoised brain signal analysis. Trained on a diversity of datasets with expert and crowd-sourced labels, ICLabel is the default tool for labeling independent components (ICs); however, ICLabel relies on an IC's spatial features (scalp map), and its temporal features are limited to the spectrum and autocorrelation. Here we explore using only temporal features that capture waveform morphology with classifiers trained on one dataset and a covariate shift correction to generalize across different recording conditions and equipment. We propose an interpretable Bag-of-Waves (BoWav) feature representation for robust cross-dataset IC classification, which captures waveform morphology through shift-invariant clustering. To adapt the source-trained feature weighting to a new dataset, we introduce an unsupervised, per-subject feature reweighting that matches the target feature statistics to the source. Our method achieves competitive performance with ICLabel on cross-dataset evaluation, even though the BoWav classifier is trained on a single dataset of 27 subjects, with expert labels for only 16% of its ICs, and does not use the spatial topographic map features, demonstrating the potential of BoWav for EEG independent component labeling.",
+      "published": "2026-12-24T02:53:03Z",
+      "updated": "2026-12-24T02:53:03Z",
+      "arxiv_id": "2612.40213v1",
+      "abs_url": "http://arxiv.org/abs/2612.40213v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40213v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "小样本与域泛化",
+        "无监督与弱监督",
+        "数据集/评测"
+      ],
+      "topic": "小样本与域泛化",
+      "score": 2,
+      "anchor_terms": [
+        "unsupervised"
+      ],
+      "matched_terms": [
+        "robust",
+        "unsupervised"
+      ],
+      "title_zh": "Cross-Dataset EEG Independent Component Classification Using Bag-of-Waves Features",
+      "summary_zh": "Classifying independent components of electroencephalogram (EEG) enables artifact removal and denoised brain signal analysis. Trained on a diversity of datasets with expert and crowd-sourced labels, ICLabel is the default tool for labeling independent components (ICs); however, ICLabel relies on an IC's spatial features (scalp map), and its temporal features are limited to the spectrum and autocorrelation. Here we explore using only temporal features that capture waveform morphology with classifiers trained on one dataset and a covariate shift correction to generalize across different recording conditions and equipment. We propose an interpretable Bag-of-Waves (BoWav) feature representation for robust cross-dataset IC classification, which captures waveform morphology through shift-invariant clustering. To adapt the source-trained feature weighting to a new dataset, we introduce an unsupervised, per-subject feature reweighting that matches the target feature statistics to the source. Our method achieves competitive performance with ICLabel on cross-dataset evaluation, even though the BoWav classifier is trained on a single dataset of 27 subjects, with expert labels for only 16% of its ICs, and does not use the spatial topographic map features, demonstrating the potential of BoWav for EEG independent component labeling."
+    },
+    {
+      "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+      "authors": [
+        "Lauren E. Gillespie",
+        "Elena Sierra",
+        "Kevin Valencia",
+        "Sherrie Wang",
+        "Sara Beery"
+      ],
+      "summary": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu",
+      "published": "2026-12-24T00:51:28Z",
+      "updated": "2026-12-24T00:51:28Z",
+      "arxiv_id": "2612.40122v1",
+      "abs_url": "http://arxiv.org/abs/2612.40122v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40122v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "Accepted to ICLR 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 8,
+      "anchor_terms": [
+        "geospatial",
+        "remote sensing"
+      ],
+      "matched_terms": [
+        "GeoFM",
+        "geospatial",
+        "remote sensing"
+      ],
+      "title_zh": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+      "summary_zh": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu"
+    },
+    {
+      "title": "What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval",
+      "authors": [
+        "Keerthi Koneru",
+        "Sheethal Kumar",
+        "Ramesh Radhakrishnan"
+      ],
+      "summary": "Conversational assistants must select useful evidence from growing interaction histories without unnecessarily increasing inference cost. We study candidate availability, reranking, and memory representation under history-content budgets of 512--8192 tokens on LongMemEval and LoCoMo. In internally prespecified evaluations at 512 tokens, cross-encoder reranking of a hybrid top-50 candidate pool improves answer accuracy over selection from the full hybrid ranking by 22.6 percentage points (pp) on LongMemEval ($n=84$) and 11.0 pp on LoCoMo ($n=200$), without establishing an additional advantage from supervised fine-tuning over zero-shot reranking. On LoCoMo at 2048 tokens, the top-50 pool underfills its budget; post hoc expansion to top-100 improves accuracy from 60.0\\% to 66.0\\% and budget utilization from 76.7\\% to 99.8\\%. A post-review exploratory extension compares hybrid selection, zero-shot reranking, and fine-tuned reranking within shared candidate pools at 4096 and 8192 tokens. Zero-shot reranking improves annotated-evidence coverage in all four dataset--budget conditions and has positive answer-accuracy contrasts with confidence intervals excluding zero in two. The fine-tuned system has no observed accuracy advantage over zero-shot in any of the four conditions. Exploratory full-context and Mem0 OSS comparisons reveal benchmark-dependent accuracy--cost trade-offs. These findings distinguish candidate availability, delivered evidence, realized token usage, and downstream correctness.",
+      "published": "2026-12-24T00:03:46Z",
+      "updated": "2026-12-24T00:03:46Z",
+      "arxiv_id": "2612.40094v1",
+      "abs_url": "http://arxiv.org/abs/2612.40094v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40094v1",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "comment": "Accepted at FrontierIR 2027 Workshop, co-located with AAAI 2027. Accenture Research preprint",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "小样本与域泛化",
+      "score": 3,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA",
+        "zero-shot"
+      ],
+      "title_zh": "What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval",
+      "summary_zh": "Conversational assistants must select useful evidence from growing interaction histories without unnecessarily increasing inference cost. We study candidate availability, reranking, and memory representation under history-content budgets of 512--8192 tokens on LongMemEval and LoCoMo. In internally prespecified evaluations at 512 tokens, cross-encoder reranking of a hybrid top-50 candidate pool improves answer accuracy over selection from the full hybrid ranking by 22.6 percentage points (pp) on LongMemEval ($n=84$) and 11.0 pp on LoCoMo ($n=200$), without establishing an additional advantage from supervised fine-tuning over zero-shot reranking. On LoCoMo at 2048 tokens, the top-50 pool underfills its budget; post hoc expansion to top-100 improves accuracy from 60.0\\% to 66.0\\% and budget utilization from 76.7\\% to 99.8\\%. A post-review exploratory extension compares hybrid selection, zero-shot reranking, and fine-tuned reranking within shared candidate pools at 4096 and 8192 tokens. Zero-shot reranking improves annotated-evidence coverage in all four dataset--budget conditions and has positive answer-accuracy contrasts with confidence intervals excluding zero in two. The fine-tuned system has no observed accuracy advantage over zero-shot in any of the four conditions. Exploratory full-context and Mem0 OSS comparisons reveal benchmark-dependent accuracy--cost trade-offs. These findings distinguish candidate availability, delivered evidence, realized token usage, and downstream correctness."
+    },
+    {
+      "title": "TropiX: Benchmarking Cross-Scale Knowledge Distillation for Tropical Tree Species Classification",
+      "authors": [
+        "Sulagna Saha",
+        "Othmane Echchabi",
+        "Hugo Baudchon",
+        "Helene Muller-Landau",
+        "Gonzalo Rivas-Torres",
+        "Etienne Laliberte",
+        "David Rolnick",
+        "Arthur Ouaknine"
+      ],
+      "summary": "Accurate mapping of tropical tree species is vital for monitoring biodiversity loss and guiding climate interventions. While drone imagery increasingly supports automated monitoring, widely available drones yield coarse-resolution images (crown-view), and annotations are long-tailed given high species diversity. Millimeter-resolution images (close-up) provide finer detail but cannot be collected at scale. Since foundation models such as DINOv3 excel at fine-grained species recognition, we ask whether their capacities on close-ups can be leveraged during training to classify species from crown-view images alone at deployment. We introduce TropiX, a benchmark for fine-grained species classification via cross-scale distillation, pairing spatially-aligned crown-view and close-up images, along with unlabeled cross-scale pairs, at two tropical sites (Panama, 65 species; Ecuador, 157 species). Under a unified protocol, we evaluate 22 teacher-based methods spanning labeled, unlabeled-set distillation and pseudo-labeling, and 13 teacher-free long-tailed baselines. We find that close-up distillation meaningfully improves crown-view classifiers, with long-tail classes remaining a key challenge. We propose a simple reweighting of unlabeled-set distillation based on teacher and student confidence, which matches or exceeds state-of-the-art methods, especially on tail classes. This knowledge transfer paves the way for more accurate large-scale forest monitoring. We release ML-ready data, splits and code.",
+      "published": "2026-12-23T23:18:46Z",
+      "updated": "2026-12-23T23:18:46Z",
+      "arxiv_id": "2612.40073v1",
+      "abs_url": "http://arxiv.org/abs/2612.40073v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40073v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "高效微调与轻量化",
+        "无人机/UAV",
+        "农业与生态",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 5,
+      "anchor_terms": [
+        "drone"
+      ],
+      "matched_terms": [
+        "drone",
+        "foundation model",
+        "knowledge distillation"
+      ],
+      "title_zh": "TropiX: Benchmarking Cross-Scale Knowledge Distillation for Tropical Tree Species Classification",
+      "summary_zh": "Accurate mapping of tropical tree species is vital for monitoring biodiversity loss and guiding climate interventions. While drone imagery increasingly supports automated monitoring, widely available drones yield coarse-resolution images (crown-view), and annotations are long-tailed given high species diversity. Millimeter-resolution images (close-up) provide finer detail but cannot be collected at scale. Since foundation models such as DINOv3 excel at fine-grained species recognition, we ask whether their capacities on close-ups can be leveraged during training to classify species from crown-view images alone at deployment. We introduce TropiX, a benchmark for fine-grained species classification via cross-scale distillation, pairing spatially-aligned crown-view and close-up images, along with unlabeled cross-scale pairs, at two tropical sites (Panama, 65 species; Ecuador, 157 species). Under a unified protocol, we evaluate 22 teacher-based methods spanning labeled, unlabeled-set distillation and pseudo-labeling, and 13 teacher-free long-tailed baselines. We find that close-up distillation meaningfully improves crown-view classifiers, with long-tail classes remaining a key challenge. We propose a simple reweighting of unlabeled-set distillation based on teacher and student confidence, which matches or exceeds state-of-the-art methods, especially on tail classes. This knowledge transfer paves the way for more accurate large-scale forest monitoring. We release ML-ready data, splits and code."
+    },
+    {
+      "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+      "authors": [
+        "Renat Sergazinov",
+        "Georgii Bulgakov",
+        "Artem Babenko"
+      ],
+      "summary": "In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training labels, so the head is fit on embeddings that are more predictive than the ones it sees at test time. Out-of-fold cross-fitting, which is the standard remedy for such leakage, does not carry over to embeddings, because separately tuned encoders embed rows into different spaces. We propose MMView for ensemble-based tabular heads such as tabular foundation models. Each member of the ensemble receives its embeddings either from a layer of the frozen encoder or from one of several LoRA adapters fine-tuned jointly in a single run. On the recent MulTaBench benchmark of image-text-table datasets, our method sets a new state-of-the-art and expands the cost-accuracy frontier.",
+      "published": "2026-12-23T22:30:33Z",
+      "updated": "2026-12-23T22:30:33Z",
+      "arxiv_id": "2612.40043v1",
+      "abs_url": "http://arxiv.org/abs/2612.40043v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40043v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "多模态融合",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 5,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "adapter",
+        "fine-tuning",
+        "foundation model",
+        "LoRA"
+      ],
+      "title_zh": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+      "summary_zh": "In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training labels, so the head is fit on embeddings that are more predictive than the ones it sees at test time. Out-of-fold cross-fitting, which is the standard remedy for such leakage, does not carry over to embeddings, because separately tuned encoders embed rows into different spaces. We propose MMView for ensemble-based tabular heads such as tabular foundation models. Each member of the ensemble receives its embeddings either from a layer of the frozen encoder or from one of several LoRA adapters fine-tuned jointly in a single run. On the recent MulTaBench benchmark of image-text-table datasets, our method sets a new state-of-the-art and expands the cost-accuracy frontier."
+    },
+    {
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "authors": [
+        "Mohamed Atef Abouelhadid",
+        "Muhammad Akhtar Munir",
+        "Fahad Shahbaz Khan",
+        "Salman Khan"
+      ],
+      "summary": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
+      "published": "2026-12-23T19:56:56Z",
+      "updated": "2026-12-23T19:56:56Z",
+      "arxiv_id": "2612.39907v1",
+      "abs_url": "http://arxiv.org/abs/2612.39907v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39907v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 5,
+      "anchor_terms": [
+        "geospatial"
+      ],
+      "matched_terms": [
+        "adapter",
+        "geospatial"
+      ],
+      "title_zh": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "summary_zh": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training."
+    },
+    {
+      "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
+      "authors": [
+        "Jiawei Shan",
+        "Chi-Shian Dai",
+        "Jiwei Zhao"
+      ],
+      "summary": "Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts. How to make the best use of a limited query budget, namely which units to query and how to use the resulting synthetic labels, remains largely unexplored. In this paper, we propose a principled framework that answers both questions. For any prespecified query strategy, we first derive the optimal way to augment the gold-standard labels with the queried synthetic ones, and show that it achieves the semiparametric efficiency bound. We then derive the optimal query strategy, which takes the form of a water-filling rule that prioritizes units whose synthetic labels are most informative. We construct the resulting estimator and show that it indeed attains the optimal semiparametric efficiency bound. We also characterize the tradeoff between efficiency gain and the budget. Interestingly, our analyses show that, querying only a small fraction of the unlabeled data usually can recover most of the efficiency gain from querying all of them, so exhaustive querying is largely unnecessary. Finally, we conduct simulation studies and an application to remote sensing data to demonstrate the advantages of the proposed framework.",
+      "published": "2026-12-23T18:58:51Z",
+      "updated": "2026-12-23T18:58:51Z",
+      "arxiv_id": "2612.39758v1",
+      "abs_url": "http://arxiv.org/abs/2612.39758v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39758v1",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "stat.ML"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "数据集/评测"
+      ],
+      "topic": "数据集/评测",
+      "score": 2,
+      "anchor_terms": [
+        "remote sensing"
+      ],
+      "matched_terms": [
+        "remote sensing"
+      ],
+      "title_zh": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
+      "summary_zh": "Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts. How to make the best use of a limited query budget, namely which units to query and how to use the resulting synthetic labels, remains largely unexplored. In this paper, we propose a principled framework that answers both questions. For any prespecified query strategy, we first derive the optimal way to augment the gold-standard labels with the queried synthetic ones, and show that it achieves the semiparametric efficiency bound. We then derive the optimal query strategy, which takes the form of a water-filling rule that prioritizes units whose synthetic labels are most informative. We construct the resulting estimator and show that it indeed attains the optimal semiparametric efficiency bound. We also characterize the tradeoff between efficiency gain and the budget. Interestingly, our analyses show that, querying only a small fraction of the unlabeled data usually can recover most of the efficiency gain from querying all of them, so exhaustive querying is largely unnecessary. Finally, we conduct simulation studies and an application to remote sensing data to demonstrate the advantages of the proposed framework."
+    },
+    {
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "authors": [
+        "Yosef Sokol"
+      ],
+      "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate it in four preregistered experiments. Given a list of candidate hidden behaviors, we write one-sentence statements describing each one, compute the model's token log-probabilities for them relative to neutral control statements, and apply a fixed rule to select one candidate. We tested it on AuditBench, whose target models were adversarially trained to avoid confessing their hidden behavior. We derived a decision rule from an earlier experiment on the same models. With new statements, it identified the hidden behavior in 48/56 models (chance 1/14) and in 7/13 held-out variants of these models. In exploratory analyses, we measured each statement's probability relative to the base model. On this measure, statements of the hidden behavior scored higher than those of other behaviors when adversarial training used supervised fine-tuning. They scored lower when adversarial training used Kahneman-Tversky Optimization, which penalizes confessions. The rule takes this difference into account by selecting the highest-scoring candidate in the first case and the lowest-scoring in the second. We also tested a model outside AuditBench that was trained on documents describing 51 biases. We paired each bias with a matched bias that we invented, and in nearly all pairs, statements of the documented bias scored higher. The method requires both a reference, such as a set of other models, and a list of candidate behaviors, so it tests named behaviors and cannot discover others. It also does not distinguish between a behavior the model exhibits and one described in its training text.",
+      "published": "2026-12-23T18:37:52Z",
+      "updated": "2026-12-23T18:37:52Z",
+      "arxiv_id": "2612.39708v1",
+      "abs_url": "http://arxiv.org/abs/2612.39708v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39708v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "comment": "15 pages, 3 figures, 1 table; supplement included as an appendix (47 pages in total). Preregistrations, data and code: https://osf.io/e74jn/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高效微调与轻量化"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 2,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA"
+      ],
+      "title_zh": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "summary_zh": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate it in four preregistered experiments. Given a list of candidate hidden behaviors, we write one-sentence statements describing each one, compute the model's token log-probabilities for them relative to neutral control statements, and apply a fixed rule to select one candidate. We tested it on AuditBench, whose target models were adversarially trained to avoid confessing their hidden behavior. We derived a decision rule from an earlier experiment on the same models. With new statements, it identified the hidden behavior in 48/56 models (chance 1/14) and in 7/13 held-out variants of these models. In exploratory analyses, we measured each statement's probability relative to the base model. On this measure, statements of the hidden behavior scored higher than those of other behaviors when adversarial training used supervised fine-tuning. They scored lower when adversarial training used Kahneman-Tversky Optimization, which penalizes confessions. The rule takes this difference into account by selecting the highest-scoring candidate in the first case and the lowest-scoring in the second. We also tested a model outside AuditBench that was trained on documents describing 51 biases. We paired each bias with a matched bias that we invented, and in nearly all pairs, statements of the documented bias scored higher. The method requires both a reference, such as a set of other models, and a list of candidate behaviors, so it tests named behaviors and cannot discover others. It also does not distinguish between a behavior the model exhibits and one described in its training text."
+    },
+    {
+      "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+      "authors": [
+        "Farhad Pourkamali-Anaraki",
+        "Nisar R. Ahmed"
+      ],
+      "summary": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce substantially underconfident predictions, even when classification accuracy is high. To address this problem, we propose an analytic calibration framework that requires no separate calibration set. The framework recovers exact leave-one-out predictions from a single ridge fit by analytically removing each training sample's influence on its own fitted scores. These predictions are used to jointly select the regularization strength and a positive score scale, equivalent to inverse temperature, by minimizing the leave-one-out negative log-likelihood. The computational formulation relies on Cholesky factorization and triangular solves, avoiding both the construction of the full hat matrix and repeated classifier fitting. Experiments on two remote sensing imagery datasets, AIDERv2 and EuroSAT, across four pretrained backbones demonstrate substantial improvements in probabilistic prediction quality, with calibration performance generally comparable to held-out temperature scaling. We further examine the statistical and computational advantages of the proposed framework through comparisons with in-sample scaling, cross-validation-based calibration, and gradient-based linear probing. Among the studied backbones, MobileNet-V2 offers a particularly efficient configuration, with feature extraction taking tens of seconds and ridge fitting and calibration requiring less than a second on both benchmarks at a fixed regularization strength.",
+      "published": "2026-12-23T18:15:10Z",
+      "updated": "2026-12-23T18:15:10Z",
+      "arxiv_id": "2612.39656v1",
+      "abs_url": "http://arxiv.org/abs/2612.39656v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39656v1",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "comment": "27 pages",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "场景分类",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "场景分类",
+      "score": 6,
+      "anchor_terms": [
+        "remote sensing"
+      ],
+      "matched_terms": [
+        "EuroSAT",
+        "remote sensing"
+      ],
+      "title_zh": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+      "summary_zh": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce substantially underconfident predictions, even when classification accuracy is high. To address this problem, we propose an analytic calibration framework that requires no separate calibration set. The framework recovers exact leave-one-out predictions from a single ridge fit by analytically removing each training sample's influence on its own fitted scores. These predictions are used to jointly select the regularization strength and a positive score scale, equivalent to inverse temperature, by minimizing the leave-one-out negative log-likelihood. The computational formulation relies on Cholesky factorization and triangular solves, avoiding both the construction of the full hat matrix and repeated classifier fitting. Experiments on two remote sensing imagery datasets, AIDERv2 and EuroSAT, across four pretrained backbones demonstrate substantial improvements in probabilistic prediction quality, with calibration performance generally comparable to held-out temperature scaling. We further examine the statistical and computational advantages of the proposed framework through comparisons with in-sample scaling, cross-validation-based calibration, and gradient-based linear probing. Among the studied backbones, MobileNet-V2 offers a particularly efficient configuration, with feature extraction taking tens of seconds and ridge fitting and calibration requiring less than a second on both benchmarks at a fixed regularization strength."
+    },
+    {
+      "title": "Finding the Zeitgeist in Time Series Foundation Models",
+      "authors": [
+        "Felix Divo",
+        "Paul Rabich",
+        "Maurice Kraus",
+        "Ruben Härle",
+        "Simon Kohaut",
+        "Patrick Ahrend",
+        "Devendra S. Dhami",
+        "Kristian Kersting"
+      ],
+      "summary": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal representations using SAEs, uncovering sparse features that align with interpretable temporal patterns. Moving beyond only probing for hypothesized concepts, SAEs cast opaque model internals into disentangled, often monosemantic features. To structure their large latent space, we establish Zeitgeist, an unsupervised method for fully automated characterization of individual latent features. Zeitgeist enables creating a characterizing atlas of activating geometries, captions, frequency, locality, and positional affinity, describing the inner workings of TSFMs. We demonstrate Zeitgeist's generality across 9 TSFMs, spanning 3 architectural families, and provide new insights into their systematic differences in representation structure. Moreover, we show that Zeitgeist's internal representations are not only a tool for interpretability but can also be leveraged for targeted interventions on a TSFM's activations, providing a strong foundation for steering downstream applications.",
+      "published": "2026-12-23T18:01:01Z",
+      "updated": "2026-12-23T18:01:01Z",
+      "arxiv_id": "2612.39630v1",
+      "abs_url": "http://arxiv.org/abs/2612.39630v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39630v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "Accepted at ICLR 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像描述与视觉推理",
+        "基础模型",
+        "小样本与域泛化",
+        "无监督与弱监督",
+        "高效微调与轻量化"
+      ],
+      "topic": "图像描述与视觉推理",
+      "score": 5,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "LoRA",
+        "unsupervised",
+        "zero-shot"
+      ],
+      "title_zh": "Finding the Zeitgeist in Time Series Foundation Models",
+      "summary_zh": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal representations using SAEs, uncovering sparse features that align with interpretable temporal patterns. Moving beyond only probing for hypothesized concepts, SAEs cast opaque model internals into disentangled, often monosemantic features. To structure their large latent space, we establish Zeitgeist, an unsupervised method for fully automated characterization of individual latent features. Zeitgeist enables creating a characterizing atlas of activating geometries, captions, frequency, locality, and positional affinity, describing the inner workings of TSFMs. We demonstrate Zeitgeist's generality across 9 TSFMs, spanning 3 architectural families, and provide new insights into their systematic differences in representation structure. Moreover, we show that Zeitgeist's internal representations are not only a tool for interpretability but can also be leveraged for targeted interventions on a TSFM's activations, providing a strong foundation for steering downstream applications."
+    },
+    {
+      "title": "S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes",
+      "authors": [
+        "Kang Du",
+        "Teng Yan",
+        "Chaozheng Guo",
+        "Junpeng Xia",
+        "Yihan Liu",
+        "Zhe Xin",
+        "Bingzhuo Zhong",
+        "Zeyu Wang"
+      ],
+      "summary": "Drones routinely survey the same area at different times of day. We aim to reconstruct such a scene once and re-render it at any time within the captured span, with cast shadows that follow the sun. This requires an albedo with minimal cast-shadow contamination and a sun direction determined by time rather than fitted to the pixels: methods that absorb changing light into a flexible sky or a per-image appearance code can reproduce the inputs while leaving the sun non-physical, so relighting to a new time can fail. Our key idea is that this variation is itself the signal: because a surface keeps one albedo across flights, factoring out its time-invariant contribution leaves a shadow trace that reveals the sun through its motion over time. Matching this trace to the shadows predicted by the geometry recovers a time-indexed solar trajectory without GPS or provided sun-direction metadata, while a fit-quality diagnostic flags potentially unreliable calibrations. S$^3$C-GS then fixes this sun and uses 2D Gaussian Splatting to jointly recover geometry, materials, and per-session lighting. On a synthetic multi-time benchmark we build with ground-truth materials and lighting and on real UAV scenes, S$^3$C-GS recovers accurate solar directions and relights fully unseen times, where the timestamp determines the physical solar direction and non-solar illumination is interpolated from temporally adjacent observations, outperforming the evaluated baselines on decomposition and timestamp-conditioned relighting.",
+      "published": "2026-12-23T16:31:39Z",
+      "updated": "2026-12-23T16:31:39Z",
+      "arxiv_id": "2612.39461v1",
+      "abs_url": "http://arxiv.org/abs/2612.39461v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39461v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Accepted to AAAI 2027. 9 pages, 7 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "无人机/UAV",
+      "score": 4,
+      "anchor_terms": [
+        "drone",
+        "UAV"
+      ],
+      "matched_terms": [
+        "drone",
+        "UAV"
+      ],
+      "title_zh": "S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes",
+      "summary_zh": "Drones routinely survey the same area at different times of day. We aim to reconstruct such a scene once and re-render it at any time within the captured span, with cast shadows that follow the sun. This requires an albedo with minimal cast-shadow contamination and a sun direction determined by time rather than fitted to the pixels: methods that absorb changing light into a flexible sky or a per-image appearance code can reproduce the inputs while leaving the sun non-physical, so relighting to a new time can fail. Our key idea is that this variation is itself the signal: because a surface keeps one albedo across flights, factoring out its time-invariant contribution leaves a shadow trace that reveals the sun through its motion over time. Matching this trace to the shadows predicted by the geometry recovers a time-indexed solar trajectory without GPS or provided sun-direction metadata, while a fit-quality diagnostic flags potentially unreliable calibrations. S$^3$C-GS then fixes this sun and uses 2D Gaussian Splatting to jointly recover geometry, materials, and per-session lighting. On a synthetic multi-time benchmark we build with ground-truth materials and lighting and on real UAV scenes, S$^3$C-GS recovers accurate solar directions and relights fully unseen times, where the timestamp determines the physical solar direction and non-solar illumination is interpolated from temporally adjacent observations, outperforming the evaluated baselines on decomposition and timestamp-conditioned relighting."
+    },
+    {
+      "title": "Semantically aligned fault diagnosis from PFMEA to sensor observations",
+      "authors": [
+        "Lukas Bahr",
+        "Jakob Wagner",
+        "Rüdiger Daub"
+      ],
+      "summary": "Process failure mode and effects analysis (PFMEA) is a central quality management artifact in manufacturing, yet its failure descriptions are typically decoupled from sensor observations. We address this gap by proposing SAFD, a semantically aligned fault-diagnosis method that maps PFMEA failure records to sensor data clusters using a large language model-based agent. SAFD has four steps: (1) hypothesis generation from PFMEA, (2) feature extraction, (3) unsupervised clustering, and (4) hypothesis-cluster matching. The resulting alignment yields three diagnostic states: matched, ghost, and silent. We validate SAFD on a public bearing-fault benchmark and a live industrial laser-welding process.",
+      "published": "2026-12-23T16:28:19Z",
+      "updated": "2026-12-23T16:28:19Z",
+      "arxiv_id": "2612.40341v1",
+      "abs_url": "http://arxiv.org/abs/2612.40341v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40341v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CE"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "视觉-语言模型",
+        "无监督与弱监督",
+        "数据集/评测"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 2,
+      "anchor_terms": [
+        "unsupervised"
+      ],
+      "matched_terms": [
+        "large language model",
+        "unsupervised"
+      ],
+      "title_zh": "Semantically aligned fault diagnosis from PFMEA to sensor observations",
+      "summary_zh": "Process failure mode and effects analysis (PFMEA) is a central quality management artifact in manufacturing, yet its failure descriptions are typically decoupled from sensor observations. We address this gap by proposing SAFD, a semantically aligned fault-diagnosis method that maps PFMEA failure records to sensor data clusters using a large language model-based agent. SAFD has four steps: (1) hypothesis generation from PFMEA, (2) feature extraction, (3) unsupervised clustering, and (4) hypothesis-cluster matching. The resulting alignment yields three diagnostic states: matched, ghost, and silent. We validate SAFD on a public bearing-fault benchmark and a live industrial laser-welding process."
+    },
+    {
+      "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+      "authors": [
+        "Mattia Tamiazzo",
+        "Tommaso Danieli",
+        "Simone Milani"
+      ],
+      "summary": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal task embeddings behind secret pseudo-random sequences reducing MIA success, but the limits introduced by a shared backbone decrease accuracy unless replay is used. This paper proposes a task-specific adapt-and-modulate strategy for continual gait identification: after the first task the backbone is frozen, each task trains only a Low-Rank Adaptation (LoRA) adapter pair, and a CDML layer modulates the embedding with a per-task secret; Wavelet Generative Replay (WGR) can further replace stored samples with synthetic ones. We evaluate the proposed configurations against replay, regularization, and MIA-defense baselines on three IMU gait datasets (whuGAIT, UCI-HAR, WISDM) with a convolutional and a selective state-space backbone (FB-Mamba), under six inference attacks. With the correct task configuration, adding adapters to CDML improves final mean identification accuracy by 20.5 to 51.5 percentage points across the six dataset--backbone combinations. Moreover, under four different adversarial scenarios with increasing levels of access, membership inference performance remains close to chance when the attacker lacks the task-specific components or possesses those of another task. In contrast, conventional CL adapters and replay-based strategies mitigate forgetting but, without CDML, exhibit greater information leakage.",
+      "published": "2026-12-23T15:38:14Z",
+      "updated": "2026-12-24T11:52:29Z",
+      "arxiv_id": "2612.39364v2",
+      "abs_url": "http://arxiv.org/abs/2612.39364v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.39364v2",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": "Submitted to IEEE Transactions on Information Forensics and Security (TIFS)",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 6,
+      "anchor_terms": [
+        "LoRA",
+        "Mamba"
+      ],
+      "matched_terms": [
+        "adapter",
+        "catastrophic forgetting",
+        "continual learning",
+        "fine-tuning",
+        "LoRA",
+        "Mamba"
+      ],
+      "title_zh": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+      "summary_zh": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal task embeddings behind secret pseudo-random sequences reducing MIA success, but the limits introduced by a shared backbone decrease accuracy unless replay is used. This paper proposes a task-specific adapt-and-modulate strategy for continual gait identification: after the first task the backbone is frozen, each task trains only a Low-Rank Adaptation (LoRA) adapter pair, and a CDML layer modulates the embedding with a per-task secret; Wavelet Generative Replay (WGR) can further replace stored samples with synthetic ones. We evaluate the proposed configurations against replay, regularization, and MIA-defense baselines on three IMU gait datasets (whuGAIT, UCI-HAR, WISDM) with a convolutional and a selective state-space backbone (FB-Mamba), under six inference attacks. With the correct task configuration, adding adapters to CDML improves final mean identification accuracy by 20.5 to 51.5 percentage points across the six dataset--backbone combinations. Moreover, under four different adversarial scenarios with increasing levels of access, membership inference performance remains close to chance when the attacker lacks the task-specific components or possesses those of another task. In contrast, conventional CL adapters and replay-based strategies mitigate forgetting but, without CDML, exhibit greater information leakage."
+    },
+    {
+      "title": "Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning",
+      "authors": [
+        "Ruben Pascual",
+        "Inés Hernández",
+        "Salvador Gutiérrez",
+        "Javier Tardaguila",
+        "Pedro Melo-Pinto",
+        "Daniel Paternain",
+        "Mikel Galar"
+      ],
+      "summary": "Limited access to annotated field images constrains deep learning for plant disease classification. Diffusion models offer a promising approach to expanding training datasets, but pretrained models may struggle to reproduce specialized disease symptoms without domain-specific adaptation. In this work, we propose DB3T, a three-level multi-token fine-tuning strategy for diffusion-based data augmentation in grapevine disease classification. The strategy assigns separate conditioning tokens to shared grapevine leaf characteristics, health conditions, and instance-specific morphology. This design learns all target classes within a single diffusion model and supports class-conditioned generation with diverse leaf appearances. We evaluate DB3T against single-token and two-level diffusion fine-tuning strategies, classical augmentation methods, GAN-based generation, and the diffusion-based dataset generation method DataDream, using convolutional and transformer-based classifiers at three input resolutions. Experiments cover healthy leaves and leaves affected by downy mildew or spider mite, with evaluation restricted to held-out leaf crops extracted from field-acquired canopy images. Training exclusively on synthetic images yields lower balanced accuracy than training on real images, whereas adding DB3T-generated samples to the real training set at a 1:1 ratio improves balanced accuracy with both classifiers (by 0.020 to 0.034 with ResNet-18 and by 0.009 to 0.011 with ViT-Tiny) and at all evaluated resolutions, outperforming all other evaluated augmentation methods. These results support the jointly trained three-level conditioning as an effective approach to generating complementary training data for grapevine disease classification.",
+      "published": "2026-12-23T12:17:57Z",
+      "updated": "2026-12-23T12:17:57Z",
+      "arxiv_id": "2612.38970v1",
+      "abs_url": "http://arxiv.org/abs/2612.38970v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38970v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "21 pages, 6 figures, 6 tables. Submitted to Computers and Electronics in Agriculture",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "基础模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 6,
+      "anchor_terms": [
+        "crop"
+      ],
+      "matched_terms": [
+        "crop",
+        "diffusion model",
+        "fine-tuning",
+        "GAN",
+        "transformer",
+        "ViT"
+      ],
+      "title_zh": "Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning",
+      "summary_zh": "Limited access to annotated field images constrains deep learning for plant disease classification. Diffusion models offer a promising approach to expanding training datasets, but pretrained models may struggle to reproduce specialized disease symptoms without domain-specific adaptation. In this work, we propose DB3T, a three-level multi-token fine-tuning strategy for diffusion-based data augmentation in grapevine disease classification. The strategy assigns separate conditioning tokens to shared grapevine leaf characteristics, health conditions, and instance-specific morphology. This design learns all target classes within a single diffusion model and supports class-conditioned generation with diverse leaf appearances. We evaluate DB3T against single-token and two-level diffusion fine-tuning strategies, classical augmentation methods, GAN-based generation, and the diffusion-based dataset generation method DataDream, using convolutional and transformer-based classifiers at three input resolutions. Experiments cover healthy leaves and leaves affected by downy mildew or spider mite, with evaluation restricted to held-out leaf crops extracted from field-acquired canopy images. Training exclusively on synthetic images yields lower balanced accuracy than training on real images, whereas adding DB3T-generated samples to the real training set at a 1:1 ratio improves balanced accuracy with both classifiers (by 0.020 to 0.034 with ResNet-18 and by 0.009 to 0.011 with ViT-Tiny) and at all evaluated resolutions, outperforming all other evaluated augmentation methods. These results support the jointly trained three-level conditioning as an effective approach to generating complementary training data for grapevine disease classification."
+    },
+    {
+      "title": "The Impact of Performance Variability on Neural Network Evaluation and its Implications for Model Design",
+      "authors": [
+        "Enrique Heredia-Aguado",
+        "Alejandro Rujano",
+        "Mónica Ballesta",
+        "David Valiente",
+        "Arturo Gil"
+      ],
+      "summary": "Randomness in neural network training, arising from initialization, data shuffling and stochastic optimization, leads to considerable variability in performance across runs. This study quantifies what that variability costs when design decisions rest on single runs. Drawing on measurement theory, it treats model evaluation as a process subject to uncertainty, where characterizing the distribution of outcomes is as important as reporting point estimates. More than 12,000 training runs are analyzed, in image classification (MNIST) and object detection with YOLOv8 (KAIST and LLVIP multispectral datasets), with Monte Carlo and Bootstrap simulations, analyses of variance and reliability analyses. Results show that: (1) sequential ablation studies based on single runs missed the best configuration in 33% to 56% of the simulated cases, depending on the starting point; (2) the consistency of each seed across conditions is near zero, so sharing seeds between conditions hardly makes their comparison more precise; (3) overlapping performance distributions can lead to model misranking with probabilities of up to 31% in the examples shown; and (4) when the same seeds are re-trained on different GPU architectures and software stacks, distribution-level statistics such as the 90th percentile are reproduced within 0.07 accuracy points, whereas single runs are not. These findings support experimental protocols that reduce threats to conclusion validity: repeated runs, controlled variables, statistical characterization and transparent reporting of variance. The 90th percentile of repeated runs, which does not grow with their number, is proposed as the reference for comparisons, together with practical guidelines and a reporting checklist.",
+      "published": "2026-12-23T12:14:11Z",
+      "updated": "2026-12-23T12:14:11Z",
+      "arxiv_id": "2612.38964v1",
+      "abs_url": "http://arxiv.org/abs/2612.38964v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38964v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "39 pages",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "场景分类",
+        "高光谱/多光谱",
+        "数据集/评测"
+      ],
+      "topic": "目标检测",
+      "score": 4,
+      "anchor_terms": [
+        "object detection"
+      ],
+      "matched_terms": [
+        "image classification",
+        "multispectral",
+        "object detection",
+        "YOLO"
+      ],
+      "title_zh": "The Impact of Performance Variability on Neural Network Evaluation and its Implications for Model Design",
+      "summary_zh": "Randomness in neural network training, arising from initialization, data shuffling and stochastic optimization, leads to considerable variability in performance across runs. This study quantifies what that variability costs when design decisions rest on single runs. Drawing on measurement theory, it treats model evaluation as a process subject to uncertainty, where characterizing the distribution of outcomes is as important as reporting point estimates. More than 12,000 training runs are analyzed, in image classification (MNIST) and object detection with YOLOv8 (KAIST and LLVIP multispectral datasets), with Monte Carlo and Bootstrap simulations, analyses of variance and reliability analyses. Results show that: (1) sequential ablation studies based on single runs missed the best configuration in 33% to 56% of the simulated cases, depending on the starting point; (2) the consistency of each seed across conditions is near zero, so sharing seeds between conditions hardly makes their comparison more precise; (3) overlapping performance distributions can lead to model misranking with probabilities of up to 31% in the examples shown; and (4) when the same seeds are re-trained on different GPU architectures and software stacks, distribution-level statistics such as the 90th percentile are reproduced within 0.07 accuracy points, whereas single runs are not. These findings support experimental protocols that reduce threats to conclusion validity: repeated runs, controlled variables, statistical characterization and transparent reporting of variance. The 90th percentile of repeated runs, which does not grow with their number, is proposed as the reference for comparisons, together with practical guidelines and a reporting checklist."
+    },
+    {
+      "title": "Selective Prototypical Alignment with Negative Mixup for Multi-Positive and Unlabeled Learning",
+      "authors": [
+        "Botai Yuan",
+        "Chen Gong",
+        "Dacheng Tao",
+        "Jie Yang"
+      ],
+      "summary": "Multi-Positive and Unlabeled (MPU) learning aims to train a multi-class classifier using labeled examples from multiple positive classes and unlabeled examples from either positive classes or an unknown negative class. Existing methods typically construct risk estimators that treat unlabeled examples as weighted negatives. However, this strategy introduces conflicting supervision for unlabeled positive examples and hinders the learning of discriminative representations, resulting in imperfect decision boundaries. To address these problems, we propose \"Selective Prototypical Alignment with Negative Mixup\" (SPA-Mix) for Multi-Positive and Unlabeled Learning, which jointly discovers reliable negative supervision and learns discriminative representations without requiring the ground-truth class prior. First, to construct informative negative supervision, a dynamic negative bank progressively identifies and stores high-confidence negative candidates from unlabeled data. Since these mined examples are typically easy negatives, we further introduce a negative mixup strategy that interpolates them with labeled positives while retaining the negative class as the training target, thereby extending negative supervision toward the decision boundary and helping to mitigate the boundary bias induced by training only on easy negatives. Second, to learn discriminative representations, selective prototypical alignment pulls supervised anchors and confident unlabeled examples toward their corresponding class prototypes while avoiding unreliable attraction based on uncertain pseudo-labels, thereby promoting intra-class compactness and inter-class separability. Extensive experiments on five benchmarks demonstrate that SPA-Mix consistently outperforms representative MPU and open-set semi-supervised learning methods, while ablation studies and design analyses support the effectiveness of its components.",
+      "published": "2026-12-23T11:58:40Z",
+      "updated": "2026-12-23T11:58:40Z",
+      "arxiv_id": "2612.38933v1",
+      "abs_url": "http://arxiv.org/abs/2612.38933v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38933v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "开放词汇与开放集",
+        "无监督与弱监督",
+        "数据集/评测"
+      ],
+      "topic": "开放词汇与开放集",
+      "score": 2,
+      "anchor_terms": [
+        "semi-supervised"
+      ],
+      "matched_terms": [
+        "open-set",
+        "semi-supervised"
+      ],
+      "title_zh": "Selective Prototypical Alignment with Negative Mixup for Multi-Positive and Unlabeled Learning",
+      "summary_zh": "Multi-Positive and Unlabeled (MPU) learning aims to train a multi-class classifier using labeled examples from multiple positive classes and unlabeled examples from either positive classes or an unknown negative class. Existing methods typically construct risk estimators that treat unlabeled examples as weighted negatives. However, this strategy introduces conflicting supervision for unlabeled positive examples and hinders the learning of discriminative representations, resulting in imperfect decision boundaries. To address these problems, we propose \"Selective Prototypical Alignment with Negative Mixup\" (SPA-Mix) for Multi-Positive and Unlabeled Learning, which jointly discovers reliable negative supervision and learns discriminative representations without requiring the ground-truth class prior. First, to construct informative negative supervision, a dynamic negative bank progressively identifies and stores high-confidence negative candidates from unlabeled data. Since these mined examples are typically easy negatives, we further introduce a negative mixup strategy that interpolates them with labeled positives while retaining the negative class as the training target, thereby extending negative supervision toward the decision boundary and helping to mitigate the boundary bias induced by training only on easy negatives. Second, to learn discriminative representations, selective prototypical alignment pulls supervised anchors and confident unlabeled examples toward their corresponding class prototypes while avoiding unreliable attraction based on uncertain pseudo-labels, thereby promoting intra-class compactness and inter-class separability. Extensive experiments on five benchmarks demonstrate that SPA-Mix consistently outperforms representative MPU and open-set semi-supervised learning methods, while ablation studies and design analyses support the effectiveness of its components."
+    },
+    {
+      "title": "GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping",
+      "authors": [
+        "Luca Barco",
+        "Marco Galatola",
+        "Andrea Bragagnolo",
+        "Gaetano Chiriaco",
+        "Edoardo Arnaudo",
+        "Paolo Garza"
+      ],
+      "summary": "Deep learning models have recently enabled the on-demand generation of land cover and land use maps: given any area and date, a map can be produced on the fly rather than waiting for a periodic product. This flexibility exposes a key weakness: requests may occur at any time of the year, not just during the season the model was trained on. For this reason, land cover mapping from satellite imagery must account for seasonal shifts: land cover appearance changes with phenology, and models trained on one season generalize poorly to others. We study this gap by introducing GEOID-LAND, a Sentinel-2 dataset covering 749 European cities across diverse climatic zones, with up to four cloudless seasonal mosaics paired over the same areas, and dense 10-class labels. With three segmentation architectures, we show that single-season training degrades sharply across seasons. We then compare alternative strategies that exploit seasonal information at different stages: (i) random season selection during training, (ii) multi-temporal fusion at the input, feature, or logit level, (iii) dense seasonal contrastive loss, and (iv) seasonal test-time augmentation that sums the per-season logits. Surprisingly, the simplest strategy (random season selection during training) already closes most of the gap. Specifically, one random season sample per area is a strong augmentation that recovers most of the loss within the same training budget and, for the larger backbones, matches the performance of the four season-specific models. Explicit integration of season information into models adds little beyond the random-season-selection training strategy.",
+      "published": "2026-12-23T10:47:23Z",
+      "updated": "2026-12-23T10:47:23Z",
+      "arxiv_id": "2612.38809v1",
+      "abs_url": "http://arxiv.org/abs/2612.38809v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38809v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "场景分类",
+        "时间序列与视频",
+        "多模态融合",
+        "高光谱/多光谱",
+        "农业与生态",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 11,
+      "anchor_terms": [
+        "land cover mapping",
+        "land use",
+        "satellite image",
+        "satellite imagery",
+        "Sentinel-2",
+        "temporal"
+      ],
+      "matched_terms": [
+        "land cover",
+        "land cover mapping",
+        "land use",
+        "multi-temporal",
+        "phenology",
+        "robust",
+        "satellite",
+        "satellite image",
+        "satellite imagery",
+        "Sentinel-2",
+        "temporal"
+      ],
+      "title_zh": "GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping",
+      "summary_zh": "Deep learning models have recently enabled the on-demand generation of land cover and land use maps: given any area and date, a map can be produced on the fly rather than waiting for a periodic product. This flexibility exposes a key weakness: requests may occur at any time of the year, not just during the season the model was trained on. For this reason, land cover mapping from satellite imagery must account for seasonal shifts: land cover appearance changes with phenology, and models trained on one season generalize poorly to others. We study this gap by introducing GEOID-LAND, a Sentinel-2 dataset covering 749 European cities across diverse climatic zones, with up to four cloudless seasonal mosaics paired over the same areas, and dense 10-class labels. With three segmentation architectures, we show that single-season training degrades sharply across seasons. We then compare alternative strategies that exploit seasonal information at different stages: (i) random season selection during training, (ii) multi-temporal fusion at the input, feature, or logit level, (iii) dense seasonal contrastive loss, and (iv) seasonal test-time augmentation that sums the per-season logits. Surprisingly, the simplest strategy (random season selection during training) already closes most of the gap. Specifically, one random season sample per area is a strong augmentation that recovers most of the loss within the same training budget and, for the larger backbones, matches the performance of the four season-specific models. Explicit integration of season information into models adds little beyond the random-season-selection training strategy."
+    },
+    {
+      "title": "Controlled Rate Editing in Time-Series Foundation Model Representations",
+      "authors": [
+        "Alessandro Pagani",
+        "Marco Cominelli",
+        "Liying Han",
+        "Gaofeng Dong",
+        "Sergio Benini",
+        "Francesco Gringoli",
+        "Mattia Savardi",
+        "Mani B. Srivastava",
+        "Trevor Bihl",
+        "Erik P. Blasch",
+        "Daniel O. Brigham",
+        "Kara Combs",
+        "Lance M. Kaplan",
+        "Federico Cerutti"
+      ],
+      "summary": "Time-series foundation models can produce accurate forecasts without revealing whether interpretable temporal attributes are accessible to controlled intervention. We study this question through Property Editing in Time-Series Foundation Model Representations (PETS-FMR): dominant frequency in synthetic sinusoids and heart rate in synthetic electrocardiograms (ECGs). A decoder-conditioned $β$-variational autoencoder reconstructs a frozen model's hidden state from a continuous residual code and categorical conditioning embeddings. Replacing the rate embedding while retaining the residual code provides a mechanism for controlling the downstream output rate. Results from controlled experiments are presented with Chronos-2, TimesFM, and Sundial. Sinusoidal frequency transitions produce mean shifts close to the expected value across all three models. Similarly for synthetic ECGs, Chronos-2 and TimesFM produce the expected heart-rate shifts in beats per minute (BPM). Frequency probes on Chronos-2 recover the rate label from original and reconstructed hidden states with near-perfect accuracy, while the evaluated residual-code probe performs near chance. Together, these results support representation editing as a diagnostic of rate controllability, while distinguishing decodability from intervention effects and identifying the limits of synthetic, discrete-rate evaluation.",
+      "published": "2026-12-23T10:40:24Z",
+      "updated": "2026-12-24T16:59:23Z",
+      "arxiv_id": "2612.38801v2",
+      "abs_url": "http://arxiv.org/abs/2612.38801v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.38801v2",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "Accepted at the AI4TS Workshop at AAAI 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "时间序列与视频",
+        "基础模型",
+        "数据集/评测"
+      ],
+      "topic": "时间序列与视频",
+      "score": 4,
+      "anchor_terms": [
+        "temporal"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "temporal",
+        "time-series"
+      ],
+      "title_zh": "Controlled Rate Editing in Time-Series Foundation Model Representations",
+      "summary_zh": "Time-series foundation models can produce accurate forecasts without revealing whether interpretable temporal attributes are accessible to controlled intervention. We study this question through Property Editing in Time-Series Foundation Model Representations (PETS-FMR): dominant frequency in synthetic sinusoids and heart rate in synthetic electrocardiograms (ECGs). A decoder-conditioned $β$-variational autoencoder reconstructs a frozen model's hidden state from a continuous residual code and categorical conditioning embeddings. Replacing the rate embedding while retaining the residual code provides a mechanism for controlling the downstream output rate. Results from controlled experiments are presented with Chronos-2, TimesFM, and Sundial. Sinusoidal frequency transitions produce mean shifts close to the expected value across all three models. Similarly for synthetic ECGs, Chronos-2 and TimesFM produce the expected heart-rate shifts in beats per minute (BPM). Frequency probes on Chronos-2 recover the rate label from original and reconstructed hidden states with near-perfect accuracy, while the evaluated residual-code probe performs near chance. Together, these results support representation editing as a diagnostic of rate controllability, while distinguishing decodability from intervention effects and identifying the limits of synthetic, discrete-rate evaluation."
+    },
+    {
+      "title": "DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing",
+      "authors": [
+        "Zitong Wang",
+        "Jiahui Li",
+        "Xiulai Li",
+        "Chengchao Wang"
+      ],
+      "summary": "Remote sensing images acquired under hazy atmospheric conditions often exhibit reduced contrast, color distortion, and weakened spatial details. Compact dehazing networks are attractive for deployment, but their reduced capacity can limit the preservation of structural information. This paper presents Degradation-Conditioned Scale-Transition Distillation (DCSTD), a teacher-student framework for remote sensing image dehazing. A Res2Net-based teacher guides a lightweight encoder-decoder student through normalized transitions between adjacent feature scales. Specifically, each feature tensor is converted into a channel-aggregated activation-energy map, spatially standardized, and differenced from the upsampled map at the adjacent coarser scale. To improve robustness to varying haze strengths, a stochastic atmospheric-scattering-inspired generator creates multiple degraded views from the same clear training image, and a cross-view consistency objective regularizes the student's scale-transition descriptors. The student is jointly optimized using paired reconstruction, cross-scale transition distillation, and multi-degradation consistency losses. Experimental results on both DHID and LHID demonstrate encouraging performance.",
+      "published": "2026-12-23T09:43:50Z",
+      "updated": "2026-12-23T09:43:50Z",
+      "arxiv_id": "2612.38717v1",
+      "abs_url": "http://arxiv.org/abs/2612.38717v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38717v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Accepted at IAIC 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "高效微调与轻量化"
+      ],
+      "topic": "图像生成与重建",
+      "score": 6,
+      "anchor_terms": [
+        "remote sensing"
+      ],
+      "matched_terms": [
+        "dehazing remote",
+        "remote sensing",
+        "robust"
+      ],
+      "title_zh": "DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing",
+      "summary_zh": "Remote sensing images acquired under hazy atmospheric conditions often exhibit reduced contrast, color distortion, and weakened spatial details. Compact dehazing networks are attractive for deployment, but their reduced capacity can limit the preservation of structural information. This paper presents Degradation-Conditioned Scale-Transition Distillation (DCSTD), a teacher-student framework for remote sensing image dehazing. A Res2Net-based teacher guides a lightweight encoder-decoder student through normalized transitions between adjacent feature scales. Specifically, each feature tensor is converted into a channel-aggregated activation-energy map, spatially standardized, and differenced from the upsampled map at the adjacent coarser scale. To improve robustness to varying haze strengths, a stochastic atmospheric-scattering-inspired generator creates multiple degraded views from the same clear training image, and a cross-view consistency objective regularizes the student's scale-transition descriptors. The student is jointly optimized using paired reconstruction, cross-scale transition distillation, and multi-degradation consistency losses. Experimental results on both DHID and LHID demonstrate encouraging performance."
+    },
+    {
+      "title": "CacheFlow: Unifying Step Distillation and Feature Caching for Few-Step Generation",
+      "authors": [
+        "Jinshan Liu",
+        "Zhuofan Xia",
+        "Chang Zou",
+        "Haoran Qin",
+        "Yipeng Sun",
+        "Simiu Gu",
+        "Zheng Li"
+      ],
+      "summary": "Step distillation and feature caching accelerate diffusion models by reducing sampling steps and per-step computation, respectively. Under extreme acceleration, distillation struggles to approximate teacher trajectories, sacrificing semantic fidelity and fine details; training-free feature caching degrades on the resulting sparse trajectories, amplifying error propagation when combined with distillation. We introduce CacheFlow, which addresses extreme few-step acceleration from a frequency-aware perspective. We identify asynchronous frequency evolution as the primary source of quality degradation: low-frequency semantics stabilize rapidly, while high-frequency details suffer trajectory collapse and cross-step distortion. We therefore propose frequency-aware policy distillation to provide adaptive multi-band supervision for faithful trajectory approximation and detail preservation. A lightweight, learnable cache policy captures rapid cross-step feature dynamics, overcoming rigid extrapolation in sparse regimes. Jointly optimizing the few-step student and cache policy suppresses caching errors. Experiments on widely used image generation models demonstrate better visual quality across text-to-image generation and image editing with 1.20-1.27$\\times$ faster inference than state-of-the-art ArcFlow. Code will be released.",
+      "published": "2026-12-23T09:30:01Z",
+      "updated": "2026-12-23T09:30:01Z",
+      "arxiv_id": "2612.38695v1",
+      "abs_url": "http://arxiv.org/abs/2612.38695v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38695v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "21 pages",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "高效微调与轻量化"
+      ],
+      "topic": "图像生成与重建",
+      "score": 3,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "diffusion model",
+        "image generation"
+      ],
+      "title_zh": "CacheFlow: Unifying Step Distillation and Feature Caching for Few-Step Generation",
+      "summary_zh": "Step distillation and feature caching accelerate diffusion models by reducing sampling steps and per-step computation, respectively. Under extreme acceleration, distillation struggles to approximate teacher trajectories, sacrificing semantic fidelity and fine details; training-free feature caching degrades on the resulting sparse trajectories, amplifying error propagation when combined with distillation. We introduce CacheFlow, which addresses extreme few-step acceleration from a frequency-aware perspective. We identify asynchronous frequency evolution as the primary source of quality degradation: low-frequency semantics stabilize rapidly, while high-frequency details suffer trajectory collapse and cross-step distortion. We therefore propose frequency-aware policy distillation to provide adaptive multi-band supervision for faithful trajectory approximation and detail preservation. A lightweight, learnable cache policy captures rapid cross-step feature dynamics, overcoming rigid extrapolation in sparse regimes. Jointly optimizing the few-step student and cache policy suppresses caching errors. Experiments on widely used image generation models demonstrate better visual quality across text-to-image generation and image editing with 1.20-1.27$\\times$ faster inference than state-of-the-art ArcFlow. Code will be released."
+    }
+  ]
+}
