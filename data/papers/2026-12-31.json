@@ -1,0 +1,1562 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:49:47.651278+00:00",
+  "timezone": "Asia/Shanghai",
+  "source": "arXiv",
+  "source_url": "https://arxiv.org/",
+  "query": "(cat:cs.CV OR cat:eess.IV OR cat:cs.AI OR cat:cs.LG OR cat:cs.MM OR cat:stat.ML)",
+  "total_fetched": 700,
+  "total_matched": 37,
+  "papers": [
+    {
+      "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "authors": [
+        "Piotr Bednarski",
+        "Maciej Pająk",
+        "Przemek Witaszczyk"
+      ],
+      "summary": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly. A 290M-parameter decoder is pretrained from scratch on two million goal-conditioned episodes constructed by a planner, without exploration, rewards or observations of the world. Prompted with a list of goals, the model completes 19.5% of held-out missions, each comprising about seventeen goals and two thousand tokens, in a single attempt and without violating any rule. Within 64 attempts it solves 99% of them. The position of the agent, which is never given to the model, can be read out linearly from its activations. Fine-tuning with Group Relative Policy Optimization, rewarded by the world's replay checker, raises single-attempt success to 50% (41 to 53% across three pretraining runs), and about half of this gain can also be obtained by continuing pretraining on complete episodes. On a larger pool of goals, fine-tuning improves success on all five independently generated worlds, by 8.9 percentage points on average. It acts mainly by making single attempts more reliable, with no measurable dependence on the form of the reward, whereas imitation of the model's own successes yields a much smaller gain. Missions containing pairs of goals that were withheld from training are solved 40 to 45% less often, a deficit that persists after fine-tuning. The results indicate that the training procedure of language models transfers to the open-loop control of an agent in a known, deterministic world.",
+      "published": "2026-12-30T17:42:54Z",
+      "updated": "2026-12-30T17:42:54Z",
+      "arxiv_id": "2612.48956v1",
+      "abs_url": "http://arxiv.org/abs/2612.48956v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48956v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": "35 pages, 7 figures, 26 tables. Code: https://github.com/iconrnd/llmrl",
+      "code_url": "https://github.com/iconrnd/llmrl",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "视觉-语言模型",
+        "高效微调与轻量化"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 4,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "large language model",
+        "LoRA"
+      ],
+      "title_zh": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "summary_zh": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly. A 290M-parameter decoder is pretrained from scratch on two million goal-conditioned episodes constructed by a planner, without exploration, rewards or observations of the world. Prompted with a list of goals, the model completes 19.5% of held-out missions, each comprising about seventeen goals and two thousand tokens, in a single attempt and without violating any rule. Within 64 attempts it solves 99% of them. The position of the agent, which is never given to the model, can be read out linearly from its activations. Fine-tuning with Group Relative Policy Optimization, rewarded by the world's replay checker, raises single-attempt success to 50% (41 to 53% across three pretraining runs), and about half of this gain can also be obtained by continuing pretraining on complete episodes. On a larger pool of goals, fine-tuning improves success on all five independently generated worlds, by 8.9 percentage points on average. It acts mainly by making single attempts more reliable, with no measurable dependence on the form of the reward, whereas imitation of the model's own successes yields a much smaller gain. Missions containing pairs of goals that were withheld from training are solved 40 to 45% less often, a deficit that persists after fine-tuning. The results indicate that the training procedure of language models transfers to the open-loop control of an agent in a known, deterministic world."
+    },
+    {
+      "title": "Self-Supervised Variational Diffusion with Temporal Tucker Modeling for Hyperspectral Image Restoration",
+      "authors": [
+        "Li Pang",
+        "Suyuan Liu",
+        "Deyu Meng",
+        "Xiangyong Cao"
+      ],
+      "summary": "Hyperspectral image (HSI) restoration aims to recover spatial structures and spectrally faithful signatures from measurements affected by noise, missing observations, and spatial degradation. Existing supervised methods often generalize poorly across sensors and corruption distributions, while model-based approaches rely heavily on manually designed priors with limited expressive ability. Diffusion-based HSI restoration provides a promising alternative, but existing methods remain limited in modeling complex hyperspectral corruption and in fully exploiting the regularization imposed by diffusion sampling and HSI-specific priors. To address these limitations, we propose VITTA, a self-supervised variational diffusion framework with temporal Tucker modeling for HSI restoration. Specifically, VITTA couples a likelihood step and a prior step within the reverse diffusion process. In the likelihood step, a two-factor probabilistic model characterizes complex HSI corruption, and the inferred non-Gaussian uncertainty is projected into Gaussian observation channels to provide reliability-aware measurement conditioning. Complementarily, the prior step employs a Temporal Tucker Prior Module to estimate the clean endpoint under joint spatial, spectral, and reverse-step regularization. The resulting likelihood and prior information are then integrated through reliability-guided conditional diffusion sampling to progressively restore the HSI. Theoretically, we establish moment-preserving approximation guarantees and recursive error bounds, verifying the feasibility of the proposed progressive recovery process. Extensive experiments demonstrate that our proposed method outperforms state-of-the-art methods on various tasks including HSI denoising, band completion and pansharpening. Code is available at https://github.com/LiPang/VITTA",
+      "published": "2026-12-30T14:09:41Z",
+      "updated": "2026-12-30T14:09:41Z",
+      "arxiv_id": "2612.48503v1",
+      "abs_url": "http://arxiv.org/abs/2612.48503v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48503v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "44 pages, 9 figures, 16 tables",
+      "code_url": "https://github.com/LiPang/VITTA",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "图像生成与重建",
+        "基础模型",
+        "无监督与弱监督",
+        "高光谱/多光谱"
+      ],
+      "topic": "图像生成与重建",
+      "score": 12,
+      "anchor_terms": [
+        "hyperspectral image"
+      ],
+      "matched_terms": [
+        "denoising",
+        "hyperspectral",
+        "hyperspectral image",
+        "image restoration",
+        "pansharpening",
+        "self-supervised"
+      ],
+      "title_zh": "Self-Supervised Variational Diffusion with Temporal Tucker Modeling for Hyperspectral Image Restoration",
+      "summary_zh": "Hyperspectral image (HSI) restoration aims to recover spatial structures and spectrally faithful signatures from measurements affected by noise, missing observations, and spatial degradation. Existing supervised methods often generalize poorly across sensors and corruption distributions, while model-based approaches rely heavily on manually designed priors with limited expressive ability. Diffusion-based HSI restoration provides a promising alternative, but existing methods remain limited in modeling complex hyperspectral corruption and in fully exploiting the regularization imposed by diffusion sampling and HSI-specific priors. To address these limitations, we propose VITTA, a self-supervised variational diffusion framework with temporal Tucker modeling for HSI restoration. Specifically, VITTA couples a likelihood step and a prior step within the reverse diffusion process. In the likelihood step, a two-factor probabilistic model characterizes complex HSI corruption, and the inferred non-Gaussian uncertainty is projected into Gaussian observation channels to provide reliability-aware measurement conditioning. Complementarily, the prior step employs a Temporal Tucker Prior Module to estimate the clean endpoint under joint spatial, spectral, and reverse-step regularization. The resulting likelihood and prior information are then integrated through reliability-guided conditional diffusion sampling to progressively restore the HSI. Theoretically, we establish moment-preserving approximation guarantees and recursive error bounds, verifying the feasibility of the proposed progressive recovery process. Extensive experiments demonstrate that our proposed method outperforms state-of-the-art methods on various tasks including HSI denoising, band completion and pansharpening. Code is available at https://github.com/LiPang/VITTA"
+    },
+    {
+      "title": "Keep the Detail, Leave the Light: RGB-NIR Fusion for Depth at Night and under Overexposure",
+      "authors": [
+        "Daerhan Jianati",
+        "Guoyu Lu"
+      ],
+      "summary": "We present LaminaFuse, a training-free method for combining color (RGB) and near-infrared (NIR) images to estimate depth at night, even when a robot's lamp overexposes nearby surfaces. The lamp reveals texture in the dark. Yet in 28% of the cases we tested, fusing RGB and NIR gave worse stereo depth than either input alone. We find that fusion also transfers broad variations in NIR brightness that can differ between views of the same surface. We separate this smooth component, the base, from local detail and derive how the share of NIR in the base affects the displacement of a match. The best share depends on the spatial scale of the brightness change as well as on its strength, and a search on images with known disturbances confirms the predicted shares. At night, however, a robot does not know the disturbance in advance, and a strong one can make any fixed share of NIR in the base costly. LaminaFuse therefore takes the base from RGB and the detail from both bands or from a fusion network. Which of the two inputs gives better depth depends on the scene and can change within seconds. Used alone, LaminaFuse has a lower mean stereo error than the better input in all three test sets, with no need to switch between them. After a fusion network, it lowers the mean error in 137 of 140 combinations of fusion network, stereo network, and test set. Across ten fusion networks, it reduces the depth error of 3D reconstructions by 26 to 46%.",
+      "published": "2026-12-30T09:32:23Z",
+      "updated": "2026-12-30T09:32:23Z",
+      "arxiv_id": "2612.48091v1",
+      "abs_url": "http://arxiv.org/abs/2612.48091v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48091v1",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ],
+      "comment": "29 pages, 17 figures, 22 tables. Code will be available at https://github.com/Darhan7/LaminaFuse",
+      "code_url": "https://github.com/Darhan7/LaminaFuse",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "LiDAR/点云"
+      ],
+      "topic": "LiDAR/点云",
+      "score": 2,
+      "anchor_terms": [
+        "3D reconstruction"
+      ],
+      "matched_terms": [
+        "3D reconstruction"
+      ],
+      "title_zh": "Keep the Detail, Leave the Light: RGB-NIR Fusion for Depth at Night and under Overexposure",
+      "summary_zh": "We present LaminaFuse, a training-free method for combining color (RGB) and near-infrared (NIR) images to estimate depth at night, even when a robot's lamp overexposes nearby surfaces. The lamp reveals texture in the dark. Yet in 28% of the cases we tested, fusing RGB and NIR gave worse stereo depth than either input alone. We find that fusion also transfers broad variations in NIR brightness that can differ between views of the same surface. We separate this smooth component, the base, from local detail and derive how the share of NIR in the base affects the displacement of a match. The best share depends on the spatial scale of the brightness change as well as on its strength, and a search on images with known disturbances confirms the predicted shares. At night, however, a robot does not know the disturbance in advance, and a strong one can make any fixed share of NIR in the base costly. LaminaFuse therefore takes the base from RGB and the detail from both bands or from a fusion network. Which of the two inputs gives better depth depends on the scene and can change within seconds. Used alone, LaminaFuse has a lower mean stereo error than the better input in all three test sets, with no need to switch between them. After a fusion network, it lowers the mean error in 137 of 140 combinations of fusion network, stereo network, and test set. Across ten fusion networks, it reduces the depth error of 3D reconstructions by 26 to 46%."
+    },
+    {
+      "title": "S2LMem: Brain-Inspired Short- and Long-Term Memory for Continual Learning over Long Task Sequences",
+      "authors": [
+        "Yunxiang Fu",
+        "Meng Lou",
+        "Yizhou Yu"
+      ],
+      "summary": "Class-incremental continual learning over hundreds of tasks requires not only resistance to catastrophic forgetting, but also sufficient plasticity to learn new classes and efficient inference as the task sequence grows. Brain-inspired short- and long-term content-addressable memory allows knowledge from multiple tasks to co-exist in the same memory without severe interference. Separating rapid learning in short-term memory from long-term retention also provides a new perspective on controlling interference. In addition, the cost of memory retrieval during inference is independent of the number of learned tasks. In this paper, we therefore propose S2LMem, a pair of short-term and long-term content-addressable memory banks integrated into a pretrained vision transformer to facilitate continual learning. S2LMem is shared across tasks and transformer layers. Training for each task first updates the keys and values in the short-term memory through gradient backpropagation, then infuses the updated short-term memory into the long-term memory. However, such infusion could destroy historical knowledge stored in the long-term memory. We thus introduce stable long-term consolidation (SLC), which maintains and updates a protected set of frequently retrieved keys. Instead of overwriting the long-term memory, for keys in the protected set and values they address, corresponding entries in the short-term and long-term memory banks are effectively consolidated. On OmniBenchmark-1K after 301 tasks, S2LMem achieves 67.13% final accuracy versus 68.51% for CARE, with 94.4% fewer extra parameters and 19x the throughput. Across four benchmarks spanning 50 to 301 tasks, hybrid configurations combining S2LMem and task-specific adapters reduce extra parameters and increase throughput for both CARE and MiN. Final accuracy stays within 0.12 percentage points of CARE and improves on MiN by 2.19 to 4.92 points.",
+      "published": "2026-12-30T09:27:14Z",
+      "updated": "2026-12-30T09:27:14Z",
+      "arxiv_id": "2612.48083v1",
+      "abs_url": "http://arxiv.org/abs/2612.48083v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48083v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "AAAI 2027. Code is available at https://github.com/yunxiangfu2001/S2LMem",
+      "code_url": "https://github.com/yunxiangfu2001/S2LMem",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "基础模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 8,
+      "anchor_terms": [
+        "continual learning"
+      ],
+      "matched_terms": [
+        "adapter",
+        "catastrophic forgetting",
+        "class-incremental",
+        "continual learning",
+        "transformer",
+        "vision transformer"
+      ],
+      "title_zh": "S2LMem: Brain-Inspired Short- and Long-Term Memory for Continual Learning over Long Task Sequences",
+      "summary_zh": "Class-incremental continual learning over hundreds of tasks requires not only resistance to catastrophic forgetting, but also sufficient plasticity to learn new classes and efficient inference as the task sequence grows. Brain-inspired short- and long-term content-addressable memory allows knowledge from multiple tasks to co-exist in the same memory without severe interference. Separating rapid learning in short-term memory from long-term retention also provides a new perspective on controlling interference. In addition, the cost of memory retrieval during inference is independent of the number of learned tasks. In this paper, we therefore propose S2LMem, a pair of short-term and long-term content-addressable memory banks integrated into a pretrained vision transformer to facilitate continual learning. S2LMem is shared across tasks and transformer layers. Training for each task first updates the keys and values in the short-term memory through gradient backpropagation, then infuses the updated short-term memory into the long-term memory. However, such infusion could destroy historical knowledge stored in the long-term memory. We thus introduce stable long-term consolidation (SLC), which maintains and updates a protected set of frequently retrieved keys. Instead of overwriting the long-term memory, for keys in the protected set and values they address, corresponding entries in the short-term and long-term memory banks are effectively consolidated. On OmniBenchmark-1K after 301 tasks, S2LMem achieves 67.13% final accuracy versus 68.51% for CARE, with 94.4% fewer extra parameters and 19x the throughput. Across four benchmarks spanning 50 to 301 tasks, hybrid configurations combining S2LMem and task-specific adapters reduce extra parameters and increase throughput for both CARE and MiN. Final accuracy stays within 0.12 percentage points of CARE and improves on MiN by 2.19 to 4.92 points."
+    },
+    {
+      "title": "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
+      "authors": [
+        "Hongyang Zhang",
+        "Hongrui Yin",
+        "Maonan Wang",
+        "Ziyi Wang",
+        "Man On Pun"
+      ],
+      "summary": "Limited field-of-view (FoV) cross-view geo-localization (CVGL) matches partial ground-view observations with satellite imagery. Existing representation learning methods may lose robustness as FoV decreases. The ground-truth match often remains among the top k candidates, but distinguishing it from visually similar distractors under incomplete evidence remains challenging. We propose Geo-Evidence Agentic Reranking (GEAR), a training-free framework combining visual retrieval with agentic reranking. GEAR integrates visual perception and geo-contextual evidence from VLMs into a unified belief and quantifies epistemic uncertainty from insufficient or conflicting evidence and aleatoric uncertainty from ranking ambiguity. These signals determine routing: Easy-Stable queries are reranked via belief decision, while High-Uncertainty cases are processed by evidence-guided agentic reranking, which verifies challengers and makes self-reflective decisions, refining results only with stronger support. Experiments on University-1652, CVUSA, and CVACT demonstrate that GEAR achieves superior performance and consistent gains under diverse FoV settings, offering a new research perspective for robust limited-FoV CVGL.",
+      "published": "2026-12-30T17:52:16Z",
+      "updated": "2026-12-30T17:52:16Z",
+      "arxiv_id": "2612.48975v1",
+      "abs_url": "http://arxiv.org/abs/2612.48975v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48975v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "9 pages, 6 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [],
+      "topic": "其他",
+      "score": 5,
+      "anchor_terms": [
+        "satellite image",
+        "satellite imagery"
+      ],
+      "matched_terms": [
+        "robust",
+        "satellite",
+        "satellite image",
+        "satellite imagery"
+      ],
+      "title_zh": "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
+      "summary_zh": "Limited field-of-view (FoV) cross-view geo-localization (CVGL) matches partial ground-view observations with satellite imagery. Existing representation learning methods may lose robustness as FoV decreases. The ground-truth match often remains among the top k candidates, but distinguishing it from visually similar distractors under incomplete evidence remains challenging. We propose Geo-Evidence Agentic Reranking (GEAR), a training-free framework combining visual retrieval with agentic reranking. GEAR integrates visual perception and geo-contextual evidence from VLMs into a unified belief and quantifies epistemic uncertainty from insufficient or conflicting evidence and aleatoric uncertainty from ranking ambiguity. These signals determine routing: Easy-Stable queries are reranked via belief decision, while High-Uncertainty cases are processed by evidence-guided agentic reranking, which verifies challengers and makes self-reflective decisions, refining results only with stronger support. Experiments on University-1652, CVUSA, and CVACT demonstrate that GEAR achieves superior performance and consistent gains under diverse FoV settings, offering a new research perspective for robust limited-FoV CVGL."
+    },
+    {
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "authors": [
+        "Noé Y. Flandre",
+        "Ananthu Aniraj",
+        "Roberto Interdonato",
+        "Hugo Riffaud de Turckheim",
+        "Sara Beery",
+        "Sylvain Lobry",
+        "Diego Marcos"
+      ],
+      "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappers' descriptions. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use. Its second component describes 8.9M geotagged photos from eight online platforms through 17.8M captions from two vision-language models, along with their embeddings. On a spatially held-out set, text predicts EUNIS habitats and ESA WorldCover classes better than baselines that ignore the text in most settings considered. We also find that sentences labeled as relevant for land use carry more signal than others while translating text barely impacts performance. PAMPA is designed as a training dataset for geospatial VLMs with a broader open vocabulary and geographic coverage than existing datasets.",
+      "published": "2026-12-30T17:15:18Z",
+      "updated": "2026-12-30T17:15:18Z",
+      "arxiv_id": "2612.48898v1",
+      "abs_url": "http://arxiv.org/abs/2612.48898v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48898v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "comment": "Technical report, 20 figures, 7 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "场景分类",
+        "图像描述与视觉推理",
+        "视觉-语言模型",
+        "光学遥感",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 8,
+      "anchor_terms": [
+        "land use",
+        "remote sensing"
+      ],
+      "matched_terms": [
+        "geospatial",
+        "land cover",
+        "land use",
+        "remote sensing",
+        "very high resolution"
+      ],
+      "title_zh": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "summary_zh": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappers' descriptions. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use. Its second component describes 8.9M geotagged photos from eight online platforms through 17.8M captions from two vision-language models, along with their embeddings. On a spatially held-out set, text predicts EUNIS habitats and ESA WorldCover classes better than baselines that ignore the text in most settings considered. We also find that sentences labeled as relevant for land use carry more signal than others while translating text barely impacts performance. PAMPA is designed as a training dataset for geospatial VLMs with a broader open vocabulary and geographic coverage than existing datasets."
+    },
+    {
+      "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
+      "authors": [
+        "Michael Qian Vergnolle",
+        "Yunyue Wei",
+        "Jinhao Xu",
+        "Wanying Cao",
+        "Meili Vergnolle",
+        "Yanan Sui"
+      ],
+      "summary": "Flight opens three-dimensional space to drones, yet the surfaces and media they encounter offer possibilities that flight alone cannot fully exploit. A central challenge in aerial multimodal robotics is to combine the functions of wings, legs, and fins without the added mass of separate locomotion mechanisms or the delays of morphological reconfiguration. In nature, agile flying insects such as fruit flies repurpose the same structures as they transition between flight and walking. Here we extend this principle to build MetaDrone, which can fly, walk, and swim without changing its morphology. We developed a learning-based multiphysics design framework to unify these seemingly disparate functions within the meta-net, an anisotropic three-dimensional lattice. The multifunctional meta-net design enables MetaDrone to to achieve multimodal locomotion with just five actuators driving one rotor and four meta-nets. By redirecting rotor downwash, the meta-nets provide full three-axis attitude control for stable single-rotor flight. When rotated continuously, they enable omnidirectional walking on land and paddling in water. In real-world experiments, MetaDrone demonstrates versatile spatial capabilities by traversing loose sand and low shrubs, taking off directly from both land and water, and interact with objects through either leg pushing or airflow. This work links embodied design to spatial intelligence through a single morphology that changes function without changing form, unlocking seamless transitions between air, land, and water. Project page: https://lnsgroup.cc/research/MetaDrone/.",
+      "published": "2026-12-30T15:41:08Z",
+      "updated": "2026-12-30T15:41:08Z",
+      "arxiv_id": "2612.48680v1",
+      "abs_url": "http://arxiv.org/abs/2612.48680v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48680v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "多模态融合",
+        "无人机/UAV"
+      ],
+      "topic": "多模态融合",
+      "score": 4,
+      "anchor_terms": [
+        "drone"
+      ],
+      "matched_terms": [
+        "aerial",
+        "drone"
+      ],
+      "title_zh": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
+      "summary_zh": "Flight opens three-dimensional space to drones, yet the surfaces and media they encounter offer possibilities that flight alone cannot fully exploit. A central challenge in aerial multimodal robotics is to combine the functions of wings, legs, and fins without the added mass of separate locomotion mechanisms or the delays of morphological reconfiguration. In nature, agile flying insects such as fruit flies repurpose the same structures as they transition between flight and walking. Here we extend this principle to build MetaDrone, which can fly, walk, and swim without changing its morphology. We developed a learning-based multiphysics design framework to unify these seemingly disparate functions within the meta-net, an anisotropic three-dimensional lattice. The multifunctional meta-net design enables MetaDrone to to achieve multimodal locomotion with just five actuators driving one rotor and four meta-nets. By redirecting rotor downwash, the meta-nets provide full three-axis attitude control for stable single-rotor flight. When rotated continuously, they enable omnidirectional walking on land and paddling in water. In real-world experiments, MetaDrone demonstrates versatile spatial capabilities by traversing loose sand and low shrubs, taking off directly from both land and water, and interact with objects through either leg pushing or airflow. This work links embodied design to spatial intelligence through a single morphology that changes function without changing form, unlocking seamless transitions between air, land, and water. Project page: https://lnsgroup.cc/research/MetaDrone/."
+    },
+    {
+      "title": "Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training",
+      "authors": [
+        "Anis Radianis"
+      ],
+      "summary": "During language model fine-tuning, an optimizer can use past prediction errors to refine its forecast of how much a training step will change loss. Does a more accurate forecast help it choose a better learning rate for the next step? Comparing entire training runs leaves this question open because one decision can change many later actions. We investigate this question in 135 matched pairs of 200-step runs with three language models on AG News. One run in each pair uses the original forecast and the other uses the corrected forecast. We test both forecasts at the same recorded states to identify the smallest set of corrections needed to reproduce the corrected run. Our proof assumes deterministic training, matched inputs and forecasts that affect training only through actions. Actions differed in 59 pairs. A single correction sufficed in 35 of them, even though 21 of those pairs differed at several steps. In this exploratory subset, a more accurate forecast led to higher primary validation loss in 3 of 17 cases. A less accurate forecast led to lower loss in 10 of 18. Eight pairs in each group improved on both validation sets. We also derived the minimum number of forecast choices that must differ to reproduce both runs. On the two larger models, one different choice sufficed in 33 of 42 pairs with different actions. Our central contribution is an exact test for when two completed runs reveal the effect of a single forecast choice on final loss. A forecast can correctly anticipate the effect of the current update and still lead the optimizer to choose a worse learning rate for the next one. Evaluating a correction therefore requires tracing which decision it changed and how that decision affected training.",
+      "published": "2026-12-30T14:43:34Z",
+      "updated": "2026-12-30T14:43:34Z",
+      "arxiv_id": "2612.48558v1",
+      "abs_url": "http://arxiv.org/abs/2612.48558v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48558v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高效微调与轻量化"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 2,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA"
+      ],
+      "title_zh": "Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training",
+      "summary_zh": "During language model fine-tuning, an optimizer can use past prediction errors to refine its forecast of how much a training step will change loss. Does a more accurate forecast help it choose a better learning rate for the next step? Comparing entire training runs leaves this question open because one decision can change many later actions. We investigate this question in 135 matched pairs of 200-step runs with three language models on AG News. One run in each pair uses the original forecast and the other uses the corrected forecast. We test both forecasts at the same recorded states to identify the smallest set of corrections needed to reproduce the corrected run. Our proof assumes deterministic training, matched inputs and forecasts that affect training only through actions. Actions differed in 59 pairs. A single correction sufficed in 35 of them, even though 21 of those pairs differed at several steps. In this exploratory subset, a more accurate forecast led to higher primary validation loss in 3 of 17 cases. A less accurate forecast led to lower loss in 10 of 18. Eight pairs in each group improved on both validation sets. We also derived the minimum number of forecast choices that must differ to reproduce both runs. On the two larger models, one different choice sufficed in 33 of 42 pairs with different actions. Our central contribution is an exact test for when two completed runs reveal the effect of a single forecast choice on final loss. A forecast can correctly anticipate the effect of the current update and still lead the optimizer to choose a worse learning rate for the next one. Evaluating a correction therefore requires tracing which decision it changed and how that decision affected training."
+    },
+    {
+      "title": "When Prediction Errors Are Predictable: Temporal Residual Correction and Numerical Precision in Language Model Fine-Tuning",
+      "authors": [
+        "Anis Radianis"
+      ],
+      "summary": "During language model fine-tuning, the errors made when predicting the effect of one training step can help predict the next. However, an important question remains unresolved. Do these errors contain information about how the model is learning, or do they partly reflect how learning is measured? Distinguishing these possibilities is essential because both can improve apparent prediction accuracy. We investigate this question across 195 short fine-tuning runs involving three language models. We use past prediction errors to correct linear forecasts and independently measure the curvature of the loss landscape. By comparing training histories, removing temporal trends and evaluating unchanged forecasts at different numerical precisions, we examine the sources and limits of predictability. With fresh evaluation examples and FP32 measurements, historical correction reduced mean absolute error by 39.89%. Past errors anticipated changes in curvature, although direct curvature measurement remained more accurate. Predictability beyond training trends varied across datasets, and individual training histories showed no consistent advantage over those of other runs. We further demonstrate that numerical precision alone can reverse the ranking of forecasting methods. In an exploratory comparison using fixed evaluation examples, changing the scoring precision from BF16 to FP32 reversed the preferred method in all 45 runs. Only one reversal occurred when evaluation examples rotated. Our central contribution is to distinguish the predictability of training dynamics from the predictability introduced by their measurement. A forecast can capture genuine information about learning while its apparent superiority depends on numerical precision. These findings establish why evaluating a forecasting method requires examining both what it predicts and how its accuracy is measured.",
+      "published": "2026-12-30T14:39:37Z",
+      "updated": "2026-12-30T14:39:37Z",
+      "arxiv_id": "2612.48549v1",
+      "abs_url": "http://arxiv.org/abs/2612.48549v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48549v1",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 3,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA"
+      ],
+      "title_zh": "When Prediction Errors Are Predictable: Temporal Residual Correction and Numerical Precision in Language Model Fine-Tuning",
+      "summary_zh": "During language model fine-tuning, the errors made when predicting the effect of one training step can help predict the next. However, an important question remains unresolved. Do these errors contain information about how the model is learning, or do they partly reflect how learning is measured? Distinguishing these possibilities is essential because both can improve apparent prediction accuracy. We investigate this question across 195 short fine-tuning runs involving three language models. We use past prediction errors to correct linear forecasts and independently measure the curvature of the loss landscape. By comparing training histories, removing temporal trends and evaluating unchanged forecasts at different numerical precisions, we examine the sources and limits of predictability. With fresh evaluation examples and FP32 measurements, historical correction reduced mean absolute error by 39.89%. Past errors anticipated changes in curvature, although direct curvature measurement remained more accurate. Predictability beyond training trends varied across datasets, and individual training histories showed no consistent advantage over those of other runs. We further demonstrate that numerical precision alone can reverse the ranking of forecasting methods. In an exploratory comparison using fixed evaluation examples, changing the scoring precision from BF16 to FP32 reversed the preferred method in all 45 runs. Only one reversal occurred when evaluation examples rotated. Our central contribution is to distinguish the predictability of training dynamics from the predictability introduced by their measurement. A forecast can capture genuine information about learning while its apparent superiority depends on numerical precision. These findings establish why evaluating a forecasting method requires examining both what it predicts and how its accuracy is measured."
+    },
+    {
+      "title": "FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation",
+      "authors": [
+        "Zeeshan Khan",
+        "Xin Yu",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "summary": "Online reinforcement learning (RL) has proven effective for improving text-to-image (T2I) generation. However, most methods rely on external rewards that evaluate only the final image, providing no direct assessment of intermediate denoising states. Moreover, optimizing a single sparse reward can compromise other aspects of generation quality. Prior methods mitigate this through additional reward models or regularization, increasing the computational cost. We introduce FlowMentor, a framework for T2I post-training that unifies RL and on-policy distillation (OPD) through a single latent generative critic, termed the Mentor. We adapt a pretrained flow-matching model into a dense discriminative evaluator for RL while preserving its generative capabilities to serve as a teacher for OPD. The Mentor is jointly optimized for image-text alignment and flow matching using a small set of high-quality image-text pairs and graded compositional negatives. During policy optimization, it provides dense alignment rewards and denoising targets directly in the policy's latent space. Ablations show that OPD alone approaches the Mentor's performance, while RL alone surpasses it in compositional alignment but degrades visual quality. Joint training accelerates learning and improves alignment while preserving visual quality. These gains scale to larger generators and increasingly complex compositions. FlowMentor with SD3.5-M outperforms prior RL and distillation methods across three benchmarks, while reducing policy training costs by over $10\\times$ compared with multi-reward and multi-teacher approaches. On GenEval-2, FlowMentor with FLUX.1-dev achieves a score of 64.5, setting a new state of the art among open-weight models.",
+      "published": "2026-12-30T12:36:27Z",
+      "updated": "2026-12-30T12:36:27Z",
+      "arxiv_id": "2612.48368v1",
+      "abs_url": "http://arxiv.org/abs/2612.48368v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48368v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "12 pages, 8 figures. Extends DeFlowCritic (arXiv:2611.28265). Project page: https://zeeshank95.github.io/flowmentor",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 4,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "denoising",
+        "image generation"
+      ],
+      "title_zh": "FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation",
+      "summary_zh": "Online reinforcement learning (RL) has proven effective for improving text-to-image (T2I) generation. However, most methods rely on external rewards that evaluate only the final image, providing no direct assessment of intermediate denoising states. Moreover, optimizing a single sparse reward can compromise other aspects of generation quality. Prior methods mitigate this through additional reward models or regularization, increasing the computational cost. We introduce FlowMentor, a framework for T2I post-training that unifies RL and on-policy distillation (OPD) through a single latent generative critic, termed the Mentor. We adapt a pretrained flow-matching model into a dense discriminative evaluator for RL while preserving its generative capabilities to serve as a teacher for OPD. The Mentor is jointly optimized for image-text alignment and flow matching using a small set of high-quality image-text pairs and graded compositional negatives. During policy optimization, it provides dense alignment rewards and denoising targets directly in the policy's latent space. Ablations show that OPD alone approaches the Mentor's performance, while RL alone surpasses it in compositional alignment but degrades visual quality. Joint training accelerates learning and improves alignment while preserving visual quality. These gains scale to larger generators and increasingly complex compositions. FlowMentor with SD3.5-M outperforms prior RL and distillation methods across three benchmarks, while reducing policy training costs by over $10\\times$ compared with multi-reward and multi-teacher approaches. On GenEval-2, FlowMentor with FLUX.1-dev achieves a score of 64.5, setting a new state of the art among open-weight models."
+    },
+    {
+      "title": "Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching",
+      "authors": [
+        "Genpei Zhang",
+        "Yudong Chen",
+        "Zhou Zhang"
+      ],
+      "summary": "Satellite retrievals of crop phenology are largely retrospective, whereas near-real-time (NRT) monitoring needs the not-yet-observed part of the season's vegetation-index trajectory. The spatiotemporal shape-matching model (SSMM) predicts this part of the two-band enhanced vegetation index (EVI2) trajectory of each 30-m pixel from neighboring pixels' curves of the preceding year, and these curves do not respond to the coming weather. We develop a probabilistic forecaster that generates an ensemble of 32 complete daily EVI2 trajectories for the next 33 days from 30-m Harmonized Landsat and Sentinel-2 (HLS) observations and daily weather. It uses conditional flow matching with a Transformer encoder and a diffusion-Transformer (DiT) decoder, is trained only on real observations and is fine-tuned on the continuous ranked probability score (CRPS) of its ensemble. To isolate the effect of future weather, the forecast window uses observed weather as a perfect forecast. Trained on 2018-2023 and tested on 2024 corn in four U.S. Corn Belt states, it had a 55-67% lower CRPS than SSMM in every state and lead range. In Iowa, its CRPS was also 10-11% and 10-14% below those of quantile LightGBM and a diffusion model, significantly in both lead ranges. Removing the future weather raised its CRPS by 6% at 16-33 days but not at 1-15 days.",
+      "published": "2026-12-30T10:27:42Z",
+      "updated": "2026-12-30T10:27:42Z",
+      "arxiv_id": "2612.48177v1",
+      "abs_url": "http://arxiv.org/abs/2612.48177v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48177v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "时间序列与视频",
+        "高光谱/多光谱",
+        "农业与生态"
+      ],
+      "topic": "图像生成与重建",
+      "score": 7,
+      "anchor_terms": [
+        "crop",
+        "diffusion model",
+        "Landsat",
+        "Sentinel-2",
+        "temporal"
+      ],
+      "matched_terms": [
+        "crop",
+        "diffusion model",
+        "Landsat",
+        "phenology",
+        "satellite",
+        "Sentinel-2",
+        "temporal",
+        "transformer"
+      ],
+      "title_zh": "Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching",
+      "summary_zh": "Satellite retrievals of crop phenology are largely retrospective, whereas near-real-time (NRT) monitoring needs the not-yet-observed part of the season's vegetation-index trajectory. The spatiotemporal shape-matching model (SSMM) predicts this part of the two-band enhanced vegetation index (EVI2) trajectory of each 30-m pixel from neighboring pixels' curves of the preceding year, and these curves do not respond to the coming weather. We develop a probabilistic forecaster that generates an ensemble of 32 complete daily EVI2 trajectories for the next 33 days from 30-m Harmonized Landsat and Sentinel-2 (HLS) observations and daily weather. It uses conditional flow matching with a Transformer encoder and a diffusion-Transformer (DiT) decoder, is trained only on real observations and is fine-tuned on the continuous ranked probability score (CRPS) of its ensemble. To isolate the effect of future weather, the forecast window uses observed weather as a perfect forecast. Trained on 2018-2023 and tested on 2024 corn in four U.S. Corn Belt states, it had a 55-67% lower CRPS than SSMM in every state and lead range. In Iowa, its CRPS was also 10-11% and 10-14% below those of quantile LightGBM and a diffusion model, significantly in both lead ranges. Removing the future weather raised its CRPS by 6% at 16-33 days but not at 1-15 days."
+    },
+    {
+      "title": "PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos",
+      "authors": [
+        "Jiahe Zhu",
+        "Boyao Zhou",
+        "Shunyuan Zheng",
+        "Yujun Shen",
+        "Jing Tian",
+        "Xun Cao",
+        "Hao Zhu"
+      ],
+      "summary": "We present Point-based Hand-Object Interaction Reconstruction (PHOIR), which recovers 3D Hand-Object Interaction (HOI) in world space from monocular egocentric videos. Recent state-of-the-art methods align hands and objects with 2D image evidence through heavy test-time optimization and reduce observed 3D geometry to an auxiliary cue. Instead, we build on a 3D reconstruction foundation model and ground HOI reconstruction in the hand and object geometry. Specifically, we design a transformer model to predict hand landmarks and complete partial object points into topology-consistent point clouds. Since each landmark and completed point tracks the same point on the hand or object across frames, the resulting correspondence yields closed-form 6-DoF object poses and makes fitting MANO to the landmarks efficient. This accurate initialization enables lightweight optimization, which makes PHOIR more than an order of magnitude faster than optimization-heavy baselines. To increase the diversity of objects used to train the proposed model, we develop an automated synthetic data pipeline and construct the SynEgoHOI dataset. Experiments show that PHOIR achieves superior zero-shot accuracy on ARCTIC and HO-Cap.",
+      "published": "2026-12-30T09:53:27Z",
+      "updated": "2026-12-30T09:53:27Z",
+      "arxiv_id": "2612.48124v1",
+      "abs_url": "http://arxiv.org/abs/2612.48124v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48124v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page: https://zjh21.github.io/PHOIR/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "LiDAR/点云",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 5,
+      "anchor_terms": [
+        "3D reconstruction"
+      ],
+      "matched_terms": [
+        "3D reconstruction",
+        "foundation model",
+        "point cloud",
+        "transformer",
+        "zero-shot"
+      ],
+      "title_zh": "PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos",
+      "summary_zh": "We present Point-based Hand-Object Interaction Reconstruction (PHOIR), which recovers 3D Hand-Object Interaction (HOI) in world space from monocular egocentric videos. Recent state-of-the-art methods align hands and objects with 2D image evidence through heavy test-time optimization and reduce observed 3D geometry to an auxiliary cue. Instead, we build on a 3D reconstruction foundation model and ground HOI reconstruction in the hand and object geometry. Specifically, we design a transformer model to predict hand landmarks and complete partial object points into topology-consistent point clouds. Since each landmark and completed point tracks the same point on the hand or object across frames, the resulting correspondence yields closed-form 6-DoF object poses and makes fitting MANO to the landmarks efficient. This accurate initialization enables lightweight optimization, which makes PHOIR more than an order of magnitude faster than optimization-heavy baselines. To increase the diversity of objects used to train the proposed model, we develop an automated synthetic data pipeline and construct the SynEgoHOI dataset. Experiments show that PHOIR achieves superior zero-shot accuracy on ARCTIC and HO-Cap."
+    },
+    {
+      "title": "Locating a lunar rover by the elevation profile of its own drive: how much must the sky contribute?",
+      "authors": [
+        "Ahmet Ertuğrul Arık"
+      ],
+      "summary": "A lunar rover that has lost its position can match the elevation profile of its own drive to an orbital map, but a short drive is ambiguous within a wide region. This study asks how much the sky must contribute. An image of Earth and a tilt sensor give a heading reference, the altitude of Earth, which leaves a band about 7 km wide, and the rotation of its lit disk, which shortens the band to a strip. On 59 satellite images with 3-95% of the disk lit the median rotation error was 0.45 degrees, against 0.56 degrees with synthetic clouds. In simulated drives whose search area held the rover, the distance needed to find 90% of the positions within 500 m grew by 0.7-0.8 km per tenfold increase in area; the altitude shortened it by 1.4 km, a known heading by 1.0-2.8 km. With these image errors, profiles from LROC NAC terrain models at 32 sites were searched in the SLDEM2015 map. On highlands, 49% of positions were found after 2 km with the heading alone, 81% with the altitude as well and 89% when the rotation was used as a probability; after 5 km at least 95%. On maria the rates were 8%, 24% and 35% after 2 km, 56-77% after 5 km and 83-91% after 10 km. Success followed the ratio of relief to map error. The rover was simulated; on maria much depends on how well it measures slope and distance.",
+      "published": "2026-12-30T08:45:22Z",
+      "updated": "2026-12-30T08:45:22Z",
+      "arxiv_id": "2612.48016v1",
+      "abs_url": "http://arxiv.org/abs/2612.48016v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48016v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "astro-ph.EP",
+        "cs.RO"
+      ],
+      "comment": "22 pages, 7 figures, 5 tables. Code and result tables: https://doi.org/10.5281/zenodo.25784707",
+      "code_url": "",
+      "has_code": false,
+      "labels": [],
+      "topic": "其他",
+      "score": 3,
+      "anchor_terms": [
+        "satellite image",
+        "satellite images"
+      ],
+      "matched_terms": [
+        "satellite",
+        "satellite image",
+        "satellite images"
+      ],
+      "title_zh": "Locating a lunar rover by the elevation profile of its own drive: how much must the sky contribute?",
+      "summary_zh": "A lunar rover that has lost its position can match the elevation profile of its own drive to an orbital map, but a short drive is ambiguous within a wide region. This study asks how much the sky must contribute. An image of Earth and a tilt sensor give a heading reference, the altitude of Earth, which leaves a band about 7 km wide, and the rotation of its lit disk, which shortens the band to a strip. On 59 satellite images with 3-95% of the disk lit the median rotation error was 0.45 degrees, against 0.56 degrees with synthetic clouds. In simulated drives whose search area held the rover, the distance needed to find 90% of the positions within 500 m grew by 0.7-0.8 km per tenfold increase in area; the altitude shortened it by 1.4 km, a known heading by 1.0-2.8 km. With these image errors, profiles from LROC NAC terrain models at 32 sites were searched in the SLDEM2015 map. On highlands, 49% of positions were found after 2 km with the heading alone, 81% with the altitude as well and 89% when the rotation was used as a probability; after 5 km at least 95%. On maria the rates were 8%, 24% and 35% after 2 km, 56-77% after 5 km and 83-91% after 10 km. Success followed the ratio of relief to map error. The rover was simulated; on maria much depends on how well it measures slope and distance."
+    },
+    {
+      "title": "Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation",
+      "authors": [
+        "Jiayang Sun",
+        "Huaibo Huang",
+        "Pin Wang",
+        "Zhe Jing",
+        "Ran He"
+      ],
+      "summary": "Unified multimodal models can diagnose errors in their own generations, providing image-level feedback for text-to-image post-training. However, existing methods typically use this feedback as sparse rewards to optimize the model, making it difficult to assign credit to individual generation states across timesteps. We propose Text-to-Image On-Policy Self-Distillation (T2I-OPSD), which turns textual reflections into dense state-level supervision, providing explicit velocity correction targets to improve prompt alignment. Specifically, the current model acts as both student and self-teacher, with the latter additionally conditioned on the student's generated image and textual reflection. By matching their velocity predictions at shared student-induced states, we turn image-specific feedback into dense directional supervision that shapes the student's velocity field for subsequent prompt-only generation. Furthermore, to stabilize supervision as the student evolves, we use reference-centered residual distillation to interpolate self-teacher predictions with those of a frozen prompt-only reference. We evaluate T2I-OPSD on multiple text-to-image benchmarks, achieving leading performance in compositional generation without additional sampling steps or inference memory.",
+      "published": "2026-12-30T08:06:46Z",
+      "updated": "2026-12-30T08:06:46Z",
+      "arxiv_id": "2612.47972v1",
+      "abs_url": "http://arxiv.org/abs/2612.47972v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47972v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "多模态融合",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 3,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "image generation"
+      ],
+      "title_zh": "Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation",
+      "summary_zh": "Unified multimodal models can diagnose errors in their own generations, providing image-level feedback for text-to-image post-training. However, existing methods typically use this feedback as sparse rewards to optimize the model, making it difficult to assign credit to individual generation states across timesteps. We propose Text-to-Image On-Policy Self-Distillation (T2I-OPSD), which turns textual reflections into dense state-level supervision, providing explicit velocity correction targets to improve prompt alignment. Specifically, the current model acts as both student and self-teacher, with the latter additionally conditioned on the student's generated image and textual reflection. By matching their velocity predictions at shared student-induced states, we turn image-specific feedback into dense directional supervision that shapes the student's velocity field for subsequent prompt-only generation. Furthermore, to stabilize supervision as the student evolves, we use reference-centered residual distillation to interpolate self-teacher predictions with those of a frozen prompt-only reference. We evaluate T2I-OPSD on multiple text-to-image benchmarks, achieving leading performance in compositional generation without additional sampling steps or inference memory."
+    },
+    {
+      "title": "Moonward: Toward a Versatile Foundation Model for Understanding the Moon's Surface",
+      "authors": [
+        "Fang Xu",
+        "Ao Sun",
+        "Zhiang Xu",
+        "Huijin Fu",
+        "Ming Wang",
+        "Gui-Song Xia"
+      ],
+      "summary": "Understanding the Moon's surface from remote sensing data is crucial for the rapidly evolving field of lunar exploration. In this work, we move toward a versatile foundation model for lunar remote sensing data analysis. The lunar surface is characterized by homogeneous textures with sparsely distributed geological structures. Meanwhile, these structures (particularly impact craters), whose actual sizes span multiple orders of magnitude, can appear morphologically similar across multi-resolution remote sensing data, posing challenges for learning geologically informative representations. To this end, we strengthen the bridge between multi-source remote sensing data and diverse lunar interpretation tasks with three key components: (1) Moonward-Pretrain, a large-scale lunar remote sensing pretraining dataset. It comprises approximately 3.29 million samples curated from optical imagery, topographic elevation data, and radar backscatter measurements, spanning sub-meter to hundred-meter resolutions. (2) Moonward-FM, a versatile foundation model capable of yielding representations that better characterize lunar landforms. It explicitly incorporates spatial resolution as metadata to condition visual encoding, and is pretrained with a geology-aware masking strategy. This strategy leverages sparse geological structures as both contextual cues and reconstruction targets to mitigate reconstruction bias toward homogeneous textures. (3) Moonward-Bench, a comprehensive benchmark comprising 12 downstream datasets. It supports standardized evaluation of lunar foundation models across diverse sensors, spatial scales, prediction granularities, and interpretation objectives. Comparisons with representative terrestrial and planetary foundation models show that Moonward-FM achieves strong performance across diverse downstream tasks, providing versatile representations to support lunar science and engineering.",
+      "published": "2026-12-30T06:25:47Z",
+      "updated": "2026-12-30T06:25:47Z",
+      "arxiv_id": "2612.47857v1",
+      "abs_url": "http://arxiv.org/abs/2612.47857v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47857v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "高效微调与轻量化",
+        "光学遥感",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 6,
+      "anchor_terms": [
+        "foundation model",
+        "LoRA",
+        "remote sensing"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "LoRA",
+        "remote sensing"
+      ],
+      "title_zh": "Moonward: Toward a Versatile Foundation Model for Understanding the Moon's Surface",
+      "summary_zh": "Understanding the Moon's surface from remote sensing data is crucial for the rapidly evolving field of lunar exploration. In this work, we move toward a versatile foundation model for lunar remote sensing data analysis. The lunar surface is characterized by homogeneous textures with sparsely distributed geological structures. Meanwhile, these structures (particularly impact craters), whose actual sizes span multiple orders of magnitude, can appear morphologically similar across multi-resolution remote sensing data, posing challenges for learning geologically informative representations. To this end, we strengthen the bridge between multi-source remote sensing data and diverse lunar interpretation tasks with three key components: (1) Moonward-Pretrain, a large-scale lunar remote sensing pretraining dataset. It comprises approximately 3.29 million samples curated from optical imagery, topographic elevation data, and radar backscatter measurements, spanning sub-meter to hundred-meter resolutions. (2) Moonward-FM, a versatile foundation model capable of yielding representations that better characterize lunar landforms. It explicitly incorporates spatial resolution as metadata to condition visual encoding, and is pretrained with a geology-aware masking strategy. This strategy leverages sparse geological structures as both contextual cues and reconstruction targets to mitigate reconstruction bias toward homogeneous textures. (3) Moonward-Bench, a comprehensive benchmark comprising 12 downstream datasets. It supports standardized evaluation of lunar foundation models across diverse sensors, spatial scales, prediction granularities, and interpretation objectives. Comparisons with representative terrestrial and planetary foundation models show that Moonward-FM achieves strong performance across diverse downstream tasks, providing versatile representations to support lunar science and engineering."
+    },
+    {
+      "title": "DrTab: Adapting Tabular Foundation Models for General, Industrial, and Scientific Applications via Diagnosis, Revision, and Re-reading",
+      "authors": [
+        "Boxiao Wang",
+        "Yutang Ge",
+        "Shuo Ma",
+        "Yuchuan Chen",
+        "Yu Zeng",
+        "Si'an Chen",
+        "Hanzheng Li",
+        "Yaning Cui",
+        "Zheng Zhang",
+        "Ping Zhang",
+        "Yuanwang Zhang",
+        "Changhao Nai",
+        "Xueqing Chen",
+        "Jiarun Liu",
+        "Xiaohong Ji",
+        "Shangqian Chen",
+        "Peng Jin",
+        "Jiankun Wang",
+        "Tianci Yangfeng",
+        "Hongshuai Wang",
+        "Kai Li",
+        "Linfeng Zhang",
+        "Weinan E",
+        "Guojiang Zhao",
+        "Zhifeng Gao"
+      ],
+      "summary": "Across science and industry, research teams often have limited experimental data and lack the resources to develop a predictive model for each new task. A single tabular foundation model (TFM) can combine domain representations with these observations through in-context learning. Can the model determine from the training table alone whether and how far to adapt? Each label serves as a prediction target for its own row and as context for other rows. Label noise can affect gradients in opposite directions through these two roles, biasing estimates of adaptation gains. Excluding validation rows at inference reduces the available context. We introduce DrTab, a method for task-time adaptation with a frozen backbone. Blinded diagnosis evaluates each update on rows that did not guide it and produces an evidence score. Evidence-paced revision uses this score to select a stopping point or retain the frozen model. Consensus re-reading combines predictions from the selected low-rank adapters using the full training table as context. Under regularity and context-stability assumptions, we derive a lower bound on the gain from full-context deployment and establish near-optimality of step selection among the evaluated candidates. We evaluate DrTab on 94 general tabular benchmarks across five TFM backbones. DrTab improves both Elo and rank on all four TabArena-v0.1 leaderboards for every backbone and outperforms matched fine-tuning baselines on average. Across 145 splits, the Spearman correlation between the evidence score and test gains is 0.65 for TabICLv2 and 0.71 for TabSwift. We further evaluate DrTab with domain representations on 39 tasks across six industrial and scientific domains. Among methods with complete task coverage, DrTab achieves the best mean rank in both closed-loop reaction optimization and MoleculeNet.",
+      "published": "2026-12-30T05:29:57Z",
+      "updated": "2026-12-30T05:29:57Z",
+      "arxiv_id": "2612.47794v1",
+      "abs_url": "http://arxiv.org/abs/2612.47794v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47794v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "41 pages, 12 figures, 15 tables. Technical report",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "视觉-语言模型",
+        "无监督与弱监督",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 5,
+      "anchor_terms": [
+        "in-context learning"
+      ],
+      "matched_terms": [
+        "adapter",
+        "fine-tuning",
+        "foundation model",
+        "in-context learning"
+      ],
+      "title_zh": "DrTab: Adapting Tabular Foundation Models for General, Industrial, and Scientific Applications via Diagnosis, Revision, and Re-reading",
+      "summary_zh": "Across science and industry, research teams often have limited experimental data and lack the resources to develop a predictive model for each new task. A single tabular foundation model (TFM) can combine domain representations with these observations through in-context learning. Can the model determine from the training table alone whether and how far to adapt? Each label serves as a prediction target for its own row and as context for other rows. Label noise can affect gradients in opposite directions through these two roles, biasing estimates of adaptation gains. Excluding validation rows at inference reduces the available context. We introduce DrTab, a method for task-time adaptation with a frozen backbone. Blinded diagnosis evaluates each update on rows that did not guide it and produces an evidence score. Evidence-paced revision uses this score to select a stopping point or retain the frozen model. Consensus re-reading combines predictions from the selected low-rank adapters using the full training table as context. Under regularity and context-stability assumptions, we derive a lower bound on the gain from full-context deployment and establish near-optimality of step selection among the evaluated candidates. We evaluate DrTab on 94 general tabular benchmarks across five TFM backbones. DrTab improves both Elo and rank on all four TabArena-v0.1 leaderboards for every backbone and outperforms matched fine-tuning baselines on average. Across 145 splits, the Spearman correlation between the evidence score and test gains is 0.65 for TabICLv2 and 0.71 for TabSwift. We further evaluate DrTab with domain representations on 39 tasks across six industrial and scientific domains. Among methods with complete task coverage, DrTab achieves the best mean rank in both closed-loop reaction optimization and MoleculeNet."
+    },
+    {
+      "title": "AppiaDet: A Deployable Drivable Area Detection Network with Interpretable Geometric Feature Transformation and Infusion",
+      "authors": [
+        "Yu Ma",
+        "Yi Feng",
+        "Zuyi Xiong",
+        "Zhongxing Yang",
+        "Mingjian Sun",
+        "Feifei Zhang",
+        "Rui Fan"
+      ],
+      "summary": "LiDARs and stereo cameras are commonly used in drivable area detection to acquire 3D spatial information. However, multi-source data fusion methods rely heavily on high-precision hardware synchronization, calibration, and rectification, which complicates practical deployment. Furthermore, most existing approaches are evaluated on public driving datasets and often yield only marginal accuracy gains. They often overlook the balance between accuracy and efficiency, a factor that is particularly vital for real-world applications. To address these challenges, in this study, we propose AppiaDet, a novel single-source drivable area detection network, which is robust, highly efficient, and deployable. Specifically, we incorporate a lightweight branch for unsupervised monocular depth estimation, followed by an interpretable geometric feature transformation and infusion process to implicitly capture planar characteristics. Moreover, we create a new drivable area detection dataset, referred to as Appia-DAD, collected with a wheeled bipedal robot under diverse and challenging environmental conditions. Extensive experiments on KITTI, Appia-DAD, nuScenes, ORFD, and Agricultural Off-Road, together with zero-shot evaluation on Cityscapes, demonstrate the superiority of AppiaDet for drivable area detection and multi-class semantic segmentation. Comparisons with state-of-the-art methods and object-goal navigation experiments further demonstrate its computational efficiency and practical applicability.",
+      "published": "2026-12-30T05:27:41Z",
+      "updated": "2026-12-30T05:27:41Z",
+      "arxiv_id": "2612.47790v1",
+      "abs_url": "http://arxiv.org/abs/2612.47790v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47790v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "小样本与域泛化",
+        "无监督与弱监督",
+        "高效微调与轻量化",
+        "多模态融合",
+        "LiDAR/点云",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 6,
+      "anchor_terms": [
+        "depth estimation"
+      ],
+      "matched_terms": [
+        "depth estimation",
+        "LiDAR",
+        "robust",
+        "semantic segmentation",
+        "unsupervised",
+        "zero-shot"
+      ],
+      "title_zh": "AppiaDet: A Deployable Drivable Area Detection Network with Interpretable Geometric Feature Transformation and Infusion",
+      "summary_zh": "LiDARs and stereo cameras are commonly used in drivable area detection to acquire 3D spatial information. However, multi-source data fusion methods rely heavily on high-precision hardware synchronization, calibration, and rectification, which complicates practical deployment. Furthermore, most existing approaches are evaluated on public driving datasets and often yield only marginal accuracy gains. They often overlook the balance between accuracy and efficiency, a factor that is particularly vital for real-world applications. To address these challenges, in this study, we propose AppiaDet, a novel single-source drivable area detection network, which is robust, highly efficient, and deployable. Specifically, we incorporate a lightweight branch for unsupervised monocular depth estimation, followed by an interpretable geometric feature transformation and infusion process to implicitly capture planar characteristics. Moreover, we create a new drivable area detection dataset, referred to as Appia-DAD, collected with a wheeled bipedal robot under diverse and challenging environmental conditions. Extensive experiments on KITTI, Appia-DAD, nuScenes, ORFD, and Agricultural Off-Road, together with zero-shot evaluation on Cityscapes, demonstrate the superiority of AppiaDet for drivable area detection and multi-class semantic segmentation. Comparisons with state-of-the-art methods and object-goal navigation experiments further demonstrate its computational efficiency and practical applicability."
+    },
+    {
+      "title": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner",
+      "authors": [
+        "Lei Huang",
+        "Zihan Zhu",
+        "Tong Ren",
+        "Zhengbo Zou"
+      ],
+      "summary": "Video generation models are emerging as scalable robot planners that can be pretrained on internet-scale video data to capture broad physical priors. However, the inverse dynamics that grounds the generated videos to executable robot actions remains challenging. Current works approach this by supervised learning on demonstrations with action labels, intermediate representations like optical flow and depth as a bridge, or random exploration with hindsight relabeling to learn goal-conditioned policies online. However, despite being complemented with heuristic design, such as grasp contact points and object-gripper distances, for grasping primitive, they still struggle with fine-grained behaviors. In this work, we propose IRL4IDM, which uses inverse reinforcement learning to learn an inverse dynamics model from video demonstrations that are originally used to train or finetune video generation models, without relying on any action labels or heuristic design for robot behaviors. We first learn a dense reward function from videos using temporal alignment. Then, we learn the inverse dynamics model by sampling pseudo-subgoals from video demonstrations and training a goal-conditioned policy with learned rewards using online reinforcement learning. Finally, we substitute sampled pseudo-subgoals with model-generated videos for fine-tuning to bridge the domain shift between pseudo-subgoals and synthesized subgoals. We demonstrate the efficacy of our approach in robot manipulation benchmarks, including 5 tasks in Meta-World and 4 tasks in LIBERO, substantially improving the success rates, especially for precise manipulation.",
+      "published": "2026-12-30T04:42:49Z",
+      "updated": "2026-12-30T04:42:49Z",
+      "arxiv_id": "2612.47745v1",
+      "abs_url": "http://arxiv.org/abs/2612.47745v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47745v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": "IROS 2026",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "小样本与域泛化",
+      "score": 2,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA"
+      ],
+      "title_zh": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner",
+      "summary_zh": "Video generation models are emerging as scalable robot planners that can be pretrained on internet-scale video data to capture broad physical priors. However, the inverse dynamics that grounds the generated videos to executable robot actions remains challenging. Current works approach this by supervised learning on demonstrations with action labels, intermediate representations like optical flow and depth as a bridge, or random exploration with hindsight relabeling to learn goal-conditioned policies online. However, despite being complemented with heuristic design, such as grasp contact points and object-gripper distances, for grasping primitive, they still struggle with fine-grained behaviors. In this work, we propose IRL4IDM, which uses inverse reinforcement learning to learn an inverse dynamics model from video demonstrations that are originally used to train or finetune video generation models, without relying on any action labels or heuristic design for robot behaviors. We first learn a dense reward function from videos using temporal alignment. Then, we learn the inverse dynamics model by sampling pseudo-subgoals from video demonstrations and training a goal-conditioned policy with learned rewards using online reinforcement learning. Finally, we substitute sampled pseudo-subgoals with model-generated videos for fine-tuning to bridge the domain shift between pseudo-subgoals and synthesized subgoals. We demonstrate the efficacy of our approach in robot manipulation benchmarks, including 5 tasks in Meta-World and 4 tasks in LIBERO, substantially improving the success rates, especially for precise manipulation."
+    },
+    {
+      "title": "A causal residual-state correction framework for industrial time-series forecasting: Coordinating observation feedback and operating-state constraints",
+      "authors": [
+        "Jiaqi Bian",
+        "Jian Zou",
+        "Yanjiaxin Ding",
+        "Tao Zhang",
+        "Jiahe Hu",
+        "Xiao Li"
+      ],
+      "summary": "Industrial forecasting models may exhibit persistent errors as operating conditions evolve, while the feedback needed for correction becomes available only after forecast issuance. We propose a causal residual-state correction (CRSC) framework that separates residual estimation from correction-strength selection without retraining the baseline forecaster. Newly available observations are matched with archived forecast references to estimate residual offsets through a common estimator interface. Correction strength is adapted by evaluating the realized losses of archived candidate forecasts under their original operating-state constraints. Experiments on oil-well production and wind-power forecasting demonstrate improvements in forecasting accuracy across different baseline forecasters and forecast horizons. Comparative experiments reveal the interplay between residual estimation and correction strength, while future-label counterfactual tests support the temporal non-anticipativity of the implemented procedure. CRSC provides a lightweight approach to industrial forecast correction by coordinating observation feedback, correction decisions, and operating-state information.",
+      "published": "2026-12-30T03:50:26Z",
+      "updated": "2026-12-30T03:50:26Z",
+      "arxiv_id": "2612.47692v1",
+      "abs_url": "http://arxiv.org/abs/2612.47692v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47692v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "50 pages, 9 figures. Supplementary material and companion data are included as ancillary files",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "时间序列与视频",
+        "高效微调与轻量化"
+      ],
+      "topic": "时间序列与视频",
+      "score": 2,
+      "anchor_terms": [
+        "temporal"
+      ],
+      "matched_terms": [
+        "temporal",
+        "time-series"
+      ],
+      "title_zh": "A causal residual-state correction framework for industrial time-series forecasting: Coordinating observation feedback and operating-state constraints",
+      "summary_zh": "Industrial forecasting models may exhibit persistent errors as operating conditions evolve, while the feedback needed for correction becomes available only after forecast issuance. We propose a causal residual-state correction (CRSC) framework that separates residual estimation from correction-strength selection without retraining the baseline forecaster. Newly available observations are matched with archived forecast references to estimate residual offsets through a common estimator interface. Correction strength is adapted by evaluating the realized losses of archived candidate forecasts under their original operating-state constraints. Experiments on oil-well production and wind-power forecasting demonstrate improvements in forecasting accuracy across different baseline forecasters and forecast horizons. Comparative experiments reveal the interplay between residual estimation and correction strength, while future-label counterfactual tests support the temporal non-anticipativity of the implemented procedure. CRSC provides a lightweight approach to industrial forecast correction by coordinating observation feedback, correction decisions, and operating-state information."
+    },
+    {
+      "title": "Distilling vision-language models into satellite classifiers without expert labels as training targets",
+      "authors": [
+        "Bertrand Rouet-Leduc",
+        "Claudia Hulbert"
+      ],
+      "summary": "Satellite imagery provides a nearly continuous record of human activities and environmental change across the Earth. However, extracting information from this record using deep learning generally requires experts to annotate large numbers of images for each new application. Here we show that vision-language models can interpret written descriptions of environmental targets and supply the training labels of satellite image classifiers. We distil the interpretations of four vision-language models into lightweight classifiers and evaluate them against independent expert observations. Across seven selected applications, the classifiers achieve a mean area under the receiver operating characteristic curve of 0.84-0.86, compared with 0.86 when trained directly on expert labels. In a separate test specified before labelling, our approach outperforms four alternative methods on three of four targets. Our results suggest that knowledge expressed in natural language can reduce the need for expert annotation when developing new applications of satellite imagery.",
+      "published": "2026-12-30T03:38:31Z",
+      "updated": "2026-12-30T03:38:31Z",
+      "arxiv_id": "2612.47679v1",
+      "abs_url": "http://arxiv.org/abs/2612.47679v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47679v1",
+      "primary_category": "physics.geo-ph",
+      "categories": [
+        "physics.geo-ph",
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "视觉-语言模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 4,
+      "anchor_terms": [
+        "satellite image",
+        "satellite imagery"
+      ],
+      "matched_terms": [
+        "satellite",
+        "satellite image",
+        "satellite imagery"
+      ],
+      "title_zh": "Distilling vision-language models into satellite classifiers without expert labels as training targets",
+      "summary_zh": "Satellite imagery provides a nearly continuous record of human activities and environmental change across the Earth. However, extracting information from this record using deep learning generally requires experts to annotate large numbers of images for each new application. Here we show that vision-language models can interpret written descriptions of environmental targets and supply the training labels of satellite image classifiers. We distil the interpretations of four vision-language models into lightweight classifiers and evaluate them against independent expert observations. Across seven selected applications, the classifiers achieve a mean area under the receiver operating characteristic curve of 0.84-0.86, compared with 0.86 when trained directly on expert labels. In a separate test specified before labelling, our approach outperforms four alternative methods on three of four targets. Our results suggest that knowledge expressed in natural language can reduce the need for expert annotation when developing new applications of satellite imagery."
+    },
+    {
+      "title": "An Improved Nutcracker Optimization Algorithm with Competitive and Cooperative Strategies for Constrained Optimization Problems",
+      "authors": [
+        "Jiahao Liu",
+        "Dexin Liang",
+        "Zhiping Ouyang",
+        "Junhao Peng"
+      ],
+      "summary": "To address the challenges in constrained optimization problems (COPs), such as sparse feasible regions and the coexistence of conflicts between objective functions and constraints, this paper proposes a Competitive-Cooperative Bi-strategy Nutcracker Optimization Algorithm (CCBiNOA). The algorithm employs the Competition and Cooperation Evolutionary Framework (CCEF) for constraint handling, utilizing the dual-strategy Nutcracker Optimization Algorithm (NOA) as its core search engine. It further incorporates the restart strategy from the Search and Rescue Optimization Algorithm (SAR) and the local escape mechanism of the Artificial Bee Colony (ABC) algorithm, thereby significantly enhancing its global exploration capability in highly discontinuous feasible regions. Experimental validation conducted across 13 classical constrained test functions and the CEC2010 benchmark suite demonstrates that CCBiNOA exhibits outstanding feasible solution discovery capability and convergence performance in low-dimensional, highly constrained problems, while maintaining competitive efficacy in high-dimensional constrained scenarios. In summary, CCBiNOA establishes an effective paradigm for intelligent constrained optimization, offering a dual capability for feasibility maintenance and global exploration. This approach holds promising potential for broad engineering applications.",
+      "published": "2026-12-30T02:25:44Z",
+      "updated": "2026-12-30T02:25:44Z",
+      "arxiv_id": "2612.47599v1",
+      "abs_url": "http://arxiv.org/abs/2612.47599v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47599v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": "29 pages, 3 figures,",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高效微调与轻量化",
+        "SAR遥感",
+        "数据集/评测"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 2,
+      "anchor_terms": [
+        "SAR"
+      ],
+      "matched_terms": [
+        "LoRA",
+        "SAR"
+      ],
+      "title_zh": "An Improved Nutcracker Optimization Algorithm with Competitive and Cooperative Strategies for Constrained Optimization Problems",
+      "summary_zh": "To address the challenges in constrained optimization problems (COPs), such as sparse feasible regions and the coexistence of conflicts between objective functions and constraints, this paper proposes a Competitive-Cooperative Bi-strategy Nutcracker Optimization Algorithm (CCBiNOA). The algorithm employs the Competition and Cooperation Evolutionary Framework (CCEF) for constraint handling, utilizing the dual-strategy Nutcracker Optimization Algorithm (NOA) as its core search engine. It further incorporates the restart strategy from the Search and Rescue Optimization Algorithm (SAR) and the local escape mechanism of the Artificial Bee Colony (ABC) algorithm, thereby significantly enhancing its global exploration capability in highly discontinuous feasible regions. Experimental validation conducted across 13 classical constrained test functions and the CEC2010 benchmark suite demonstrates that CCBiNOA exhibits outstanding feasible solution discovery capability and convergence performance in low-dimensional, highly constrained problems, while maintaining competitive efficacy in high-dimensional constrained scenarios. In summary, CCBiNOA establishes an effective paradigm for intelligent constrained optimization, offering a dual capability for feasibility maintenance and global exploration. This approach holds promising potential for broad engineering applications."
+    },
+    {
+      "title": "AnyReID: Unlock Powerful Representations with Foundation Model Adaptation for Generalizable Re-Identification on Unseen Categories",
+      "authors": [
+        "Dmytro Klepachevskyi",
+        "Markiian Leshchyshyn",
+        "Alexander Wong",
+        "Ashkan Ebadi",
+        "Sirisha Rambhatla",
+        "Yuhao Chen"
+      ],
+      "summary": "Object re-identification (ReID) aims to retrieve images of the same instance across changes in viewpoint, illumination, background, and acquisition conditions. Most existing ReID pipelines are specialized to a narrow domain, such as persons, pets, or products, and therefore do not directly answer a more general question: can one model re-identify arbitrary object instances from categories that were never seen during training? We study this problem as generalizable object ReID, or Re-identify Anything. To evaluate it, we build a benchmark of nine datasets spanning everyday objects, pet faces, e-commerce products, and wildlife. Four object datasets - CUTE, PetFace, ShopID10K and WildlifeReID-10k - are split by category into training, validation and test sets, and two further galleries, GZGC and LeopardID2022, are held out entirely for testing to probe out-of-distribution generalization. Training, validation and testing are separated to prevent leakage, the splits share no category, identity or image, and the two wildlife galleries are never used for training, validation or tuning. Retrieval is category-agnostic, every query ranks the entire test split with no category label given at inference. Under this protocol we compare frozen foundation-model descriptors with metric-learning adaptation and retrieval-time reranking. Our strongest system adapts a frozen DINOv3-L with LoRA and Circle Loss on the seen training categories and applies Recursive Reciprocal-Expansion reranking at test time, with every hyperparameter selected on the class-disjoint validation split. Across the nine test sets it improves the overall result from 36.8 mAP / 66.8 Top-1 for the same backbone frozen, and 37.2 mAP for the best frozen model of any scale, to 44.6 mAP / 73.6 Top-1, demonstrating that broad object ReID benefits from both foundation-model representations and explicit instance-level metric transfer.",
+      "published": "2026-12-29T22:48:16Z",
+      "updated": "2026-12-29T22:48:16Z",
+      "arxiv_id": "2612.47441v1",
+      "abs_url": "http://arxiv.org/abs/2612.47441v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47441v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Accepted at WACV 2027 Workshops (RWS). 10 pages + 10 pages supplementary material",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 6,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "generalizable",
+        "LoRA"
+      ],
+      "title_zh": "AnyReID: Unlock Powerful Representations with Foundation Model Adaptation for Generalizable Re-Identification on Unseen Categories",
+      "summary_zh": "Object re-identification (ReID) aims to retrieve images of the same instance across changes in viewpoint, illumination, background, and acquisition conditions. Most existing ReID pipelines are specialized to a narrow domain, such as persons, pets, or products, and therefore do not directly answer a more general question: can one model re-identify arbitrary object instances from categories that were never seen during training? We study this problem as generalizable object ReID, or Re-identify Anything. To evaluate it, we build a benchmark of nine datasets spanning everyday objects, pet faces, e-commerce products, and wildlife. Four object datasets - CUTE, PetFace, ShopID10K and WildlifeReID-10k - are split by category into training, validation and test sets, and two further galleries, GZGC and LeopardID2022, are held out entirely for testing to probe out-of-distribution generalization. Training, validation and testing are separated to prevent leakage, the splits share no category, identity or image, and the two wildlife galleries are never used for training, validation or tuning. Retrieval is category-agnostic, every query ranks the entire test split with no category label given at inference. Under this protocol we compare frozen foundation-model descriptors with metric-learning adaptation and retrieval-time reranking. Our strongest system adapts a frozen DINOv3-L with LoRA and Circle Loss on the seen training categories and applies Recursive Reciprocal-Expansion reranking at test time, with every hyperparameter selected on the class-disjoint validation split. Across the nine test sets it improves the overall result from 36.8 mAP / 66.8 Top-1 for the same backbone frozen, and 37.2 mAP for the best frozen model of any scale, to 44.6 mAP / 73.6 Top-1, demonstrating that broad object ReID benefits from both foundation-model representations and explicit instance-level metric transfer."
+    },
+    {
+      "title": "Quantum-Inspired Spectral-Spatial Pyramid Network for Hyperspectral Image Classification",
+      "authors": [
+        "Jie Zhang",
+        "Yongshan Zhang",
+        "Yicong Zhou"
+      ],
+      "summary": "Hyperspectral image (HSI) classification aims at assigning a unique label for every pixel to identify categories of different land covers. Existing deep learning models for HSIs are usually performed in a traditional learning paradigm. Being emerging machines, quantum computers are limited in the noisy intermediate-scale quantum (NISQ) era. The quantum theory offers a new paradigm for designing deep learning models. Motivated by the quantum circuit (QC) model, we propose a quantum-inspired spectral-spatial network (QSSN) for HSI feature extraction. The proposed QSSN consists of a phase-prediction module (PPM) and a measurement-like fusion module (MFM) inspired from quantum theory to dynamically fuse spectral and spatial information. Specifically, QSSN uses a quantum representation to represent an HSI cuboid and extracts joint spectral-spatial features using MFM. An HSI cuboid and its phases predicted by PPM are used in the quantum representation. Using QSSN as the building block, we further propose an end-to-end quantum-inspired spectral-spatial pyramid network (QSSPN) for HSI feature extraction and classification. In this pyramid framework, QSSPN progressively learns feature representations by cascading QSSN blocks and performs classification with a softmax classifier. It is the first attempt to introduce quantum theory in HSI processing model design. Substantial experiments are conducted on three HSI datasets to verify the superiority of the proposed QSSPN framework over the state-of-the-art methods.",
+      "published": "2026-12-29T22:35:40Z",
+      "updated": "2026-12-29T22:35:40Z",
+      "arxiv_id": "2612.47429v1",
+      "abs_url": "http://arxiv.org/abs/2612.47429v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47429v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "This version includes an erratum to the original publication",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "场景分类",
+        "高光谱/多光谱",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 11,
+      "anchor_terms": [
+        "hyperspectral image"
+      ],
+      "matched_terms": [
+        "hyperspectral",
+        "hyperspectral image",
+        "hyperspectral image classification",
+        "image classification",
+        "land cover"
+      ],
+      "title_zh": "Quantum-Inspired Spectral-Spatial Pyramid Network for Hyperspectral Image Classification",
+      "summary_zh": "Hyperspectral image (HSI) classification aims at assigning a unique label for every pixel to identify categories of different land covers. Existing deep learning models for HSIs are usually performed in a traditional learning paradigm. Being emerging machines, quantum computers are limited in the noisy intermediate-scale quantum (NISQ) era. The quantum theory offers a new paradigm for designing deep learning models. Motivated by the quantum circuit (QC) model, we propose a quantum-inspired spectral-spatial network (QSSN) for HSI feature extraction. The proposed QSSN consists of a phase-prediction module (PPM) and a measurement-like fusion module (MFM) inspired from quantum theory to dynamically fuse spectral and spatial information. Specifically, QSSN uses a quantum representation to represent an HSI cuboid and extracts joint spectral-spatial features using MFM. An HSI cuboid and its phases predicted by PPM are used in the quantum representation. Using QSSN as the building block, we further propose an end-to-end quantum-inspired spectral-spatial pyramid network (QSSPN) for HSI feature extraction and classification. In this pyramid framework, QSSPN progressively learns feature representations by cascading QSSN blocks and performs classification with a softmax classifier. It is the first attempt to introduce quantum theory in HSI processing model design. Substantial experiments are conducted on three HSI datasets to verify the superiority of the proposed QSSPN framework over the state-of-the-art methods."
+    },
+    {
+      "title": "From Phase Gradients to Creeping Landslides: Regional Screening via Gradient Integration and Synthetic Training Data",
+      "authors": [
+        "Ruixuan Zhang",
+        "Roberto Tomás",
+        "Haipeng Yu",
+        "Zhaojun Pang",
+        "Wu Zhu"
+      ],
+      "summary": "Multi-temporal interferometric synthetic aperture radar (MT-InSAR) generally relies on pair-by-pair phase unwrapping and manual quality control, whose high time and labor costs hinder efficient regional-scale identification of creeping landslide hazards. We propose an automatic identification method based on the integration of stacked wrapped phase gradients. First, the stacked gradients are integrated using bilateral normal integration (BiNI), the elevation-related background phase is removed through local robust fitting with a digital elevation model (DEM), and the residual phase is weighted by posterior probability to suppress noise, yielding the deformation intensity. Second, landslide outlines from the Italian Landslide Inventory (IFFI) are used as morphological constraints to synthesize labeled training samples at the phase level. Finally, the SegMAN-T model automatically segments landslide hazards. Experiments show that the deformation intensity inversion effectively suppresses the background phase while preserving landslide morphology, and that the model trained solely on synthetic samples transfers directly to real data without manual annotation, achieving an intersection over union (IoU) of 84.50% in the real-data evaluation area. Applied to the Longyangxia-Liujiaxia reach of the upper Yellow River, the method identified 589 creeping landslide hazards covering approximately 112.29 km^2 by combining ascending and descending results. Excluding the interferogram generation time common to both methods, computing the deformation intensity required only 0.89% of the processing time of small baseline subset InSAR (SBAS-InSAR). The proposed method thus provides an efficient tool for regional screening of creeping landslides and helps prioritize key areas for detailed investigation and geohazard risk mitigation.",
+      "published": "2026-12-29T21:39:51Z",
+      "updated": "2026-12-29T21:39:51Z",
+      "arxiv_id": "2612.47392v1",
+      "abs_url": "http://arxiv.org/abs/2612.47392v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47392v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "21 pages, 17 figures, 5 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "时间序列与视频",
+        "高效微调与轻量化",
+        "SAR遥感",
+        "LiDAR/点云",
+        "数据集/评测"
+      ],
+      "topic": "时间序列与视频",
+      "score": 7,
+      "anchor_terms": [
+        "synthetic aperture radar",
+        "temporal"
+      ],
+      "matched_terms": [
+        "DEM",
+        "digital elevation model",
+        "InSAR",
+        "multi-temporal",
+        "robust",
+        "synthetic aperture radar",
+        "temporal"
+      ],
+      "title_zh": "From Phase Gradients to Creeping Landslides: Regional Screening via Gradient Integration and Synthetic Training Data",
+      "summary_zh": "Multi-temporal interferometric synthetic aperture radar (MT-InSAR) generally relies on pair-by-pair phase unwrapping and manual quality control, whose high time and labor costs hinder efficient regional-scale identification of creeping landslide hazards. We propose an automatic identification method based on the integration of stacked wrapped phase gradients. First, the stacked gradients are integrated using bilateral normal integration (BiNI), the elevation-related background phase is removed through local robust fitting with a digital elevation model (DEM), and the residual phase is weighted by posterior probability to suppress noise, yielding the deformation intensity. Second, landslide outlines from the Italian Landslide Inventory (IFFI) are used as morphological constraints to synthesize labeled training samples at the phase level. Finally, the SegMAN-T model automatically segments landslide hazards. Experiments show that the deformation intensity inversion effectively suppresses the background phase while preserving landslide morphology, and that the model trained solely on synthetic samples transfers directly to real data without manual annotation, achieving an intersection over union (IoU) of 84.50% in the real-data evaluation area. Applied to the Longyangxia-Liujiaxia reach of the upper Yellow River, the method identified 589 creeping landslide hazards covering approximately 112.29 km^2 by combining ascending and descending results. Excluding the interferogram generation time common to both methods, computing the deformation intensity required only 0.89% of the processing time of small baseline subset InSAR (SBAS-InSAR). The proposed method thus provides an efficient tool for regional screening of creeping landslides and helps prioritize key areas for detailed investigation and geohazard risk mitigation."
+    },
+    {
+      "title": "Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime",
+      "authors": [
+        "Md Toufiqur Rahman",
+        "Ahsan Habib",
+        "Kumudu S. Munasinghe",
+        "Md Farhad Hossain"
+      ],
+      "summary": "Distributed Denial-of-Service (DDoS) attacks can overwhelm servers with malicious traffic and cause sudden downtime that is difficult to anticipate with conventional monitoring. We propose a deep learning framework that identifies, from short windows of server and network monitoring data, attack conditions that lead to server downtime. Rather than relying on public datasets, we built a physical testbed - an Apache2 web server on a Raspberry Pi - and generated our own dataset of benign (TCP, UDP, and HTTP) and UDP-flood DDoS traffic using the Low Orbit Ion Cannon (LOIC) tool, with server and network performance monitored by PRTG. We propose a hybrid model that combines transformer-based self-attention with a bidirectional long short-term memory (BiLSTM) network. Under window-level five-fold cross-validation, the model outperforms CNN, CNN-LSTM, BiLSTM, and Transformer baselines, with 95.4% accuracy and 93.7% precision. Under the session-independent cross-validation, it still achieves the highest F1-score among the compared models, with 87.2% accuracy.",
+      "published": "2026-12-29T20:59:56Z",
+      "updated": "2026-12-29T20:59:56Z",
+      "arxiv_id": "2612.47364v1",
+      "abs_url": "http://arxiv.org/abs/2612.47364v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47364v1",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "comment": "6 pages, 6 figures, 3 tables. Accepted and presented at the 29th International Conference on Computer and Information Technology (ICCIT 2026), Cox's Bazar, Bangladesh, 18-20 December 2026",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "数据集/评测"
+      ],
+      "topic": "数据集/评测",
+      "score": 3,
+      "anchor_terms": [
+        "flood"
+      ],
+      "matched_terms": [
+        "CNN",
+        "flood",
+        "self-attention",
+        "transformer"
+      ],
+      "title_zh": "Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime",
+      "summary_zh": "Distributed Denial-of-Service (DDoS) attacks can overwhelm servers with malicious traffic and cause sudden downtime that is difficult to anticipate with conventional monitoring. We propose a deep learning framework that identifies, from short windows of server and network monitoring data, attack conditions that lead to server downtime. Rather than relying on public datasets, we built a physical testbed - an Apache2 web server on a Raspberry Pi - and generated our own dataset of benign (TCP, UDP, and HTTP) and UDP-flood DDoS traffic using the Low Orbit Ion Cannon (LOIC) tool, with server and network performance monitored by PRTG. We propose a hybrid model that combines transformer-based self-attention with a bidirectional long short-term memory (BiLSTM) network. Under window-level five-fold cross-validation, the model outperforms CNN, CNN-LSTM, BiLSTM, and Transformer baselines, with 95.4% accuracy and 93.7% precision. Under the session-independent cross-validation, it still achieves the highest F1-score among the compared models, with 87.2% accuracy."
+    },
+    {
+      "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
+      "authors": [
+        "Jay Desai",
+        "Srinivasan H. Sengamedu"
+      ],
+      "summary": "Practitioners across domains - healthcare, legal, finance, customer analytics - need topic models matched to their vocabulary and granularity, yet unsupervised methods produce generic labels while labeling every document with an LLM is expensive and non-deterministic. We present ATLAS, a system that combines unsupervised clustering with iterative LLM-guided refinement and distills the result into a compact, reusable T5 classifier. Three LLM-based components improve label quality through active learning, raising LLM-judged label accuracy (agreement with the labeling LLM, Claude 3.7 Sonnet) by +17.7 percentage points over the initial unsupervised baseline (Mid-level resolution; 14 experiment configurations on 3 datasets, 1K-100K documents). Two judges from other model families, rating held-out documents before and after refinement, find a pooled gain of about 10 points where the loop ran, but not in every run. Inference is 71-213x cheaper than per-document LLM labeling (5M-document figures are projections) and deterministic for a fixed model. At its finest resolution ATLAS finds nearly 10x more topics than TnT-LLM (77 vs 8 per dataset-scale configuration) at comparable per-topic actionability and coherence; its higher Topic Actionability Score (6.17 vs 5.38, p<0.001) comes from granularity, which matters for analysts who need specific issues rather than broad categories. The system processes 500K well-structured documents in under an hour with sub-linear scaling; noisy short-text domains require longer but still converge at sufficient scale. Domain-customization features are supported but not evaluated.",
+      "published": "2026-12-29T20:59:49Z",
+      "updated": "2026-12-29T20:59:49Z",
+      "arxiv_id": "2612.47363v1",
+      "abs_url": "http://arxiv.org/abs/2612.47363v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47363v1",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR",
+        "cs.LG"
+      ],
+      "comment": "25 pages, 2 figures, 25 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "视觉-语言模型",
+        "无监督与弱监督",
+        "数据集/评测"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 4,
+      "anchor_terms": [
+        "unsupervised"
+      ],
+      "matched_terms": [
+        "active learning",
+        "LLM",
+        "unsupervised"
+      ],
+      "title_zh": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
+      "summary_zh": "Practitioners across domains - healthcare, legal, finance, customer analytics - need topic models matched to their vocabulary and granularity, yet unsupervised methods produce generic labels while labeling every document with an LLM is expensive and non-deterministic. We present ATLAS, a system that combines unsupervised clustering with iterative LLM-guided refinement and distills the result into a compact, reusable T5 classifier. Three LLM-based components improve label quality through active learning, raising LLM-judged label accuracy (agreement with the labeling LLM, Claude 3.7 Sonnet) by +17.7 percentage points over the initial unsupervised baseline (Mid-level resolution; 14 experiment configurations on 3 datasets, 1K-100K documents). Two judges from other model families, rating held-out documents before and after refinement, find a pooled gain of about 10 points where the loop ran, but not in every run. Inference is 71-213x cheaper than per-document LLM labeling (5M-document figures are projections) and deterministic for a fixed model. At its finest resolution ATLAS finds nearly 10x more topics than TnT-LLM (77 vs 8 per dataset-scale configuration) at comparable per-topic actionability and coherence; its higher Topic Actionability Score (6.17 vs 5.38, p<0.001) comes from granularity, which matters for analysts who need specific issues rather than broad categories. The system processes 500K well-structured documents in under an hour with sub-linear scaling; noisy short-text domains require longer but still converge at sufficient scale. Domain-customization features are supported but not evaluated."
+    },
+    {
+      "title": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models",
+      "authors": [
+        "Leeyam Gabay",
+        "Michael Werman"
+      ],
+      "summary": "Vision-language models can now translate an image directly into working code, from UI mockups to vector graphics, but one visual domain resists this progress: shaders, the small GPU programs that compute per-pixel color. We show that state-of-the-art models, including GPT and Gemini, generate compiling shader code that bears little visual resemblance to the target image, even for simple gradient-filled compositions. This failure persists because nothing in these models' training ever exposes them to how their code actually renders; standard supervision optimizes code as text, never as a function of its visual output. We introduce ShaderArt, a vision-language model trained to close this gap. Starting from Qwen2.5-VL-7B, we apply LoRA fine-tuning followed by reinforcement learning via Group Relative Policy Optimization (GRPO), using a render-and-compare CLIP reward that gives the model direct visual feedback unavailable through text-only supervision. Within each GRPO group, we find that restricting the policy gradient to only the highest- and lowest-scoring completions, neutralizing the less informative middle, improves training more than reinforcement learning alone. To support this work, we release ShadeSet, the first dataset built for image-conditioned shader generation, pairing 180,000 procedurally generated OpenGL Shading Language (GLSL) shaders with their rendered output across static and animated compositions. On ShadeSet's test shaders, ShaderArt reduces CLIP distance by 61.1% and pixel-wise L1 distance by 30.7% relative to GPT-5.5, our strongest zero-shot commercial baseline, with even larger gains on animated shaders. These results indicate that visual grounding, not code fluency, is the primary bottleneck separating current VLMs from genuinely image-conditioned shader authoring.",
+      "published": "2026-12-29T20:49:34Z",
+      "updated": "2026-12-29T20:49:34Z",
+      "arxiv_id": "2612.47350v1",
+      "abs_url": "http://arxiv.org/abs/2612.47350v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47350v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.GR"
+      ],
+      "comment": "19 pages (12 main + 7 supplementary), 5 figures; all animated GIFs are in anc/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像描述与视觉推理",
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "图像描述与视觉推理",
+      "score": 6,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "CLIP",
+        "fine-tuning",
+        "LoRA",
+        "visual grounding",
+        "zero-shot"
+      ],
+      "title_zh": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models",
+      "summary_zh": "Vision-language models can now translate an image directly into working code, from UI mockups to vector graphics, but one visual domain resists this progress: shaders, the small GPU programs that compute per-pixel color. We show that state-of-the-art models, including GPT and Gemini, generate compiling shader code that bears little visual resemblance to the target image, even for simple gradient-filled compositions. This failure persists because nothing in these models' training ever exposes them to how their code actually renders; standard supervision optimizes code as text, never as a function of its visual output. We introduce ShaderArt, a vision-language model trained to close this gap. Starting from Qwen2.5-VL-7B, we apply LoRA fine-tuning followed by reinforcement learning via Group Relative Policy Optimization (GRPO), using a render-and-compare CLIP reward that gives the model direct visual feedback unavailable through text-only supervision. Within each GRPO group, we find that restricting the policy gradient to only the highest- and lowest-scoring completions, neutralizing the less informative middle, improves training more than reinforcement learning alone. To support this work, we release ShadeSet, the first dataset built for image-conditioned shader generation, pairing 180,000 procedurally generated OpenGL Shading Language (GLSL) shaders with their rendered output across static and animated compositions. On ShadeSet's test shaders, ShaderArt reduces CLIP distance by 61.1% and pixel-wise L1 distance by 30.7% relative to GPT-5.5, our strongest zero-shot commercial baseline, with even larger gains on animated shaders. These results indicate that visual grounding, not code fluency, is the primary bottleneck separating current VLMs from genuinely image-conditioned shader authoring."
+    },
+    {
+      "title": "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels",
+      "authors": [
+        "Ahmet Ertuğrul Arık"
+      ],
+      "summary": "A single nadir image could give an unmanned aerial vehicle its height above the surface, but published accuracies mostly come from the flights used for training. We collected 20,640 images in 18 flight sessions over Cappadocia, Türkiye, labelled them with the on-board laser rangefinder and tested a vision transformer on sessions excluded from training. At new places in familiar sessions its mean absolute percentage error is 7.4%, against 47.8% for a constant set to the training median. On eight unseen sessions near 300 m the error is 9.5-11.1% and the constant is better (7.5-8.0%); adding three of them to training lowers the error on the other five to 8.1%, still above the constant. With two sessions spanning 66-569 m held out, the model reaches 10.0% and 16.4%, the constant 43.3% and 51.8%. Images convey coarse height to new flights, but a scale error that varies between flights prevents finer estimates.",
+      "published": "2026-12-29T18:28:28Z",
+      "updated": "2026-12-29T18:28:28Z",
+      "arxiv_id": "2612.47123v1",
+      "abs_url": "http://arxiv.org/abs/2612.47123v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47123v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "comment": "29 pages, 8 figures, 5 tables; supplementary Tables S1-S13 included",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 8,
+      "anchor_terms": [
+        "UAV",
+        "vision transformer"
+      ],
+      "matched_terms": [
+        "aerial",
+        "transformer",
+        "UAV",
+        "unmanned aerial vehicle",
+        "vision transformer"
+      ],
+      "title_zh": "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels",
+      "summary_zh": "A single nadir image could give an unmanned aerial vehicle its height above the surface, but published accuracies mostly come from the flights used for training. We collected 20,640 images in 18 flight sessions over Cappadocia, Türkiye, labelled them with the on-board laser rangefinder and tested a vision transformer on sessions excluded from training. At new places in familiar sessions its mean absolute percentage error is 7.4%, against 47.8% for a constant set to the training median. On eight unseen sessions near 300 m the error is 9.5-11.1% and the constant is better (7.5-8.0%); adding three of them to training lowers the error on the other five to 8.1%, still above the constant. With two sessions spanning 66-569 m held out, the model reaches 10.0% and 16.4%, the constant 43.3% and 51.8%. Images convey coarse height to new flights, but a scale error that varies between flights prevents finer estimates."
+    },
+    {
+      "title": "Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization",
+      "authors": [
+        "Juncheng Zhou",
+        "Yizhuo Jia",
+        "Zexuan Yan",
+        "Yicheng Bao",
+        "Kunquan Li",
+        "Yuxiang Shen",
+        "Xueheng Li",
+        "Zhenkun Gao"
+      ],
+      "summary": "Modern text-to-image diffusion models control image layout precisely, yet systematically fail when prompts specify directions relative to human anatomy or an oriented object, collapsing the subject's intrinsic Frame of Reference (FoR) into the camera frame. To evaluate and address this issue, we ground directional language via 2D human pose keypoints and 3D orientation and depth perception to build a multi-frame training dataset and FoR-Bench, a unified benchmark spanning anatomical binding and oriented-object relations, but find that SFT yields limited gains. Through a denoising margin probe, we reveal that swapping directional words alters the full-image denoising loss about 0.1%, a weak signal easily drowned out by global reconstruction, yet concentrated in localized regions and high-noise timesteps. To amplify this weak spatial signal, we propose frame-decoupled contrastive caption optimization: under shared images and noise, we flip directional tokens within only one reference frame at a time to form hard negative captions without cross-frame interference, and apply a soft-hinge margin loss over localized regions and high-noise timesteps. Our method boosts FoR-Bench Strict accuracy by 17.23 points over SFT to 62.00%, cuts collapse from 44.46% to 18.50%, and transfers to FoR-T2I and GenSpace while preserving GenEval quality. All code, model, and benchmark will be publicly released.",
+      "published": "2026-12-29T17:32:46Z",
+      "updated": "2026-12-29T17:32:46Z",
+      "arxiv_id": "2612.47005v1",
+      "abs_url": "http://arxiv.org/abs/2612.47005v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47005v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "图像描述与视觉推理",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 5,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "denoising",
+        "diffusion model",
+        "image generation"
+      ],
+      "title_zh": "Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization",
+      "summary_zh": "Modern text-to-image diffusion models control image layout precisely, yet systematically fail when prompts specify directions relative to human anatomy or an oriented object, collapsing the subject's intrinsic Frame of Reference (FoR) into the camera frame. To evaluate and address this issue, we ground directional language via 2D human pose keypoints and 3D orientation and depth perception to build a multi-frame training dataset and FoR-Bench, a unified benchmark spanning anatomical binding and oriented-object relations, but find that SFT yields limited gains. Through a denoising margin probe, we reveal that swapping directional words alters the full-image denoising loss about 0.1%, a weak signal easily drowned out by global reconstruction, yet concentrated in localized regions and high-noise timesteps. To amplify this weak spatial signal, we propose frame-decoupled contrastive caption optimization: under shared images and noise, we flip directional tokens within only one reference frame at a time to form hard negative captions without cross-frame interference, and apply a soft-hinge margin loss over localized regions and high-noise timesteps. Our method boosts FoR-Bench Strict accuracy by 17.23 points over SFT to 62.00%, cuts collapse from 44.46% to 18.50%, and transfers to FoR-T2I and GenSpace while preserving GenEval quality. All code, model, and benchmark will be publicly released."
+    },
+    {
+      "title": "TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps",
+      "authors": [
+        "Yixuan Wang",
+        "Pengyang Wang"
+      ],
+      "summary": "Parsing network connectivity and planning valid routes from dense 2D urban maps inherently suffers from a misalignment between 2D pixel proximity and 1D path topology. Although recent vision-language models (VLMs) incorporate local zooming, external tools, or reinforcement learning (RL) post-training, they remain constrained by two bottlenecks: vision encoders aggregate features by pixel proximity rather than true connectivity, while outcome-based post-training assigns uniform feedback such that a single step error invalidates the entire route, depriving rollouts of effective gradients and penalizing already correct connectivity judgments. To bridge this gap, we propose a Topology-Bounded framework (TopoBound). For perception, it leverages intrinsic cross-modal attention to focus on local regions and applies topological soft masking (TopoMask) before encoding to attenuate disconnected structures, reconstructing dense views into sparse visual subgraphs that highlight connected paths. Over these subgraphs, TopoBound stabilizes cold-start exploration via process supervised fine-tuning and employs topology-aware RL (Topo-GRPO) to route deterministic graph verification signals to their corresponding decision spans, enabling partially erroneous trajectories to yield independent policy updates. Experiments across public benchmarks show that TopoBound improves route planning accuracy by up to 35.9 percentage points, surpassing open-source and mainstream closed-source models with strong zero-shot generalization to cross-domain industrial piping diagrams. Our code will be publicly available soon.",
+      "published": "2026-12-29T15:43:47Z",
+      "updated": "2026-12-29T15:43:47Z",
+      "arxiv_id": "2612.46826v1",
+      "abs_url": "http://arxiv.org/abs/2612.46826v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46826v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": "14 pages, 9 figures, 11 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "多模态融合",
+        "数据集/评测"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 3,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA",
+        "zero-shot"
+      ],
+      "title_zh": "TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps",
+      "summary_zh": "Parsing network connectivity and planning valid routes from dense 2D urban maps inherently suffers from a misalignment between 2D pixel proximity and 1D path topology. Although recent vision-language models (VLMs) incorporate local zooming, external tools, or reinforcement learning (RL) post-training, they remain constrained by two bottlenecks: vision encoders aggregate features by pixel proximity rather than true connectivity, while outcome-based post-training assigns uniform feedback such that a single step error invalidates the entire route, depriving rollouts of effective gradients and penalizing already correct connectivity judgments. To bridge this gap, we propose a Topology-Bounded framework (TopoBound). For perception, it leverages intrinsic cross-modal attention to focus on local regions and applies topological soft masking (TopoMask) before encoding to attenuate disconnected structures, reconstructing dense views into sparse visual subgraphs that highlight connected paths. Over these subgraphs, TopoBound stabilizes cold-start exploration via process supervised fine-tuning and employs topology-aware RL (Topo-GRPO) to route deterministic graph verification signals to their corresponding decision spans, enabling partially erroneous trajectories to yield independent policy updates. Experiments across public benchmarks show that TopoBound improves route planning accuracy by up to 35.9 percentage points, surpassing open-source and mainstream closed-source models with strong zero-shot generalization to cross-domain industrial piping diagrams. Our code will be publicly available soon."
+    },
+    {
+      "title": "Tropical Cyclone Recurving Detection Using Deep Learning",
+      "authors": [
+        "Niladri B. Puhan",
+        "Hemant Kumar",
+        "P. S. Raghava Reddy",
+        "Sandeep Pattnaik",
+        "Smarth Bansal"
+      ],
+      "summary": "This study investigates a deep learning-based temporal anomaly detection framework for identifying tropical cyclone recurving events from cyclone-centred infrared satellite imagery. A shared ImageNet-pretrained ResNet50 backbone extracts features from image pairs separated by three hours. The extracted features are concatenated, projected into a 2048-dimensional embedding space and $L_2$-normalized. Feature adaptation combines a compactness objective with an Elastic Weight Consolidation (EWC)-inspired regularizer to learn a normal-reference representation. Anomaly scores are then computed using the mean Euclidean distance to the two nearest reference embeddings. The framework is evaluated on twelve tropical cyclones, with four used for normal-reference training and eight for testing. For each test sequence, the maximum anomaly score is selected as a candidate temporal anchor and compared with the available reference recurving annotations. Exact temporal alignment is obtained for four cyclones, while seven exhibit a discrepancy of no more than three hours. These results indicate the potential of satellite-based temporal anomaly analysis using deep learning for retrospective recurving localization.",
+      "published": "2026-12-29T15:33:44Z",
+      "updated": "2026-12-29T15:33:44Z",
+      "arxiv_id": "2612.46806v1",
+      "abs_url": "http://arxiv.org/abs/2612.46806v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46806v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "数据集/评测"
+      ],
+      "topic": "数据集/评测",
+      "score": 4,
+      "anchor_terms": [
+        "anomaly detection",
+        "satellite image",
+        "satellite imagery",
+        "temporal"
+      ],
+      "matched_terms": [
+        "anomaly detection",
+        "satellite",
+        "satellite image",
+        "satellite imagery",
+        "temporal"
+      ],
+      "title_zh": "Tropical Cyclone Recurving Detection Using Deep Learning",
+      "summary_zh": "This study investigates a deep learning-based temporal anomaly detection framework for identifying tropical cyclone recurving events from cyclone-centred infrared satellite imagery. A shared ImageNet-pretrained ResNet50 backbone extracts features from image pairs separated by three hours. The extracted features are concatenated, projected into a 2048-dimensional embedding space and $L_2$-normalized. Feature adaptation combines a compactness objective with an Elastic Weight Consolidation (EWC)-inspired regularizer to learn a normal-reference representation. Anomaly scores are then computed using the mean Euclidean distance to the two nearest reference embeddings. The framework is evaluated on twelve tropical cyclones, with four used for normal-reference training and eight for testing. For each test sequence, the maximum anomaly score is selected as a candidate temporal anchor and compared with the available reference recurving annotations. Exact temporal alignment is obtained for four cyclones, while seven exhibit a discrepancy of no more than three hours. These results indicate the potential of satellite-based temporal anomaly analysis using deep learning for retrospective recurving localization."
+    },
+    {
+      "title": "Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk",
+      "authors": [
+        "Jin Su",
+        "Jian Huang"
+      ],
+      "summary": "Tabular foundation models based on in-context learning are pretrained across tasks and take an observed sample as context to predict at new query points without parameter updates. Their competitive performance in recent benchmarks raises the question of when such pretrained predictors achieve smaller prediction risk than conventional regression estimators. Focusing on prior-data fitted networks, we compare their mean squared prediction error, averaged over deployment tasks, with that of both specific estimators and entire competing function classes. This comparison centers on the deployment posterior predictive mean, contrasting a competitor's approximation and estimation errors with the pretrained predictor's implementation error and prior-mismatch error. In Gaussian linear, Gaussian process, and smooth nonparametric regression, we characterize when pretrained predictors outperform specific estimators, establish approximation lower bounds for restricted function classes, and derive finite-pretraining conditions for uniformly smaller risk. Across these three settings, numerical studies show that the relative performance of pretrained models and conventional estimators varies with context size. Experiments with matched and misspecified priors illustrate how implementation error and prior mismatch affect prediction risk.",
+      "published": "2026-12-29T15:13:43Z",
+      "updated": "2026-12-30T06:49:20Z",
+      "arxiv_id": "2612.46775v2",
+      "abs_url": "http://arxiv.org/abs/2612.46775v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.46775v2",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "comment": "27 pages, 5 figures, and 2 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "视觉-语言模型",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 3,
+      "anchor_terms": [
+        "in-context learning"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "in-context learning"
+      ],
+      "title_zh": "Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk",
+      "summary_zh": "Tabular foundation models based on in-context learning are pretrained across tasks and take an observed sample as context to predict at new query points without parameter updates. Their competitive performance in recent benchmarks raises the question of when such pretrained predictors achieve smaller prediction risk than conventional regression estimators. Focusing on prior-data fitted networks, we compare their mean squared prediction error, averaged over deployment tasks, with that of both specific estimators and entire competing function classes. This comparison centers on the deployment posterior predictive mean, contrasting a competitor's approximation and estimation errors with the pretrained predictor's implementation error and prior-mismatch error. In Gaussian linear, Gaussian process, and smooth nonparametric regression, we characterize when pretrained predictors outperform specific estimators, establish approximation lower bounds for restricted function classes, and derive finite-pretraining conditions for uniformly smaller risk. Across these three settings, numerical studies show that the relative performance of pretrained models and conventional estimators varies with context size. Experiments with matched and misspecified priors illustrate how implementation error and prior mismatch affect prediction risk."
+    },
+    {
+      "title": "Circumstance or Effort? Fairness Auditing Under Declared Worldviews",
+      "authors": [
+        "Irene C. E. van Blerck",
+        "Marco Favier",
+        "Toon Calders"
+      ],
+      "summary": "Every fairness audit of a high-stakes decision rests on a judgment, declared or not, about which attributes count as a person's own and which as circumstance. A test score, a credential, or a credit history records both. Theories of equality of opportunity disagree about how to treat such attributes, and in practice the choice is buried in modelling assumptions which a reader cannot easily contest. In contrast, we propose a new audit protocol in which the boundary between the two is an explicit parameter, declared in advance and released with the verdict. The auditor declares which attributes count as circumstance, which as legitimate grounds for selection, and which as a mix of the two. A declared rule then compares outcomes across the groups so defined, for example by asking whether people from an advantaged background fare better without a qualification than people from a disadvantaged background do with it. The verdict is transparent about its limitations: it reports, alongside its outcome, the gaps too small for the data to detect, the comparisons the data cannot make, and the alternative declarations under which it would differ. Unlike causal fairness approaches that treat the protected attribute as the treatment, the audit treats the qualification as the treatment and uses the protected attribute only to define the groups it compares. We demonstrate the protocol on synthetic data with known truth, a factorial survey, and census microdata, three data sets chosen to exercise different components of the protocol. In each setting, a reader who disagrees with the declaration can see exactly where their disagreement would change the outcome of the audit.",
+      "published": "2026-12-29T14:11:11Z",
+      "updated": "2026-12-29T14:11:11Z",
+      "arxiv_id": "2612.46656v1",
+      "abs_url": "http://arxiv.org/abs/2612.46656v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46656v1",
+      "primary_category": "cs.CY",
+      "categories": [
+        "cs.CY",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "光学遥感"
+      ],
+      "topic": "光学遥感",
+      "score": 2,
+      "anchor_terms": [
+        "WorldView"
+      ],
+      "matched_terms": [
+        "WorldView"
+      ],
+      "title_zh": "Circumstance or Effort? Fairness Auditing Under Declared Worldviews",
+      "summary_zh": "Every fairness audit of a high-stakes decision rests on a judgment, declared or not, about which attributes count as a person's own and which as circumstance. A test score, a credential, or a credit history records both. Theories of equality of opportunity disagree about how to treat such attributes, and in practice the choice is buried in modelling assumptions which a reader cannot easily contest. In contrast, we propose a new audit protocol in which the boundary between the two is an explicit parameter, declared in advance and released with the verdict. The auditor declares which attributes count as circumstance, which as legitimate grounds for selection, and which as a mix of the two. A declared rule then compares outcomes across the groups so defined, for example by asking whether people from an advantaged background fare better without a qualification than people from a disadvantaged background do with it. The verdict is transparent about its limitations: it reports, alongside its outcome, the gaps too small for the data to detect, the comparisons the data cannot make, and the alternative declarations under which it would differ. Unlike causal fairness approaches that treat the protected attribute as the treatment, the audit treats the qualification as the treatment and uses the protected attribute only to define the groups it compares. We demonstrate the protocol on synthetic data with known truth, a factorial survey, and census microdata, three data sets chosen to exercise different components of the protocol. In each setting, a reader who disagrees with the declaration can see exactly where their disagreement would change the outcome of the audit."
+    },
+    {
+      "title": "From Queries to Missions: Learning When and What to Assess in Disaster Agents",
+      "authors": [
+        "Jianlong He",
+        "Chuanming Zhu",
+        "Liang Liao",
+        "Jing Xiao",
+        "Yue Zhou",
+        "Chaofeng Chen"
+      ],
+      "summary": "Existing geospatial-agent benchmarks largely evaluate how agents solve expert-specified problems. Yet the query has already determined which disaster impact warrants investigation. This leaves an upstream capability largely untested: whether an agent can identify assessments worth initiating when new observations arrive without a task-specific request. We formalize mission-driven disaster assessment, in which an agent selects a possibly empty set of assessments under a standing mission before gathering evidence and reporting findings. We introduce MiDA-Bench, a benchmark covering six assessment types, 1,359 training scenes, and 500 evaluation scenes. It provides expert-verified initiation labels, replayable geospatial tools, and stage-wise evaluation of assessment selection, evidence acquisition, and evidence-supported reporting. Experiments on 13 general-purpose models reveal substantial challenges, with the strongest achieving 45.51% strict supported completion. We additionally present MATER, a decision-first reference agent that achieves 88.09% selection micro-F1 and 65.97% strict supported completion. By extending evaluation beyond predefined problems to autonomous assessment initiation and completion, MiDA-Bench provides a foundation for developing geospatial agents that support timely, evidence-grounded disaster response.",
+      "published": "2026-12-29T14:00:22Z",
+      "updated": "2026-12-29T14:00:22Z",
+      "arxiv_id": "2612.46636v1",
+      "abs_url": "http://arxiv.org/abs/2612.46636v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46636v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "灾害与应急监测",
+        "数据集/评测"
+      ],
+      "topic": "灾害与应急监测",
+      "score": 3,
+      "anchor_terms": [
+        "geospatial"
+      ],
+      "matched_terms": [
+        "geospatial"
+      ],
+      "title_zh": "From Queries to Missions: Learning When and What to Assess in Disaster Agents",
+      "summary_zh": "Existing geospatial-agent benchmarks largely evaluate how agents solve expert-specified problems. Yet the query has already determined which disaster impact warrants investigation. This leaves an upstream capability largely untested: whether an agent can identify assessments worth initiating when new observations arrive without a task-specific request. We formalize mission-driven disaster assessment, in which an agent selects a possibly empty set of assessments under a standing mission before gathering evidence and reporting findings. We introduce MiDA-Bench, a benchmark covering six assessment types, 1,359 training scenes, and 500 evaluation scenes. It provides expert-verified initiation labels, replayable geospatial tools, and stage-wise evaluation of assessment selection, evidence acquisition, and evidence-supported reporting. Experiments on 13 general-purpose models reveal substantial challenges, with the strongest achieving 45.51% strict supported completion. We additionally present MATER, a decision-first reference agent that achieves 88.09% selection micro-F1 and 65.97% strict supported completion. By extending evaluation beyond predefined problems to autonomous assessment initiation and completion, MiDA-Bench provides a foundation for developing geospatial agents that support timely, evidence-grounded disaster response."
+    },
+    {
+      "title": "Look Twice: Extending the Reach of Compact Detection Transformers",
+      "authors": [
+        "Bashar Elnashef",
+        "Yoav Shalev",
+        "Lior Wolf"
+      ],
+      "summary": "Compact detection transformers run where computation is scarce, and the accuracy they give up is usually read as the price of their size. We examine a different limit, the reach of a query: a query can sample only the memory its encoder produced, at that memory's resolution, around a reference box that may sit beside the object rather than on it. On a compact detector whose backbone and encoder stay frozen, so that capacity is held fixed while access to evidence changes, training the decoder to read its native memory more carefully recovers nothing and enlarging the whole input trades large objects for small ones; but one additional encoding of the image at higher resolution, read through windows the detector's own first pass selects, recovers much of the deficit, and placing the query references on better boxes recovers more still. These findings lead to LookTwice. The frozen backbone and encoder encode the image once more into a shared high-resolution memory; a parameter-tied, visibility-masked extension of deformable attention lets every decoder layer read that memory through a small bank of frames chosen from the detector's own uncertain predictions; and the same decoder then runs a second time with each query anchored on its own first-pass box, with no new parameters. On COCO the method raises the accuracy of a compact detector in every object-size range, most of all on small objects. The gain of the second pass exists at inference, since removing the pass from the trained weights removes the gain; the plainest form of the pass is also its strongest; and the improvements replicate across training seeds and recipes and transfer to other model sizes. Given to a tiny-object detector, the shared memory raises accuracy in every size bucket of VisDrone-DET. The price is computation rather than parameters.",
+      "published": "2026-12-29T13:19:47Z",
+      "updated": "2026-12-29T13:19:47Z",
+      "arxiv_id": "2612.46568v1",
+      "abs_url": "http://arxiv.org/abs/2612.46568v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46568v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "41 pages, 10 figures, 44 tables, including supplementary material",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "无人机/UAV"
+      ],
+      "topic": "目标检测",
+      "score": 5,
+      "anchor_terms": [
+        "drone",
+        "small object"
+      ],
+      "matched_terms": [
+        "drone",
+        "small object",
+        "transformer"
+      ],
+      "title_zh": "Look Twice: Extending the Reach of Compact Detection Transformers",
+      "summary_zh": "Compact detection transformers run where computation is scarce, and the accuracy they give up is usually read as the price of their size. We examine a different limit, the reach of a query: a query can sample only the memory its encoder produced, at that memory's resolution, around a reference box that may sit beside the object rather than on it. On a compact detector whose backbone and encoder stay frozen, so that capacity is held fixed while access to evidence changes, training the decoder to read its native memory more carefully recovers nothing and enlarging the whole input trades large objects for small ones; but one additional encoding of the image at higher resolution, read through windows the detector's own first pass selects, recovers much of the deficit, and placing the query references on better boxes recovers more still. These findings lead to LookTwice. The frozen backbone and encoder encode the image once more into a shared high-resolution memory; a parameter-tied, visibility-masked extension of deformable attention lets every decoder layer read that memory through a small bank of frames chosen from the detector's own uncertain predictions; and the same decoder then runs a second time with each query anchored on its own first-pass box, with no new parameters. On COCO the method raises the accuracy of a compact detector in every object-size range, most of all on small objects. The gain of the second pass exists at inference, since removing the pass from the trained weights removes the gain; the plainest form of the pass is also its strongest; and the improvements replicate across training seeds and recipes and transfer to other model sizes. Given to a tiny-object detector, the shared memory raises accuracy in every size bucket of VisDrone-DET. The price is computation rather than parameters."
+    },
+    {
+      "title": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results",
+      "authors": [
+        "Jee Eun Kim",
+        "Donghyeon Choi",
+        "Sunho Lee",
+        "Seonhwa Kim",
+        "Jungin Jang",
+        "Woo Kyoung Han",
+        "Byeonghun Lee",
+        "Pureum Kim",
+        "Hyunmin Cho",
+        "Jiwon Kim",
+        "Dahoon Park",
+        "Yongjoo Jang",
+        "Donghun Lee",
+        "Yejun Choi",
+        "Yeeun Hong",
+        "Yunjae Moon",
+        "Seungmin Lim",
+        "Sangmin Lee",
+        "Duhyeon Kim",
+        "Seunghun Lee",
+        "Matthew Bodenham",
+        "Hojin Kim",
+        "Hamin Koo",
+        "Jinhyeong Kim",
+        "Beomsik Cho",
+        "Tae Hoon Lim",
+        "Dae Seoung Kim",
+        "Jaeha Kung",
+        "Jaehyung Kim",
+        "Hae Beom Lee",
+        "Kyong Hwan Jin"
+      ],
+      "summary": "Hyperspectral data are scarce and costly to label. Building an end-to-end model for every new scene is therefore expensive. This report describes the design and an initial implementation of a self-learning logical world model for hyperspectral image analysis. The model keeps an explicit, revisable picture of the scene. A hyperspectral vision-language model (VLM) reads each image window and writes a small scene graph. Code converts the graph into propositions that are true, false or unknown and carry a probability. A knowledge layer stores a land-cover ontology and first-order rules that are hand-written or mined. It also holds a Markov logic network (MLN), a Bayesian memory for each region and a spectral knowledge bank. For each new detection, a language model answers one closed multiple-choice question instead of rewriting the state. Rules are checked only around changed facts. Conflicts stay in the state as weighted cases. Queries are designed to return a proof trace, or \"unknown\" with a window to inspect next. A root-cause-guided agent and recursive self-improvement rounds are designed to repair rules, the ontology and the graph parser. We tested the system on nine pre-registered streams from three public scenes. Deciding instead of rewriting left fewer wrong regions in the state (6.1 vs. 8.8 on average). This held in every scene in all six runs. Deciding also needed about 4 output tokens per window instead of 752. Rule checks kept the state consistent but did not make it correct. About 90% of the remaining wrong regions triggered no consistency rule. Preliminary experiments suggest that checks against the observed spectrum find far more of these errors (60% vs. 9% at matched false alarms, in two of three scenes). Consistency is therefore not correctness. A self-learning world model needs checks grounded in evidence and actions that repair errors.",
+      "published": "2026-12-29T12:29:15Z",
+      "updated": "2026-12-29T12:29:15Z",
+      "arxiv_id": "2612.46500v1",
+      "abs_url": "http://arxiv.org/abs/2612.46500v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46500v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": "Technical report. 22 pages, 3 figures, 9 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像描述与视觉推理",
+        "视觉-语言模型",
+        "高光谱/多光谱"
+      ],
+      "topic": "图像描述与视觉推理",
+      "score": 5,
+      "anchor_terms": [
+        "hyperspectral image"
+      ],
+      "matched_terms": [
+        "hyperspectral",
+        "hyperspectral image",
+        "scene graph",
+        "VLM"
+      ],
+      "title_zh": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results",
+      "summary_zh": "Hyperspectral data are scarce and costly to label. Building an end-to-end model for every new scene is therefore expensive. This report describes the design and an initial implementation of a self-learning logical world model for hyperspectral image analysis. The model keeps an explicit, revisable picture of the scene. A hyperspectral vision-language model (VLM) reads each image window and writes a small scene graph. Code converts the graph into propositions that are true, false or unknown and carry a probability. A knowledge layer stores a land-cover ontology and first-order rules that are hand-written or mined. It also holds a Markov logic network (MLN), a Bayesian memory for each region and a spectral knowledge bank. For each new detection, a language model answers one closed multiple-choice question instead of rewriting the state. Rules are checked only around changed facts. Conflicts stay in the state as weighted cases. Queries are designed to return a proof trace, or \"unknown\" with a window to inspect next. A root-cause-guided agent and recursive self-improvement rounds are designed to repair rules, the ontology and the graph parser. We tested the system on nine pre-registered streams from three public scenes. Deciding instead of rewriting left fewer wrong regions in the state (6.1 vs. 8.8 on average). This held in every scene in all six runs. Deciding also needed about 4 output tokens per window instead of 752. Rule checks kept the state consistent but did not make it correct. About 90% of the remaining wrong regions triggered no consistency rule. Preliminary experiments suggest that checks against the observed spectrum find far more of these errors (60% vs. 9% at matched false alarms, in two of three scenes). Consistency is therefore not correctness. A self-learning world model needs checks grounded in evidence and actions that repair errors."
+    },
+    {
+      "title": "Augmented Satellite Image Change Detection with Disentangled Invertible Networks",
+      "authors": [
+        "Hichem Sahbi"
+      ],
+      "summary": "This paper introduces a label-efficient data augmentation framework for satellite image change detection based on disentangled invertible neural networks. To maximize the utility of scarce labeled data, our framework projects bi-temporal imagery from an input (ambient) space into a structured latent space decomposed into three distinct subspaces: relevant changes, irrelevant variations, and invariant scene content. Leveraging exact invertibility and causal conditioning, we introduce two targeted augmentation operators strictly within the change subspaces while preserving the intrinsic scene content: (i) adversarial perturbation, which synthesizes hard samples to refine the learned change detection criteria, and (ii) crossover, which swaps invariant scene representations across samples to transfer observed changes onto new bi-temporal scenes. Mapping these augmented latent representations back into the ambient space substantially enriches the training distribution while preserving ground-truth labels. Extensive experiments on challenging change detection data demonstrate that our approach outperforms baselines and related methods.",
+      "published": "2026-12-29T11:41:17Z",
+      "updated": "2026-12-29T11:41:17Z",
+      "arxiv_id": "2612.46438v1",
+      "abs_url": "http://arxiv.org/abs/2612.46438v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46438v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "变化检测",
+        "无监督与弱监督",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "变化检测",
+      "score": 6,
+      "anchor_terms": [
+        "change detection",
+        "satellite image",
+        "temporal"
+      ],
+      "matched_terms": [
+        "change detection",
+        "satellite",
+        "satellite image",
+        "temporal"
+      ],
+      "title_zh": "Augmented Satellite Image Change Detection with Disentangled Invertible Networks",
+      "summary_zh": "This paper introduces a label-efficient data augmentation framework for satellite image change detection based on disentangled invertible neural networks. To maximize the utility of scarce labeled data, our framework projects bi-temporal imagery from an input (ambient) space into a structured latent space decomposed into three distinct subspaces: relevant changes, irrelevant variations, and invariant scene content. Leveraging exact invertibility and causal conditioning, we introduce two targeted augmentation operators strictly within the change subspaces while preserving the intrinsic scene content: (i) adversarial perturbation, which synthesizes hard samples to refine the learned change detection criteria, and (ii) crossover, which swaps invariant scene representations across samples to transfer observed changes onto new bi-temporal scenes. Mapping these augmented latent representations back into the ambient space substantially enriches the training distribution while preserving ground-truth labels. Extensive experiments on challenging change detection data demonstrate that our approach outperforms baselines and related methods."
+    }
+  ]
+}
