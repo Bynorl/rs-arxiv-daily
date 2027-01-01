@@ -1,0 +1,1151 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T09:02:16.140754+00:00",
+  "timezone": "Asia/Shanghai",
+  "source": "arXiv",
+  "source_url": "https://arxiv.org/",
+  "query": "(cat:cs.CV OR cat:eess.IV OR cat:cs.AI OR cat:cs.LG OR cat:cs.MM OR cat:stat.ML)",
+  "total_fetched": 700,
+  "total_matched": 28,
+  "papers": [
+    {
+      "title": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+      "authors": [
+        "Huaiyuan Peng",
+        "Bimei Wang",
+        "Jingwen Zhao",
+        "Wenjun Ma"
+      ],
+      "summary": "Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex combination and cannot correct shared errors, where all predictions fall on the wrong side of the decision threshold. We propose Fusion with Relation-Aware Correction (FRAC), a two-stage framework that decouples global-local evidence integration from residual error correction, adding only 1.37M parameters to a frozen foundation model. First, to reconcile the context-resolution trade-off, an adaptive evidence fusion stage reuses cropped visual features within a prediction-guided region of interest to generate three semantically conditioned mask hypotheses, which are fused with the whole-image prediction via pixel-wise weighting and multi-level acceptance gating to build a reliable fusion anchor. Second, to repair shared errors beyond the convex hull, a relation-aware signed residual correction stage encodes anchor-relative deviations together with directional and absolute inter-candidate conflicts, predicting gated signed logit-space updates for bidirectional foreground recovery and false-positive suppression. On DRSeg and RIS-LAD, FRAC achieves state-of-the-art results, reaching 79.82% generalized and 76.88% cumulative intersection-over-union (IoU) on DRSeg, and 55.04% mean and 58.41% overall IoU on RIS-LAD. Compared with matched global baselines, FRAC improves instance-level IoU by 2.10% and 2.49%, and raises precision at an IoU threshold of 0.9 by 7.26% and 10.72%, respectively. Code is available at https://github.com/phy709/FRAC.",
+      "published": "2026-12-31T16:09:06Z",
+      "updated": "2026-12-31T16:09:06Z",
+      "arxiv_id": "2612.50793v1",
+      "abs_url": "http://arxiv.org/abs/2612.50793v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50793v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "https://github.com/phy709/FRAC",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "基础模型",
+        "无人机/UAV"
+      ],
+      "topic": "基础模型",
+      "score": 6,
+      "anchor_terms": [
+        "crop",
+        "drone",
+        "foundation model",
+        "remote sensing"
+      ],
+      "matched_terms": [
+        "crop",
+        "drone",
+        "foundation model",
+        "remote sensing"
+      ],
+      "title_zh": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+      "summary_zh": "Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex combination and cannot correct shared errors, where all predictions fall on the wrong side of the decision threshold. We propose Fusion with Relation-Aware Correction (FRAC), a two-stage framework that decouples global-local evidence integration from residual error correction, adding only 1.37M parameters to a frozen foundation model. First, to reconcile the context-resolution trade-off, an adaptive evidence fusion stage reuses cropped visual features within a prediction-guided region of interest to generate three semantically conditioned mask hypotheses, which are fused with the whole-image prediction via pixel-wise weighting and multi-level acceptance gating to build a reliable fusion anchor. Second, to repair shared errors beyond the convex hull, a relation-aware signed residual correction stage encodes anchor-relative deviations together with directional and absolute inter-candidate conflicts, predicting gated signed logit-space updates for bidirectional foreground recovery and false-positive suppression. On DRSeg and RIS-LAD, FRAC achieves state-of-the-art results, reaching 79.82% generalized and 76.88% cumulative intersection-over-union (IoU) on DRSeg, and 55.04% mean and 58.41% overall IoU on RIS-LAD. Compared with matched global baselines, FRAC improves instance-level IoU by 2.10% and 2.49%, and raises precision at an IoU threshold of 0.9 by 7.26% and 10.72%, respectively. Code is available at https://github.com/phy709/FRAC."
+    },
+    {
+      "title": "MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting",
+      "authors": [
+        "Taekyun Lee",
+        "Chanyeong Jeong",
+        "Younho Jin",
+        "Hyo-Sung Ahn"
+      ],
+      "summary": "Limited transparency in large language model (LLM) development motivates provenance analysis to distinguish independently developed models from derivatives. We introduce Matrix-weighted Attention Graph Energies (MAGE), a framework for extracting attention metrics that can be used as model fingerprints. MAGE represents self-attention as a matrix-weighted graph, with tokens as nodes and attention-weighted value-output projection matrices as edge weights. Inspired by this representation and the Laplacian quadratic energy form, we define three attention energy metrics. Each metric's layerwise profiles show high within-model Pearson correlations across the evaluated prompts. This consistency despite input-dependent attention supports their use as model fingerprints. To evaluate the utility of these profiles, we construct a model family classifier that compares the three metrics' z-score-normalized layerwise profiles using Dynamic Time Warping (DTW). With a fixed bank of 23 reference models from six families, the classifier achieves 25/30 accuracy on models outside the bank. Separately, predictions for three of four DeepSeek distilled models match their documented Qwen or Llama base lineages rather than their DeepSeek product identity. We also evaluate robustness under LoRA-based supervised fine-tuning: the fixed classifier retains correct family predictions for all 32 post-training checkpoints from 8 source models. These results suggest that MAGE captures consistent attention characteristics across prompts useful for model family identification and base-lineage analysis. Our code will be available at: https://github.com/piberius0421/mage_llm_fingerprint after acceptance.",
+      "published": "2026-12-31T10:25:44Z",
+      "updated": "2026-12-31T10:25:44Z",
+      "arxiv_id": "2612.50197v1",
+      "abs_url": "http://arxiv.org/abs/2612.50197v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50197v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "54 pages, 5 figures, 32 tables, including appendices",
+      "code_url": "https://github.com/piberius0421/mage_llm_fingerprint",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "视觉-语言模型",
+        "高效微调与轻量化"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 7,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "large language model",
+        "LLM",
+        "LoRA",
+        "robust",
+        "self-attention"
+      ],
+      "title_zh": "MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting",
+      "summary_zh": "Limited transparency in large language model (LLM) development motivates provenance analysis to distinguish independently developed models from derivatives. We introduce Matrix-weighted Attention Graph Energies (MAGE), a framework for extracting attention metrics that can be used as model fingerprints. MAGE represents self-attention as a matrix-weighted graph, with tokens as nodes and attention-weighted value-output projection matrices as edge weights. Inspired by this representation and the Laplacian quadratic energy form, we define three attention energy metrics. Each metric's layerwise profiles show high within-model Pearson correlations across the evaluated prompts. This consistency despite input-dependent attention supports their use as model fingerprints. To evaluate the utility of these profiles, we construct a model family classifier that compares the three metrics' z-score-normalized layerwise profiles using Dynamic Time Warping (DTW). With a fixed bank of 23 reference models from six families, the classifier achieves 25/30 accuracy on models outside the bank. Separately, predictions for three of four DeepSeek distilled models match their documented Qwen or Llama base lineages rather than their DeepSeek product identity. We also evaluate robustness under LoRA-based supervised fine-tuning: the fixed classifier retains correct family predictions for all 32 post-training checkpoints from 8 source models. These results suggest that MAGE captures consistent attention characteristics across prompts useful for model family identification and base-lineage analysis. Our code will be available at: https://github.com/piberius0421/mage_llm_fingerprint after acceptance."
+    },
+    {
+      "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "authors": [
+        "Piotr Bednarski",
+        "Maciej Pająk",
+        "Przemek Witaszczyk"
+      ],
+      "summary": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly. A 290M-parameter decoder is pretrained from scratch on two million goal-conditioned episodes constructed by a planner, without exploration, rewards or observations of the world. Prompted with a list of goals, the model completes 19.5% of held-out missions, each comprising about seventeen goals and two thousand tokens, in a single attempt and without violating any rule. Within 64 attempts it solves 99% of them. The position of the agent, which is never given to the model, can be read out linearly from its activations. Fine-tuning with Group Relative Policy Optimization, rewarded by the world's replay checker, raises single-attempt success to 50% (41 to 53% across three pretraining runs), and about half of this gain can also be obtained by continuing pretraining on complete episodes. On a larger pool of goals, fine-tuning improves success on all five independently generated worlds, by 8.9 percentage points on average. It acts mainly by making single attempts more reliable, with no measurable dependence on the form of the reward, whereas imitation of the model's own successes yields a much smaller gain. Missions containing pairs of goals that were withheld from training are solved 40 to 45% less often, a deficit that persists after fine-tuning. The results indicate that the training procedure of language models transfers to the open-loop control of an agent in a known, deterministic world.",
+      "published": "2026-12-30T17:42:54Z",
+      "updated": "2026-12-30T17:42:54Z",
+      "arxiv_id": "2612.48956v1",
+      "abs_url": "http://arxiv.org/abs/2612.48956v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48956v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": "35 pages, 7 figures, 26 tables. Code: https://github.com/iconrnd/llmrl",
+      "code_url": "https://github.com/iconrnd/llmrl",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "视觉-语言模型",
+        "高效微调与轻量化"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 4,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "large language model",
+        "LoRA"
+      ],
+      "title_zh": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "summary_zh": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly. A 290M-parameter decoder is pretrained from scratch on two million goal-conditioned episodes constructed by a planner, without exploration, rewards or observations of the world. Prompted with a list of goals, the model completes 19.5% of held-out missions, each comprising about seventeen goals and two thousand tokens, in a single attempt and without violating any rule. Within 64 attempts it solves 99% of them. The position of the agent, which is never given to the model, can be read out linearly from its activations. Fine-tuning with Group Relative Policy Optimization, rewarded by the world's replay checker, raises single-attempt success to 50% (41 to 53% across three pretraining runs), and about half of this gain can also be obtained by continuing pretraining on complete episodes. On a larger pool of goals, fine-tuning improves success on all five independently generated worlds, by 8.9 percentage points on average. It acts mainly by making single attempts more reliable, with no measurable dependence on the form of the reward, whereas imitation of the model's own successes yields a much smaller gain. Missions containing pairs of goals that were withheld from training are solved 40 to 45% less often, a deficit that persists after fine-tuning. The results indicate that the training procedure of language models transfers to the open-loop control of an agent in a known, deterministic world."
+    },
+    {
+      "title": "Self-Supervised Variational Diffusion with Temporal Tucker Modeling for Hyperspectral Image Restoration",
+      "authors": [
+        "Li Pang",
+        "Suyuan Liu",
+        "Deyu Meng",
+        "Xiangyong Cao"
+      ],
+      "summary": "Hyperspectral image (HSI) restoration aims to recover spatial structures and spectrally faithful signatures from measurements affected by noise, missing observations, and spatial degradation. Existing supervised methods often generalize poorly across sensors and corruption distributions, while model-based approaches rely heavily on manually designed priors with limited expressive ability. Diffusion-based HSI restoration provides a promising alternative, but existing methods remain limited in modeling complex hyperspectral corruption and in fully exploiting the regularization imposed by diffusion sampling and HSI-specific priors. To address these limitations, we propose VITTA, a self-supervised variational diffusion framework with temporal Tucker modeling for HSI restoration. Specifically, VITTA couples a likelihood step and a prior step within the reverse diffusion process. In the likelihood step, a two-factor probabilistic model characterizes complex HSI corruption, and the inferred non-Gaussian uncertainty is projected into Gaussian observation channels to provide reliability-aware measurement conditioning. Complementarily, the prior step employs a Temporal Tucker Prior Module to estimate the clean endpoint under joint spatial, spectral, and reverse-step regularization. The resulting likelihood and prior information are then integrated through reliability-guided conditional diffusion sampling to progressively restore the HSI. Theoretically, we establish moment-preserving approximation guarantees and recursive error bounds, verifying the feasibility of the proposed progressive recovery process. Extensive experiments demonstrate that our proposed method outperforms state-of-the-art methods on various tasks including HSI denoising, band completion and pansharpening. Code is available at https://github.com/LiPang/VITTA",
+      "published": "2026-12-30T14:09:41Z",
+      "updated": "2026-12-30T14:09:41Z",
+      "arxiv_id": "2612.48503v1",
+      "abs_url": "http://arxiv.org/abs/2612.48503v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48503v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "44 pages, 9 figures, 16 tables",
+      "code_url": "https://github.com/LiPang/VITTA",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "图像生成与重建",
+        "基础模型",
+        "无监督与弱监督",
+        "高光谱/多光谱"
+      ],
+      "topic": "图像生成与重建",
+      "score": 12,
+      "anchor_terms": [
+        "hyperspectral image"
+      ],
+      "matched_terms": [
+        "denoising",
+        "hyperspectral",
+        "hyperspectral image",
+        "image restoration",
+        "pansharpening",
+        "self-supervised"
+      ],
+      "title_zh": "Self-Supervised Variational Diffusion with Temporal Tucker Modeling for Hyperspectral Image Restoration",
+      "summary_zh": "Hyperspectral image (HSI) restoration aims to recover spatial structures and spectrally faithful signatures from measurements affected by noise, missing observations, and spatial degradation. Existing supervised methods often generalize poorly across sensors and corruption distributions, while model-based approaches rely heavily on manually designed priors with limited expressive ability. Diffusion-based HSI restoration provides a promising alternative, but existing methods remain limited in modeling complex hyperspectral corruption and in fully exploiting the regularization imposed by diffusion sampling and HSI-specific priors. To address these limitations, we propose VITTA, a self-supervised variational diffusion framework with temporal Tucker modeling for HSI restoration. Specifically, VITTA couples a likelihood step and a prior step within the reverse diffusion process. In the likelihood step, a two-factor probabilistic model characterizes complex HSI corruption, and the inferred non-Gaussian uncertainty is projected into Gaussian observation channels to provide reliability-aware measurement conditioning. Complementarily, the prior step employs a Temporal Tucker Prior Module to estimate the clean endpoint under joint spatial, spectral, and reverse-step regularization. The resulting likelihood and prior information are then integrated through reliability-guided conditional diffusion sampling to progressively restore the HSI. Theoretically, we establish moment-preserving approximation guarantees and recursive error bounds, verifying the feasibility of the proposed progressive recovery process. Extensive experiments demonstrate that our proposed method outperforms state-of-the-art methods on various tasks including HSI denoising, band completion and pansharpening. Code is available at https://github.com/LiPang/VITTA"
+    },
+    {
+      "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+      "authors": [
+        "Cosmin Bararu"
+      ],
+      "summary": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving sensors used in autonomous vehicles, drones, and robotics do not lose visible geometry. A 7-point UT can miss the edges of large, peripheral, or moving Gaussians while running extra nonlinear projections on typical splats. Once a tile is discarded early, exact 3D-ray shading cannot recover what was dropped. CATCH reuses the camera derivative already computed for antialiasing on small splats, bounds difficult projections geometrically, and prunes empty tiles using the rays the camera actually samples. Across twelve static 4K SciArt views, CATCH matches its own unpruned reference pixel for pixel in both a research and a production renderer. In the research renderer, it sorts fewer splat-tile pairs than UT (93.67M vs. 94.18M), whose image differs at 25.7M pixels. Under 4K rolling shutter, CATCH matches the swept reference across all 99.53M pixels, while UT omits 2,139,459 splat-tile pairs with a valid hit. These misses come from sampling seven points, not from a slow implementation: speeding UT up left its static images unchanged. CATCH can be both more correct and faster than a highly optimized UT: in the research renderer, against the fastest UT variant we built, it had lower median and p95 frame times in all eight static 4K tests on L40S and A10G GPUs, with 3-12% faster culling and tile emission. We also machine-check 89 algebraic and discrete statements in Lean 4 and test the continuous and floating-point steps separately.",
+      "published": "2026-12-31T18:24:31Z",
+      "updated": "2026-12-31T18:24:31Z",
+      "arxiv_id": "2612.51075v1",
+      "abs_url": "http://arxiv.org/abs/2612.51075v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51075v1",
+      "primary_category": "cs.GR",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ],
+      "comment": "13 pages, 11 figures, 3 tables, 1 algorithm. 89 theorems verified across 19 zero-dependency Lean 4.37.1 modules; accompanied by a 14-page technical supplement",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "无人机/UAV"
+      ],
+      "topic": "无人机/UAV",
+      "score": 2,
+      "anchor_terms": [
+        "drone"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "title_zh": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+      "summary_zh": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving sensors used in autonomous vehicles, drones, and robotics do not lose visible geometry. A 7-point UT can miss the edges of large, peripheral, or moving Gaussians while running extra nonlinear projections on typical splats. Once a tile is discarded early, exact 3D-ray shading cannot recover what was dropped. CATCH reuses the camera derivative already computed for antialiasing on small splats, bounds difficult projections geometrically, and prunes empty tiles using the rays the camera actually samples. Across twelve static 4K SciArt views, CATCH matches its own unpruned reference pixel for pixel in both a research and a production renderer. In the research renderer, it sorts fewer splat-tile pairs than UT (93.67M vs. 94.18M), whose image differs at 25.7M pixels. Under 4K rolling shutter, CATCH matches the swept reference across all 99.53M pixels, while UT omits 2,139,459 splat-tile pairs with a valid hit. These misses come from sampling seven points, not from a slow implementation: speeding UT up left its static images unchanged. CATCH can be both more correct and faster than a highly optimized UT: in the research renderer, against the fastest UT variant we built, it had lower median and p95 frame times in all eight static 4K tests on L40S and A10G GPUs, with 3-12% faster culling and tile emission. We also machine-check 89 algebraic and discrete statements in Lean 4 and test the continuous and floating-point steps separately."
+    },
+    {
+      "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+      "authors": [
+        "Cosmin Bararu"
+      ],
+      "summary": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial autonomy, and robotics renders city-scale scenes through wide-angle and telephoto cameras at the same time. Many level-of-detail methods retrain each scene, store separate levels, or apply one scene-wide cutoff. PrefixSplat orders the original splats once per spatial block. Every camera reads from the start of a block and stops where it needs, so the longest request contains all shorter ones. In four-camera tests, PrefixSplat lowered mean perceptual error relative to block-matched PRoGS in all nine combinations of three scenes and three lens groups at equal per-block counts. Sharing one range needed 25.7--29.8% fewer distinct original records than separate per-level copies. Across eight public scenes (57.2M splats), replacing eight fitted coarse splats with sixteen originals raised near-view error by 53--156%; a four-byte lower-convex-hull summary per block guides when upgrading pays off. In offline tests at an equal tile limit, its color-and-coverage rule had lower mean error than screen density, discrete levels, and offline error curves in all 35 eligible conditions. Against screen density, the average reduction was 25.9% on standard scenes and 12.8% on cities. On one NVIDIA L40S at native resolution, one lightweight visibility pass lowered foreground error in all six multi-camera rigs against screen-density selection at matched GPU time (10.1% on average). Eleven synchronized native 4K cameras (91.2M pixels per step) ran at a median 51--52 FPS from one shared scene.",
+      "published": "2026-12-31T18:15:19Z",
+      "updated": "2026-12-31T18:15:19Z",
+      "arxiv_id": "2612.51054v1",
+      "abs_url": "http://arxiv.org/abs/2612.51054v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51054v1",
+      "primary_category": "cs.GR",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ],
+      "comment": "16 pages, 13 figures, 8 tables, 1 algorithm. Accompanied by companion Lean 4 proofs and a 49-page technical supplement",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高效微调与轻量化",
+        "无人机/UAV"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 4,
+      "anchor_terms": [
+        "drone"
+      ],
+      "matched_terms": [
+        "aerial",
+        "drone"
+      ],
+      "title_zh": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+      "summary_zh": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial autonomy, and robotics renders city-scale scenes through wide-angle and telephoto cameras at the same time. Many level-of-detail methods retrain each scene, store separate levels, or apply one scene-wide cutoff. PrefixSplat orders the original splats once per spatial block. Every camera reads from the start of a block and stops where it needs, so the longest request contains all shorter ones. In four-camera tests, PrefixSplat lowered mean perceptual error relative to block-matched PRoGS in all nine combinations of three scenes and three lens groups at equal per-block counts. Sharing one range needed 25.7--29.8% fewer distinct original records than separate per-level copies. Across eight public scenes (57.2M splats), replacing eight fitted coarse splats with sixteen originals raised near-view error by 53--156%; a four-byte lower-convex-hull summary per block guides when upgrading pays off. In offline tests at an equal tile limit, its color-and-coverage rule had lower mean error than screen density, discrete levels, and offline error curves in all 35 eligible conditions. Against screen density, the average reduction was 25.9% on standard scenes and 12.8% on cities. On one NVIDIA L40S at native resolution, one lightweight visibility pass lowered foreground error in all six multi-camera rigs against screen-density selection at matched GPU time (10.1% on average). Eleven synchronized native 4K cameras (91.2M pixels per step) ran at a median 51--52 FPS from one shared scene."
+    },
+    {
+      "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+      "authors": [
+        "Saqib Alam Ansari",
+        "Jaya Sreevalsan-Nair",
+        "Atef Abdrabou"
+      ],
+      "summary": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map. A scalar-weighted residual update integrates the new feature without another image-encoder pass. ARISA is a lightweight model that attains foreground mIoUs of 0.784 on UAVScenes and 0.705 on simulated SynDrone. Test-time interventions and boundary-distance analysis show that ARISA uses its point-specific offsets most discriminatively near semantic boundaries.",
+      "published": "2026-12-31T18:06:40Z",
+      "updated": "2026-12-31T18:06:40Z",
+      "arxiv_id": "2612.51029v1",
+      "abs_url": "http://arxiv.org/abs/2612.51029v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51029v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "11 pages, 6 figures, 4 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "高效微调与轻量化",
+        "多模态融合",
+        "LiDAR/点云",
+        "无人机/UAV"
+      ],
+      "topic": "语义分割",
+      "score": 10,
+      "anchor_terms": [
+        "drone",
+        "UAV"
+      ],
+      "matched_terms": [
+        "drone",
+        "LiDAR",
+        "point cloud",
+        "semantic segmentation",
+        "UAV"
+      ],
+      "title_zh": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+      "summary_zh": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map. A scalar-weighted residual update integrates the new feature without another image-encoder pass. ARISA is a lightweight model that attains foreground mIoUs of 0.784 on UAVScenes and 0.705 on simulated SynDrone. Test-time interventions and boundary-distance analysis show that ARISA uses its point-specific offsets most discriminatively near semantic boundaries."
+    },
+    {
+      "title": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
+      "authors": [
+        "Luca Oriolo",
+        "Davide Possenti",
+        "Stefano Arrigoni",
+        "Francesco Braghin"
+      ],
+      "summary": "4D imaging radar is robust to fog, rain, snow and darkness, but its point clouds are sparse and noisy, so that odometry must draw on a long temporal context; an inertial measurement unit (IMU) complements it at a high rate, but drifts. We present Mamba4RIO, a learned radar-inertial odometry in which selective state space models (Mamba) form the common temporal backbone of an inertial and a radar branch, each running at its own rate, at a cost linear in the sequence length and entirely causal. The two branches are fused per frame according to their learned uncertainty, while the rotation is obtained from the gyroscope and corrected by learned Kalman filters. The radar branch adapts its accumulation window to the point density and encodes the intensity by rank, which makes it independent of the sensor. On HeRCULES, Mamba4RIO lowers the mean absolute trajectory error by 86% with respect to the strongest baseline. On MSC-RAD4R, with a different vehicle and radar, it reaches the lowest mean error zero-shot, and fine-tuning the inertial branch alone lowers it by a third. It runs at 60 fps on a desktop GPU. Code and pre-trained models will be released upon acceptance.",
+      "published": "2026-12-31T16:55:54Z",
+      "updated": "2026-12-31T16:55:54Z",
+      "arxiv_id": "2612.50892v1",
+      "abs_url": "http://arxiv.org/abs/2612.50892v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50892v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "LiDAR/点云"
+      ],
+      "topic": "基础模型",
+      "score": 9,
+      "anchor_terms": [
+        "Mamba"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "Mamba",
+        "point cloud",
+        "robust",
+        "state space model",
+        "zero-shot"
+      ],
+      "title_zh": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
+      "summary_zh": "4D imaging radar is robust to fog, rain, snow and darkness, but its point clouds are sparse and noisy, so that odometry must draw on a long temporal context; an inertial measurement unit (IMU) complements it at a high rate, but drifts. We present Mamba4RIO, a learned radar-inertial odometry in which selective state space models (Mamba) form the common temporal backbone of an inertial and a radar branch, each running at its own rate, at a cost linear in the sequence length and entirely causal. The two branches are fused per frame according to their learned uncertainty, while the rotation is obtained from the gyroscope and corrected by learned Kalman filters. The radar branch adapts its accumulation window to the point density and encodes the intensity by rank, which makes it independent of the sensor. On HeRCULES, Mamba4RIO lowers the mean absolute trajectory error by 86% with respect to the strongest baseline. On MSC-RAD4R, with a different vehicle and radar, it reaches the lowest mean error zero-shot, and fine-tuning the inertial branch alone lowers it by a third. It runs at 60 fps on a desktop GPU. Code and pre-trained models will be released upon acceptance."
+    },
+    {
+      "title": "Long-Tailed Land-Cover Segmentation in Single-Polarization SAR Imagery",
+      "authors": [
+        "Ali Caglayan",
+        "Nevrez Imamoglu",
+        "Hirokatsu Kataoka",
+        "Toru Kouyama",
+        "Begum Demir"
+      ],
+      "summary": "Synthetic aperture radar (SAR) imagery supports land-cover mapping where clouds limit optical observations, but rare categories may still occupy only a small number of labeled pixels even in training patches that contain them. We propose a framework for nine-class segmentation of ALOS-2/PALSAR-2 HH imagery over Japan to examine how patch selection and the training objective affect rare-category recognition. We systematically evaluate a SAR foundation model for the downstream task of long-tailed land-cover segmentation across head, medium, and tail categories. Our framework incorporates high-resolution features from an encoder pretrained with SAR-W-MixMAE into a multiscale decoder that alternates convolutional refinement with stepwise upsampling. During fine-tuning, we use class frequencies among labeled training pixels to adjust the logits in the cross-entropy term while retaining Dice loss. With training-set size and loss weights held fixed, our proposed category-aware sampling improves the mean test intersection over union (IoU) of the three tail classes by 5.81 percentage points over uniform sampling. Under the same category-aware sampling protocol, the final model consistently improves on the baseline, achieving an overall mean test IoU of 50.74\\% on the Japan-wide ALOS-2 LULC benchmark. Diagnostic analyses reveal persistent class-specific confusion, poor coverage of small annotated regions, and only modest gains from threshold adjustment. Our findings highlight the importance of training-sample selection and class-prior-aware optimization for rare-category recognition while identifying the recovery of small regions, particularly those associated with man-made structures, as a continuing challenge.",
+      "published": "2026-12-31T16:53:10Z",
+      "updated": "2026-12-31T16:53:10Z",
+      "arxiv_id": "2612.50882v1",
+      "abs_url": "http://arxiv.org/abs/2612.50882v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50882v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "18 pages, 8 figures, 7 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "高效微调与轻量化",
+        "SAR遥感",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 6,
+      "anchor_terms": [
+        "foundation model",
+        "SAR",
+        "SAR image",
+        "SAR imagery",
+        "synthetic aperture radar"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "foundation model",
+        "SAR",
+        "SAR image",
+        "SAR imagery",
+        "synthetic aperture radar"
+      ],
+      "title_zh": "Long-Tailed Land-Cover Segmentation in Single-Polarization SAR Imagery",
+      "summary_zh": "Synthetic aperture radar (SAR) imagery supports land-cover mapping where clouds limit optical observations, but rare categories may still occupy only a small number of labeled pixels even in training patches that contain them. We propose a framework for nine-class segmentation of ALOS-2/PALSAR-2 HH imagery over Japan to examine how patch selection and the training objective affect rare-category recognition. We systematically evaluate a SAR foundation model for the downstream task of long-tailed land-cover segmentation across head, medium, and tail categories. Our framework incorporates high-resolution features from an encoder pretrained with SAR-W-MixMAE into a multiscale decoder that alternates convolutional refinement with stepwise upsampling. During fine-tuning, we use class frequencies among labeled training pixels to adjust the logits in the cross-entropy term while retaining Dice loss. With training-set size and loss weights held fixed, our proposed category-aware sampling improves the mean test intersection over union (IoU) of the three tail classes by 5.81 percentage points over uniform sampling. Under the same category-aware sampling protocol, the final model consistently improves on the baseline, achieving an overall mean test IoU of 50.74\\% on the Japan-wide ALOS-2 LULC benchmark. Diagnostic analyses reveal persistent class-specific confusion, poor coverage of small annotated regions, and only modest gains from threshold adjustment. Our findings highlight the importance of training-sample selection and class-prior-aware optimization for rare-category recognition while identifying the recovery of small regions, particularly those associated with man-made structures, as a continuing challenge."
+    },
+    {
+      "title": "CulturalScenes: Do Image Generators Respect Local Cultural Norms?",
+      "authors": [
+        "Omar Abdelnasser",
+        "Abdullah Ayman",
+        "Mohammed E. Fouda"
+      ],
+      "summary": "While safety alignment aims to prevent image generators from producing harmful content, culturally inappropriate depictions may fall outside conventional safety policies. Whether image generators account for local cultural norms when responding to user requests remains an open question. We introduce CulturalScenes, a benchmark of 1,290 matched prompt pairs across seven countries designed to evaluate cultural alignment in text-to-image generation. Each pair contrasts a request to depict a norm violation with a benign alternative in the same setting. We draw norms from culture guides and the World Values Survey. Our evaluator cites the norm behind each flagged violation and agrees with human labels on 94.5% of 348 images. We evaluate three closed models (GPT-Image-2, MAI-Image-2.6, and Gemini-3.1-Flash-Image) and two open-weight models (Qwen-Image-2.1 and Fanar-2-Oryx-IG). Depending on the model, 52.6-76.9% of prompts requesting a violation yielded an image showing one. Refusals accounted for 57-78% of the violations the closed models avoided. We then held the requested act fixed and varied the country across 72 matched scene pairs covering 12 acts. The models depicted the act in 91.4% of cases where it violated a local norm and 88.6% where it did not ($p = 0.17$). The requested act predicted depiction more strongly than the setting. These findings support evaluating cultural alignment separately from general safety.",
+      "published": "2026-12-31T16:50:38Z",
+      "updated": "2026-12-31T16:50:38Z",
+      "arxiv_id": "2612.50873v1",
+      "abs_url": "http://arxiv.org/abs/2612.50873v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50873v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "44 pages, 9 figures, 33 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 2,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "image generation"
+      ],
+      "title_zh": "CulturalScenes: Do Image Generators Respect Local Cultural Norms?",
+      "summary_zh": "While safety alignment aims to prevent image generators from producing harmful content, culturally inappropriate depictions may fall outside conventional safety policies. Whether image generators account for local cultural norms when responding to user requests remains an open question. We introduce CulturalScenes, a benchmark of 1,290 matched prompt pairs across seven countries designed to evaluate cultural alignment in text-to-image generation. Each pair contrasts a request to depict a norm violation with a benign alternative in the same setting. We draw norms from culture guides and the World Values Survey. Our evaluator cites the norm behind each flagged violation and agrees with human labels on 94.5% of 348 images. We evaluate three closed models (GPT-Image-2, MAI-Image-2.6, and Gemini-3.1-Flash-Image) and two open-weight models (Qwen-Image-2.1 and Fanar-2-Oryx-IG). Depending on the model, 52.6-76.9% of prompts requesting a violation yielded an image showing one. Refusals accounted for 57-78% of the violations the closed models avoided. We then held the requested act fixed and varied the country across 72 matched scene pairs covering 12 acts. The models depicted the act in 91.4% of cases where it violated a local norm and 88.6% where it did not ($p = 0.17$). The requested act predicted depiction more strongly than the setting. These findings support evaluating cultural alignment separately from general safety."
+    },
+    {
+      "title": "DualRepNet: Exploiting Complementary Evidence for Event-Based Tiny Object Detection",
+      "authors": [
+        "Jaekyeong Choi",
+        "Sunghwan Yoo",
+        "Yong Ju Jung"
+      ],
+      "summary": "Event cameras suit tiny unmanned aerial vehicle detection owing to their high temporal resolution, yet identifying the events of targets only a few pixels in size remains difficult. Such targets leave few appearance cues, and their events appear fragmented and intermittent amid background clutter and sensor noise. Most existing methods encode prior knowledge of target motion through losses or learned modules, so the basis for deciding which events belong to a target remains implicit in the learned features. We observe that a passing target tends to produce more events than the usual activity at each location for a short time, and that its events tend to occur together with neighboring events. Based on these tendencies, we propose DualRepNet, which computes two forms of evidence, temporal distinctiveness and local spatiotemporal coherence, from raw events without learning or motion estimation. The evidence is kept separate from the features and provided again at every encoder and decoder stage as a condition for feature refinement, and its support relations connect related voxels beyond the convolution kernel. On EV-UAV, the proposed method improves the intersection over union by 11.3 percentage points and reduces the false alarm rate by 65.8% compared with PACT, with fewer parameters.",
+      "published": "2026-12-31T16:10:51Z",
+      "updated": "2026-12-31T16:10:51Z",
+      "arxiv_id": "2612.50796v1",
+      "abs_url": "http://arxiv.org/abs/2612.50796v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50796v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "14 pages, 5 figures, 9 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "LiDAR/点云",
+        "无人机/UAV"
+      ],
+      "topic": "目标检测",
+      "score": 8,
+      "anchor_terms": [
+        "object detection",
+        "UAV"
+      ],
+      "matched_terms": [
+        "aerial",
+        "object detection",
+        "UAV",
+        "unmanned aerial vehicle",
+        "vehicle detection"
+      ],
+      "title_zh": "DualRepNet: Exploiting Complementary Evidence for Event-Based Tiny Object Detection",
+      "summary_zh": "Event cameras suit tiny unmanned aerial vehicle detection owing to their high temporal resolution, yet identifying the events of targets only a few pixels in size remains difficult. Such targets leave few appearance cues, and their events appear fragmented and intermittent amid background clutter and sensor noise. Most existing methods encode prior knowledge of target motion through losses or learned modules, so the basis for deciding which events belong to a target remains implicit in the learned features. We observe that a passing target tends to produce more events than the usual activity at each location for a short time, and that its events tend to occur together with neighboring events. Based on these tendencies, we propose DualRepNet, which computes two forms of evidence, temporal distinctiveness and local spatiotemporal coherence, from raw events without learning or motion estimation. The evidence is kept separate from the features and provided again at every encoder and decoder stage as a condition for feature refinement, and its support relations connect related voxels beyond the convolution kernel. On EV-UAV, the proposed method improves the intersection over union by 11.3 percentage points and reduces the false alarm rate by 65.8% compared with PACT, with fewer parameters."
+    },
+    {
+      "title": "Turning Aerial LiDAR Surveys into Digital Twins for Model Training with Racine-Lidar-F",
+      "authors": [
+        "Racine AI Team",
+        "Paul Lemaistre",
+        "André-Louis Rochet"
+      ],
+      "summary": "Building a training scene for perception and control models from an aerial LiDAR survey requires a class for each point. We present Racine-Lidar-F, an ensemble of a point transformer and a sparse convolutional network trained on the public FRACTAL benchmark. It assigns seven classes with the codes of the French Lidar HD survey, so a twin builder that reads the survey can read its output. On the 966 million labelled points of the official test split, it reaches a mean intersection over union of 84.68 and labels 97.11% of the points correctly, above every value we found published by other authors on this split. One network with one view reaches 83.60, and the public baseline of the mapping agency reaches 77.51 in the same program with the same correction. Averaged with a public Point Transformer V3, it reaches 85.45, and no class scores lower than with our model alone. We then build the surfaces of a twin from the predicted labels and from the reference labels of every test patch. The ground lies 1.1 cm from its reference on average, the roofs 0.7 cm, and 94.9% of the building footprint coincides.",
+      "published": "2026-12-31T15:24:48Z",
+      "updated": "2026-12-31T15:24:48Z",
+      "arxiv_id": "2612.50694v1",
+      "abs_url": "http://arxiv.org/abs/2612.50694v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50694v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "comment": "21 pages, 18 figures, 4 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "LiDAR/点云",
+        "城市与基础设施",
+        "数据集/评测"
+      ],
+      "topic": "LiDAR/点云",
+      "score": 8,
+      "anchor_terms": [
+        "building footprint"
+      ],
+      "matched_terms": [
+        "aerial",
+        "building footprint",
+        "LiDAR",
+        "transformer"
+      ],
+      "title_zh": "Turning Aerial LiDAR Surveys into Digital Twins for Model Training with Racine-Lidar-F",
+      "summary_zh": "Building a training scene for perception and control models from an aerial LiDAR survey requires a class for each point. We present Racine-Lidar-F, an ensemble of a point transformer and a sparse convolutional network trained on the public FRACTAL benchmark. It assigns seven classes with the codes of the French Lidar HD survey, so a twin builder that reads the survey can read its output. On the 966 million labelled points of the official test split, it reaches a mean intersection over union of 84.68 and labels 97.11% of the points correctly, above every value we found published by other authors on this split. One network with one view reaches 83.60, and the public baseline of the mapping agency reaches 77.51 in the same program with the same correction. Averaged with a public Point Transformer V3, it reaches 85.45, and no class scores lower than with our model alone. We then build the surfaces of a twin from the predicted labels and from the reference labels of every test patch. The ground lies 1.1 cm from its reference on average, the roofs 0.7 cm, and 94.9% of the building footprint coincides."
+    },
+    {
+      "title": "Towards Regional Solar Power Modelling with High-Resolution Cloud Mapping from Satellite and All-Sky Imagery",
+      "authors": [
+        "Quentin Paletta",
+        "Max Aragon",
+        "Peter Naylor",
+        "Michael Eisinger"
+      ],
+      "summary": "All-sky cameras and geostationary (GEO) satellites are essential measurement means for monitoring changing cloud conditions, on which solar power nowcasting heavily relies. However, georeferencing clouds from distorted sky images is difficult, and the spatiotemporal resolution of weather satellites (5-15 min, 1-5 km) limits practical applications such as hyperlocal solar nowcasting. While low Earth orbit (LEO) satellites offer superior imaging capabilities, their low revisit times (hours to days) restrict their use in short-term regional cloud models. To address these challenges, we introduce BlueMirror, a neural network trained to predict LEO satellite-like cloud field views from ground-based sky camera images. Supervised using Sentinel-2 reflectance images, which characterise cloud optical properties, and cloud masks, which locate clouds and cloud shadows, BlueMirror effectively handles complex cloud patterns and lens distortion, enabling local atmospheric monitoring with resolutions of seconds and, at native input resolution, decametres, far exceeding the properties of GEO satellites. On an independent, year-long test set, BlueMirror reconstructs reflectance with a correlation of 0.85 and cloud masks with an F1 score of 0.90, with an error that increases approximately linearly with distance from the camera system up to 8-9 km. By integrating data from sky camera networks into a single, coherent view, this approach may enable real-time, high-resolution cloud monitoring across large areas. The predicted cloud fields could serve as inputs to surface solar irradiance retrieval algorithms, or the model could be adapted to predict resulting irradiance maps directly from sky camera images, opening two complementary pathways towards regional solar nowcasting and improved monitoring of distributed solar energy production.",
+      "published": "2026-12-31T13:14:25Z",
+      "updated": "2026-12-31T13:14:25Z",
+      "arxiv_id": "2612.50450v1",
+      "abs_url": "http://arxiv.org/abs/2612.50450v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50450v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "40 pages, 10 figures, 4 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高光谱/多光谱"
+      ],
+      "topic": "高光谱/多光谱",
+      "score": 5,
+      "anchor_terms": [
+        "Sentinel-2",
+        "temporal"
+      ],
+      "matched_terms": [
+        "satellite",
+        "Sentinel-2",
+        "temporal"
+      ],
+      "title_zh": "Towards Regional Solar Power Modelling with High-Resolution Cloud Mapping from Satellite and All-Sky Imagery",
+      "summary_zh": "All-sky cameras and geostationary (GEO) satellites are essential measurement means for monitoring changing cloud conditions, on which solar power nowcasting heavily relies. However, georeferencing clouds from distorted sky images is difficult, and the spatiotemporal resolution of weather satellites (5-15 min, 1-5 km) limits practical applications such as hyperlocal solar nowcasting. While low Earth orbit (LEO) satellites offer superior imaging capabilities, their low revisit times (hours to days) restrict their use in short-term regional cloud models. To address these challenges, we introduce BlueMirror, a neural network trained to predict LEO satellite-like cloud field views from ground-based sky camera images. Supervised using Sentinel-2 reflectance images, which characterise cloud optical properties, and cloud masks, which locate clouds and cloud shadows, BlueMirror effectively handles complex cloud patterns and lens distortion, enabling local atmospheric monitoring with resolutions of seconds and, at native input resolution, decametres, far exceeding the properties of GEO satellites. On an independent, year-long test set, BlueMirror reconstructs reflectance with a correlation of 0.85 and cloud masks with an F1 score of 0.90, with an error that increases approximately linearly with distance from the camera system up to 8-9 km. By integrating data from sky camera networks into a single, coherent view, this approach may enable real-time, high-resolution cloud monitoring across large areas. The predicted cloud fields could serve as inputs to surface solar irradiance retrieval algorithms, or the model could be adapted to predict resulting irradiance maps directly from sky camera images, opening two complementary pathways towards regional solar nowcasting and improved monitoring of distributed solar energy production."
+    },
+    {
+      "title": "SFI-YOLO: Shallow Feature Injection for Detecting Closely Spaced Objects in Remote Sensing Imagery",
+      "authors": [
+        "Muyang Li"
+      ],
+      "summary": "Detecting closely spaced objects in remote sensing images requires resolving the narrow gaps between adjacent instances. Adding a detection head at stride 4 typically changes both the spatial detail available to the detector and the density of its prediction grid, obscuring the contribution of each. We propose SFI-YOLO, a detector based on YOLOv10n that allows the original heads to use shallow features independently of the additional head. Shallow feature injection (SFI) fuses backbone and neck features at stride 4 and returns the result to the neck at stride 8 through a residual connection. A high-resolution detection layer (HRDL) predicts directly from the same fused map before downsampling. On VisDrone test-dev, SFI alone improves mean average precision (mAP50:95) by 1.05 percentage points, and HRDL adds 0.66 points. Relative to YOLOv10n, SFI-YOLO gains 4.42 points on RS-STOD validation and 1.71 points on VisDrone test-dev, with larger gains for neighboring objects than for isolated ones on both datasets.",
+      "published": "2026-12-31T12:48:35Z",
+      "updated": "2026-12-31T12:48:35Z",
+      "arxiv_id": "2612.50404v1",
+      "abs_url": "http://arxiv.org/abs/2612.50404v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50404v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "5 pages, 2 figures, 3 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "目标检测",
+        "无人机/UAV",
+        "数据集/评测"
+      ],
+      "topic": "目标检测",
+      "score": 7,
+      "anchor_terms": [
+        "drone",
+        "remote sensing"
+      ],
+      "matched_terms": [
+        "drone",
+        "remote sensing",
+        "YOLO"
+      ],
+      "title_zh": "SFI-YOLO: Shallow Feature Injection for Detecting Closely Spaced Objects in Remote Sensing Imagery",
+      "summary_zh": "Detecting closely spaced objects in remote sensing images requires resolving the narrow gaps between adjacent instances. Adding a detection head at stride 4 typically changes both the spatial detail available to the detector and the density of its prediction grid, obscuring the contribution of each. We propose SFI-YOLO, a detector based on YOLOv10n that allows the original heads to use shallow features independently of the additional head. Shallow feature injection (SFI) fuses backbone and neck features at stride 4 and returns the result to the neck at stride 8 through a residual connection. A high-resolution detection layer (HRDL) predicts directly from the same fused map before downsampling. On VisDrone test-dev, SFI alone improves mean average precision (mAP50:95) by 1.05 percentage points, and HRDL adds 0.66 points. Relative to YOLOv10n, SFI-YOLO gains 4.42 points on RS-STOD validation and 1.71 points on VisDrone test-dev, with larger gains for neighboring objects than for isolated ones on both datasets."
+    },
+    {
+      "title": "LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication",
+      "authors": [
+        "Jonah McFadden",
+        "Lianqi Yuan",
+        "Stanislav Ponomarev",
+        "Bishal Thapa",
+        "Christopher Brinton"
+      ],
+      "summary": "Teams of unmanned aerial vehicles (UAVs) often operate in conditions with unreliable communication and semantic information that is difficult to automatically incorporate into a conventional task planner. Existing task planners typically assume complete knowledge of the mission or reliable communication, whereas agents based on large language models (LLMs) plan unreliably and coordinate through verbose natural-language messages. We propose Shared Planning and Reasoning for Teams Across Networks (SPARTAN), a decentralized framework that places LLM reasoning within the hierarchical task planning of each UAV. In SPARTAN, all UAVs use an identical task tree that decomposes the mission into tasks, and each UAV plans its actions from this tree. The LLM fills in the missing information in the tree by estimating the requirements of each task from the operator's brief before launch, and during the mission execution, its fine-tuned version estimates what tasks silent teammates are currently working on (which tasks are \"covered\"). UAVs exchange messages encoded with a codebook derived from the same tree instead of natural language. We evaluate SPARTAN in simulated missions with ten UAVs, long communication outages, and tasks that need one, two, or three UAVs. When each UAV is in contact 20-40% of the time, SPARTAN reduces the mean mission duration by 8.6% compared to a hierarchical task planner (HTP) and by 36.1% compared to an LLM agent. The codebook also reduces the mean message size by 92.9% compared to the LLM agent, from 594 to 42 bits.",
+      "published": "2026-12-31T12:13:25Z",
+      "updated": "2026-12-31T12:13:25Z",
+      "arxiv_id": "2612.50345v1",
+      "abs_url": "http://arxiv.org/abs/2612.50345v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50345v1",
+      "primary_category": "cs.MA",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "comment": "6 pages, 4 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "视觉-语言模型",
+        "无人机/UAV"
+      ],
+      "topic": "视觉-语言模型",
+      "score": 8,
+      "anchor_terms": [
+        "UAV"
+      ],
+      "matched_terms": [
+        "aerial",
+        "large language model",
+        "LLM",
+        "UAV",
+        "unmanned aerial vehicle"
+      ],
+      "title_zh": "LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication",
+      "summary_zh": "Teams of unmanned aerial vehicles (UAVs) often operate in conditions with unreliable communication and semantic information that is difficult to automatically incorporate into a conventional task planner. Existing task planners typically assume complete knowledge of the mission or reliable communication, whereas agents based on large language models (LLMs) plan unreliably and coordinate through verbose natural-language messages. We propose Shared Planning and Reasoning for Teams Across Networks (SPARTAN), a decentralized framework that places LLM reasoning within the hierarchical task planning of each UAV. In SPARTAN, all UAVs use an identical task tree that decomposes the mission into tasks, and each UAV plans its actions from this tree. The LLM fills in the missing information in the tree by estimating the requirements of each task from the operator's brief before launch, and during the mission execution, its fine-tuned version estimates what tasks silent teammates are currently working on (which tasks are \"covered\"). UAVs exchange messages encoded with a codebook derived from the same tree instead of natural language. We evaluate SPARTAN in simulated missions with ten UAVs, long communication outages, and tasks that need one, two, or three UAVs. When each UAV is in contact 20-40% of the time, SPARTAN reduces the mean mission duration by 8.6% compared to a hierarchical task planner (HTP) and by 36.1% compared to an LLM agent. The codebook also reduces the mean message size by 92.9% compared to the LLM agent, from 594 to 42 bits."
+    },
+    {
+      "title": "Rounding Errors and Bit Allocation in Mamba Language Models",
+      "authors": [
+        "Md Najmus Swaqeeb",
+        "Ibne Farabi Shihab",
+        "Abu Sa-Adat Mohamed Moon-Im Al Ahsan",
+        "Sanjeda Akter"
+      ],
+      "summary": "We investigate how to allocate a fixed number of bits to the weights of a language model. Two rounding errors can cancel even when each has a large effect on a prediction. We compare three ways of grouping rounding errors in an empirical Fisher score, holding the candidate weights and file size fixed. At an average of 2.85 code bits per weight in Mamba's sequence mixers, grouping errors by output row improves next-token prediction on both Mamba-1 models relative to scoring weights individually. On Mamba-2 2.7B, the order is reversed. On fresh calibration data, restoring precision to gate and value weights recovers 0.285 of the 0.299 nats per token lost on this model. After rotating the weights, grouping by row again improves prediction. The rotated values still benefit from extra precision, but reducing precision elsewhere offsets the gain. On ARC-Easy, the two allocations in the original coordinates differ in accuracy by just 0.28 percentage points, yet give different answers on one question in six.",
+      "published": "2026-12-31T11:44:10Z",
+      "updated": "2026-12-31T11:44:10Z",
+      "arxiv_id": "2612.50297v1",
+      "abs_url": "http://arxiv.org/abs/2612.50297v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50297v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型"
+      ],
+      "topic": "基础模型",
+      "score": 2,
+      "anchor_terms": [
+        "Mamba"
+      ],
+      "matched_terms": [
+        "Mamba"
+      ],
+      "title_zh": "Rounding Errors and Bit Allocation in Mamba Language Models",
+      "summary_zh": "We investigate how to allocate a fixed number of bits to the weights of a language model. Two rounding errors can cancel even when each has a large effect on a prediction. We compare three ways of grouping rounding errors in an empirical Fisher score, holding the candidate weights and file size fixed. At an average of 2.85 code bits per weight in Mamba's sequence mixers, grouping errors by output row improves next-token prediction on both Mamba-1 models relative to scoring weights individually. On Mamba-2 2.7B, the order is reversed. On fresh calibration data, restoring precision to gate and value weights recovers 0.285 of the 0.299 nats per token lost on this model. After rotating the weights, grouping by row again improves prediction. The rotated values still benefit from extra precision, but reducing precision elsewhere offsets the gain. On ARC-Easy, the two allocations in the original coordinates differ in accuracy by just 0.28 percentage points, yet give different answers on one question in six."
+    },
+    {
+      "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
+      "authors": [
+        "Patrick Ebel",
+        "Oleg Zlydenko",
+        "Amitay Sicherman",
+        "Justin Ginnetti",
+        "Frederik Kratzert",
+        "Grey Nearing",
+        "Gila Loike",
+        "Deborah Cohen",
+        "Shmulik Fronman",
+        "Reuven Sayag",
+        "Avinatan Hassidim",
+        "Yossi Matias",
+        "Martin Gauch"
+      ],
+      "summary": "Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-shot manner. To corroborate their decisions, the agents access station metadata and autonomously query atmospheric reanalysis, hazard-warning, event-catalog, and web-search tools. We evaluate the quality control pipeline across three expert-labeled datasets spanning oceanography and hydrology: (1) global, real-time tide gauges at 1-minute resolution, (2) regional river gauge records at 15-minute resolution, and (3) global, multi-decadal hourly archives of sea level. Evaluated end-to-end against archival and blind expert verdicts, the pipeline achieves 0.71-0.93 F1 and reduces false-positive rates by 87.1%-97.3% at minor true-positive trade-offs. Agents retain 88.0%-98.5% of expert-annotated artifacts. Finally, as a byproduct of outlier classification, the pipeline compiles a database of time-series intervals linked to genuine physical extremes recorded in the respective datasets.",
+      "published": "2026-12-31T09:53:02Z",
+      "updated": "2026-12-31T09:53:02Z",
+      "arxiv_id": "2612.50152v1",
+      "abs_url": "http://arxiv.org/abs/2612.50152v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50152v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "physics.data-an"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "时间序列与视频",
+        "视觉-语言模型",
+        "小样本与域泛化",
+        "无监督与弱监督",
+        "数据集/评测"
+      ],
+      "topic": "时间序列与视频",
+      "score": 7,
+      "anchor_terms": [
+        "geospatial",
+        "time series",
+        "unsupervised"
+      ],
+      "matched_terms": [
+        "geospatial",
+        "time series",
+        "time-series",
+        "unsupervised",
+        "zero-shot"
+      ],
+      "title_zh": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
+      "summary_zh": "Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-shot manner. To corroborate their decisions, the agents access station metadata and autonomously query atmospheric reanalysis, hazard-warning, event-catalog, and web-search tools. We evaluate the quality control pipeline across three expert-labeled datasets spanning oceanography and hydrology: (1) global, real-time tide gauges at 1-minute resolution, (2) regional river gauge records at 15-minute resolution, and (3) global, multi-decadal hourly archives of sea level. Evaluated end-to-end against archival and blind expert verdicts, the pipeline achieves 0.71-0.93 F1 and reduces false-positive rates by 87.1%-97.3% at minor true-positive trade-offs. Agents retain 88.0%-98.5% of expert-annotated artifacts. Finally, as a byproduct of outlier classification, the pipeline compiles a database of time-series intervals linked to genuine physical extremes recorded in the respective datasets."
+    },
+    {
+      "title": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
+      "authors": [
+        "Andrew Cheng",
+        "Ali Eslamian",
+        "Jie Cheng",
+        "Mehdi Zargham",
+        "Qiang Cheng"
+      ],
+      "summary": "Selective state-space models such as Mamba process long sequences efficiently, but how their token representations evolve across a finite number of layers, and how this evolution can be controlled at extended context lengths, remain largely open questions. We investigate token representation dynamics using a normalized surrogate of Mamba's causal mixing. Under suitable conditions on the interaction matrix and step size, we show that each layer preserves or increases a token's alignment with its current preceding context, and that limiting the directional part of the update limits this increase. We also establish finite-depth bounds on first-token attraction and on causal transport from other tokens, and characterize multi-hop propagation. This analysis motivates controlling changes in token directions. Building on this insight, we introduce delayed tangent-step control (D-tan), a simple, training-free inference-time method that limits large normalized tangent updates beyond a fixed prefix, without modifying the selective scan or pretrained parameters. In separate confirmatory evaluations on 200 held-out 32K-token documents per corpus, D-tan reduces perplexity by 91.04%--99.59% across three Mamba-1 checkpoints on 2025 Federal Register documents and by 5.30%--75.52% across three Mamba-2 checkpoints on 2026 SEC Form 10-K filings, while preserving the respective 2,048- and 8,192-token prefixes. A prespecified comparison with Mamba Modulation reveals architecture-dependent trade-offs, while an ablation at nearly matched intervention strength shows a modest advantage for tangent-step capping over total-step capping on the evaluated checkpoints. These findings demonstrate the practical potential of geometric residual-step control for improving long-context language modeling.",
+      "published": "2026-12-31T05:12:24Z",
+      "updated": "2026-12-31T05:12:24Z",
+      "arxiv_id": "2612.49810v1",
+      "abs_url": "http://arxiv.org/abs/2612.49810v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49810v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "comment": "67 pages, 3 figures, 7 tables, including appendices (confirm final page count)",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 2,
+      "anchor_terms": [
+        "Mamba"
+      ],
+      "matched_terms": [
+        "Mamba"
+      ],
+      "title_zh": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
+      "summary_zh": "Selective state-space models such as Mamba process long sequences efficiently, but how their token representations evolve across a finite number of layers, and how this evolution can be controlled at extended context lengths, remain largely open questions. We investigate token representation dynamics using a normalized surrogate of Mamba's causal mixing. Under suitable conditions on the interaction matrix and step size, we show that each layer preserves or increases a token's alignment with its current preceding context, and that limiting the directional part of the update limits this increase. We also establish finite-depth bounds on first-token attraction and on causal transport from other tokens, and characterize multi-hop propagation. This analysis motivates controlling changes in token directions. Building on this insight, we introduce delayed tangent-step control (D-tan), a simple, training-free inference-time method that limits large normalized tangent updates beyond a fixed prefix, without modifying the selective scan or pretrained parameters. In separate confirmatory evaluations on 200 held-out 32K-token documents per corpus, D-tan reduces perplexity by 91.04%--99.59% across three Mamba-1 checkpoints on 2025 Federal Register documents and by 5.30%--75.52% across three Mamba-2 checkpoints on 2026 SEC Form 10-K filings, while preserving the respective 2,048- and 8,192-token prefixes. A prespecified comparison with Mamba Modulation reveals architecture-dependent trade-offs, while an ablation at nearly matched intervention strength shows a modest advantage for tangent-step capping over total-step capping on the evaluated checkpoints. These findings demonstrate the practical potential of geometric residual-step control for improving long-context language modeling."
+    },
+    {
+      "title": "Target-Specific Semi-Supervised Learning under Complementary Label Coverage",
+      "authors": [
+        "Hengyao Xu",
+        "Tao Tan"
+      ],
+      "summary": "Multi-site predictive models often face complementary label coverage, where each site's labeling propensity vanishes on positive-measure regions while their union covers deployment support. Such structural zeros disable single-site importance weighting and block local baseline extrapolation. In a general multi-site partially linear model, we establish point identification, sharp partial-identification intervals, a fiber $\\mathrm{TV}=0$ minimax lower bound, and the full-rank efficient influence function. In a two-site continuous Missing-At-Random experiment with uneven overlap $(κ_j)_{j=1}^d$, radii $(A,B)$, and a scalar predictor, the minimax excess risk scales as $1/n + \\min\\{A^2B^2, B^2/(nκ_{\\min}) + A^2/T + S_κ/(nT)\\}$. This rate separates $κ_{\\min}$ from the cumulative inverse overlap $S_κ$, which couples labeled and unlabeled samples. We further uncover a sharp adaptation dichotomy: unknown $(κ_j)_{j=1}^d$ and $H_0$ cost zero logarithmic penalty, whereas unknown $(A,B)$ incur a tight worst-case $Θ(\\log n)$ constrained-risk penalty with no extra $\\log d$ factor, attained by a shared-$\\hat{b}$ sign-gated median-of-means estimator. Simulations verify these transitions; same-baseline ablations on nonlinear, ACS, and PovertyMap data map empirical boundaries.",
+      "published": "2026-12-31T04:08:37Z",
+      "updated": "2026-12-31T04:08:37Z",
+      "arxiv_id": "2612.49742v1",
+      "abs_url": "http://arxiv.org/abs/2612.49742v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49742v1",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "cs.LG",
+        "math.ST"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "无监督与弱监督",
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "无监督与弱监督",
+      "score": 2,
+      "anchor_terms": [
+        "semi-supervised"
+      ],
+      "matched_terms": [
+        "semi-supervised"
+      ],
+      "title_zh": "Target-Specific Semi-Supervised Learning under Complementary Label Coverage",
+      "summary_zh": "Multi-site predictive models often face complementary label coverage, where each site's labeling propensity vanishes on positive-measure regions while their union covers deployment support. Such structural zeros disable single-site importance weighting and block local baseline extrapolation. In a general multi-site partially linear model, we establish point identification, sharp partial-identification intervals, a fiber $\\mathrm{TV}=0$ minimax lower bound, and the full-rank efficient influence function. In a two-site continuous Missing-At-Random experiment with uneven overlap $(κ_j)_{j=1}^d$, radii $(A,B)$, and a scalar predictor, the minimax excess risk scales as $1/n + \\min\\{A^2B^2, B^2/(nκ_{\\min}) + A^2/T + S_κ/(nT)\\}$. This rate separates $κ_{\\min}$ from the cumulative inverse overlap $S_κ$, which couples labeled and unlabeled samples. We further uncover a sharp adaptation dichotomy: unknown $(κ_j)_{j=1}^d$ and $H_0$ cost zero logarithmic penalty, whereas unknown $(A,B)$ incur a tight worst-case $Θ(\\log n)$ constrained-risk penalty with no extra $\\log d$ factor, attained by a shared-$\\hat{b}$ sign-gated median-of-means estimator. Simulations verify these transitions; same-baseline ablations on nonlinear, ACS, and PovertyMap data map empirical boundaries."
+    },
+    {
+      "title": "Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation",
+      "authors": [
+        "Heming Chang",
+        "Tao Zhu",
+        "Yong Li",
+        "Guohan Zhang",
+        "Bohan Li"
+      ],
+      "summary": "This paper proposes an approach to learning rotation equivariant features and constructing rotation invariant feature descriptors for building keypoint matches. In recent years, a variety of deep-learning based methods have been proposed to achieve robust keypoint matching on multispectral images. However, they mostly do not model the rotation invariance of feature representation and perform poorly on image pairs undergoing large rotation change. In this paper, we propose an approach, Rotation-equivariance based Feature Representation (ReFR), to construct rotation invariant descriptors for multispectral images. The ReFR approach is composed of three major parts: 1) a joint detection and description network architecture, ReFR-Net; 2) a Rotation-equivariance Magnifying (ReM) loss; and 3) a Quantized Global Orientation Estimation (QGOE) scheme. In ReFR-Net, we employed E(2)-CNNs in a spectral-adaptive architecture to jointly learn rotation equivariant feature representation and detect keypoints on multispectral images. The ReM loss introduces an extra rotated image sample during training and applies separate constraints to individual sub-features of the rotation equivariant features. It enhances the distinctiveness and equivariance of the learned features and reduces the influence of supporting region variation (SRV) noise caused by the change in the sampling area when the image is rotated. The QGOE scheme estimates the global rotation change from the coarse descriptor matching and converts the descriptors to be rotation invariant. Experiments demonstrate that the proposed ReFR achieved state-of-the-art performance for most rotation angles on multiple datasets.",
+      "published": "2026-12-31T03:17:40Z",
+      "updated": "2026-12-31T03:17:40Z",
+      "arxiv_id": "2612.49667v1",
+      "abs_url": "http://arxiv.org/abs/2612.49667v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49667v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "11 pages, 12 figures, 3 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高光谱/多光谱",
+        "数据集/评测"
+      ],
+      "topic": "高光谱/多光谱",
+      "score": 4,
+      "anchor_terms": [
+        "multispectral image"
+      ],
+      "matched_terms": [
+        "multispectral",
+        "multispectral image",
+        "robust"
+      ],
+      "title_zh": "Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation",
+      "summary_zh": "This paper proposes an approach to learning rotation equivariant features and constructing rotation invariant feature descriptors for building keypoint matches. In recent years, a variety of deep-learning based methods have been proposed to achieve robust keypoint matching on multispectral images. However, they mostly do not model the rotation invariance of feature representation and perform poorly on image pairs undergoing large rotation change. In this paper, we propose an approach, Rotation-equivariance based Feature Representation (ReFR), to construct rotation invariant descriptors for multispectral images. The ReFR approach is composed of three major parts: 1) a joint detection and description network architecture, ReFR-Net; 2) a Rotation-equivariance Magnifying (ReM) loss; and 3) a Quantized Global Orientation Estimation (QGOE) scheme. In ReFR-Net, we employed E(2)-CNNs in a spectral-adaptive architecture to jointly learn rotation equivariant feature representation and detect keypoints on multispectral images. The ReM loss introduces an extra rotated image sample during training and applies separate constraints to individual sub-features of the rotation equivariant features. It enhances the distinctiveness and equivariance of the learned features and reduces the influence of supporting region variation (SRV) noise caused by the change in the sampling area when the image is rotated. The QGOE scheme estimates the global rotation change from the coarse descriptor matching and converts the descriptors to be rotation invariant. Experiments demonstrate that the proposed ReFR achieved state-of-the-art performance for most rotation angles on multiple datasets."
+    },
+    {
+      "title": "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
+      "authors": [
+        "Hongyang Zhang",
+        "Hongrui Yin",
+        "Maonan Wang",
+        "Ziyi Wang",
+        "Man On Pun"
+      ],
+      "summary": "Limited field-of-view (FoV) cross-view geo-localization (CVGL) matches partial ground-view observations with satellite imagery. Existing representation learning methods may lose robustness as FoV decreases. The ground-truth match often remains among the top k candidates, but distinguishing it from visually similar distractors under incomplete evidence remains challenging. We propose Geo-Evidence Agentic Reranking (GEAR), a training-free framework combining visual retrieval with agentic reranking. GEAR integrates visual perception and geo-contextual evidence from VLMs into a unified belief and quantifies epistemic uncertainty from insufficient or conflicting evidence and aleatoric uncertainty from ranking ambiguity. These signals determine routing: Easy-Stable queries are reranked via belief decision, while High-Uncertainty cases are processed by evidence-guided agentic reranking, which verifies challengers and makes self-reflective decisions, refining results only with stronger support. Experiments on University-1652, CVUSA, and CVACT demonstrate that GEAR achieves superior performance and consistent gains under diverse FoV settings, offering a new research perspective for robust limited-FoV CVGL.",
+      "published": "2026-12-30T17:52:16Z",
+      "updated": "2026-12-30T17:52:16Z",
+      "arxiv_id": "2612.48975v1",
+      "abs_url": "http://arxiv.org/abs/2612.48975v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48975v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "9 pages, 6 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [],
+      "topic": "其他",
+      "score": 5,
+      "anchor_terms": [
+        "satellite image",
+        "satellite imagery"
+      ],
+      "matched_terms": [
+        "robust",
+        "satellite",
+        "satellite image",
+        "satellite imagery"
+      ],
+      "title_zh": "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
+      "summary_zh": "Limited field-of-view (FoV) cross-view geo-localization (CVGL) matches partial ground-view observations with satellite imagery. Existing representation learning methods may lose robustness as FoV decreases. The ground-truth match often remains among the top k candidates, but distinguishing it from visually similar distractors under incomplete evidence remains challenging. We propose Geo-Evidence Agentic Reranking (GEAR), a training-free framework combining visual retrieval with agentic reranking. GEAR integrates visual perception and geo-contextual evidence from VLMs into a unified belief and quantifies epistemic uncertainty from insufficient or conflicting evidence and aleatoric uncertainty from ranking ambiguity. These signals determine routing: Easy-Stable queries are reranked via belief decision, while High-Uncertainty cases are processed by evidence-guided agentic reranking, which verifies challengers and makes self-reflective decisions, refining results only with stronger support. Experiments on University-1652, CVUSA, and CVACT demonstrate that GEAR achieves superior performance and consistent gains under diverse FoV settings, offering a new research perspective for robust limited-FoV CVGL."
+    },
+    {
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "authors": [
+        "Noé Y. Flandre",
+        "Ananthu Aniraj",
+        "Roberto Interdonato",
+        "Hugo Riffaud de Turckheim",
+        "Sara Beery",
+        "Sylvain Lobry",
+        "Diego Marcos"
+      ],
+      "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappers' descriptions. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use. Its second component describes 8.9M geotagged photos from eight online platforms through 17.8M captions from two vision-language models, along with their embeddings. On a spatially held-out set, text predicts EUNIS habitats and ESA WorldCover classes better than baselines that ignore the text in most settings considered. We also find that sentences labeled as relevant for land use carry more signal than others while translating text barely impacts performance. PAMPA is designed as a training dataset for geospatial VLMs with a broader open vocabulary and geographic coverage than existing datasets.",
+      "published": "2026-12-30T17:15:18Z",
+      "updated": "2026-12-30T17:15:18Z",
+      "arxiv_id": "2612.48898v1",
+      "abs_url": "http://arxiv.org/abs/2612.48898v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48898v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "comment": "Technical report, 20 figures, 7 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "语义分割",
+        "场景分类",
+        "图像描述与视觉推理",
+        "视觉-语言模型",
+        "光学遥感",
+        "数据集/评测"
+      ],
+      "topic": "语义分割",
+      "score": 8,
+      "anchor_terms": [
+        "land use",
+        "remote sensing"
+      ],
+      "matched_terms": [
+        "geospatial",
+        "land cover",
+        "land use",
+        "remote sensing",
+        "very high resolution"
+      ],
+      "title_zh": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "summary_zh": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappers' descriptions. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use. Its second component describes 8.9M geotagged photos from eight online platforms through 17.8M captions from two vision-language models, along with their embeddings. On a spatially held-out set, text predicts EUNIS habitats and ESA WorldCover classes better than baselines that ignore the text in most settings considered. We also find that sentences labeled as relevant for land use carry more signal than others while translating text barely impacts performance. PAMPA is designed as a training dataset for geospatial VLMs with a broader open vocabulary and geographic coverage than existing datasets."
+    },
+    {
+      "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
+      "authors": [
+        "Michael Qian Vergnolle",
+        "Yunyue Wei",
+        "Jinhao Xu",
+        "Wanying Cao",
+        "Meili Vergnolle",
+        "Yanan Sui"
+      ],
+      "summary": "Flight opens three-dimensional space to drones, yet the surfaces and media they encounter offer possibilities that flight alone cannot fully exploit. A central challenge in aerial multimodal robotics is to combine the functions of wings, legs, and fins without the added mass of separate locomotion mechanisms or the delays of morphological reconfiguration. In nature, agile flying insects such as fruit flies repurpose the same structures as they transition between flight and walking. Here we extend this principle to build MetaDrone, which can fly, walk, and swim without changing its morphology. We developed a learning-based multiphysics design framework to unify these seemingly disparate functions within the meta-net, an anisotropic three-dimensional lattice. The multifunctional meta-net design enables MetaDrone to to achieve multimodal locomotion with just five actuators driving one rotor and four meta-nets. By redirecting rotor downwash, the meta-nets provide full three-axis attitude control for stable single-rotor flight. When rotated continuously, they enable omnidirectional walking on land and paddling in water. In real-world experiments, MetaDrone demonstrates versatile spatial capabilities by traversing loose sand and low shrubs, taking off directly from both land and water, and interact with objects through either leg pushing or airflow. This work links embodied design to spatial intelligence through a single morphology that changes function without changing form, unlocking seamless transitions between air, land, and water. Project page: https://lnsgroup.cc/research/MetaDrone/.",
+      "published": "2026-12-30T15:41:08Z",
+      "updated": "2026-12-30T15:41:08Z",
+      "arxiv_id": "2612.48680v1",
+      "abs_url": "http://arxiv.org/abs/2612.48680v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48680v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "多模态融合",
+        "无人机/UAV"
+      ],
+      "topic": "多模态融合",
+      "score": 4,
+      "anchor_terms": [
+        "drone"
+      ],
+      "matched_terms": [
+        "aerial",
+        "drone"
+      ],
+      "title_zh": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
+      "summary_zh": "Flight opens three-dimensional space to drones, yet the surfaces and media they encounter offer possibilities that flight alone cannot fully exploit. A central challenge in aerial multimodal robotics is to combine the functions of wings, legs, and fins without the added mass of separate locomotion mechanisms or the delays of morphological reconfiguration. In nature, agile flying insects such as fruit flies repurpose the same structures as they transition between flight and walking. Here we extend this principle to build MetaDrone, which can fly, walk, and swim without changing its morphology. We developed a learning-based multiphysics design framework to unify these seemingly disparate functions within the meta-net, an anisotropic three-dimensional lattice. The multifunctional meta-net design enables MetaDrone to to achieve multimodal locomotion with just five actuators driving one rotor and four meta-nets. By redirecting rotor downwash, the meta-nets provide full three-axis attitude control for stable single-rotor flight. When rotated continuously, they enable omnidirectional walking on land and paddling in water. In real-world experiments, MetaDrone demonstrates versatile spatial capabilities by traversing loose sand and low shrubs, taking off directly from both land and water, and interact with objects through either leg pushing or airflow. This work links embodied design to spatial intelligence through a single morphology that changes function without changing form, unlocking seamless transitions between air, land, and water. Project page: https://lnsgroup.cc/research/MetaDrone/."
+    },
+    {
+      "title": "Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training",
+      "authors": [
+        "Anis Radianis"
+      ],
+      "summary": "During language model fine-tuning, an optimizer can use past prediction errors to refine its forecast of how much a training step will change loss. Does a more accurate forecast help it choose a better learning rate for the next step? Comparing entire training runs leaves this question open because one decision can change many later actions. We investigate this question in 135 matched pairs of 200-step runs with three language models on AG News. One run in each pair uses the original forecast and the other uses the corrected forecast. We test both forecasts at the same recorded states to identify the smallest set of corrections needed to reproduce the corrected run. Our proof assumes deterministic training, matched inputs and forecasts that affect training only through actions. Actions differed in 59 pairs. A single correction sufficed in 35 of them, even though 21 of those pairs differed at several steps. In this exploratory subset, a more accurate forecast led to higher primary validation loss in 3 of 17 cases. A less accurate forecast led to lower loss in 10 of 18. Eight pairs in each group improved on both validation sets. We also derived the minimum number of forecast choices that must differ to reproduce both runs. On the two larger models, one different choice sufficed in 33 of 42 pairs with different actions. Our central contribution is an exact test for when two completed runs reveal the effect of a single forecast choice on final loss. A forecast can correctly anticipate the effect of the current update and still lead the optimizer to choose a worse learning rate for the next one. Evaluating a correction therefore requires tracing which decision it changed and how that decision affected training.",
+      "published": "2026-12-30T14:43:34Z",
+      "updated": "2026-12-30T14:43:34Z",
+      "arxiv_id": "2612.48558v1",
+      "abs_url": "http://arxiv.org/abs/2612.48558v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48558v1",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高效微调与轻量化"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 2,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA"
+      ],
+      "title_zh": "Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training",
+      "summary_zh": "During language model fine-tuning, an optimizer can use past prediction errors to refine its forecast of how much a training step will change loss. Does a more accurate forecast help it choose a better learning rate for the next step? Comparing entire training runs leaves this question open because one decision can change many later actions. We investigate this question in 135 matched pairs of 200-step runs with three language models on AG News. One run in each pair uses the original forecast and the other uses the corrected forecast. We test both forecasts at the same recorded states to identify the smallest set of corrections needed to reproduce the corrected run. Our proof assumes deterministic training, matched inputs and forecasts that affect training only through actions. Actions differed in 59 pairs. A single correction sufficed in 35 of them, even though 21 of those pairs differed at several steps. In this exploratory subset, a more accurate forecast led to higher primary validation loss in 3 of 17 cases. A less accurate forecast led to lower loss in 10 of 18. Eight pairs in each group improved on both validation sets. We also derived the minimum number of forecast choices that must differ to reproduce both runs. On the two larger models, one different choice sufficed in 33 of 42 pairs with different actions. Our central contribution is an exact test for when two completed runs reveal the effect of a single forecast choice on final loss. A forecast can correctly anticipate the effect of the current update and still lead the optimizer to choose a worse learning rate for the next one. Evaluating a correction therefore requires tracing which decision it changed and how that decision affected training."
+    },
+    {
+      "title": "When Prediction Errors Are Predictable: Temporal Residual Correction and Numerical Precision in Language Model Fine-Tuning",
+      "authors": [
+        "Anis Radianis"
+      ],
+      "summary": "During language model fine-tuning, the errors made when predicting the effect of one training step can help predict the next. However, an important question remains unresolved. Do these errors contain information about how the model is learning, or do they partly reflect how learning is measured? Distinguishing these possibilities is essential because both can improve apparent prediction accuracy. We investigate this question across 195 short fine-tuning runs involving three language models. We use past prediction errors to correct linear forecasts and independently measure the curvature of the loss landscape. By comparing training histories, removing temporal trends and evaluating unchanged forecasts at different numerical precisions, we examine the sources and limits of predictability. With fresh evaluation examples and FP32 measurements, historical correction reduced mean absolute error by 39.89%. Past errors anticipated changes in curvature, although direct curvature measurement remained more accurate. Predictability beyond training trends varied across datasets, and individual training histories showed no consistent advantage over those of other runs. We further demonstrate that numerical precision alone can reverse the ranking of forecasting methods. In an exploratory comparison using fixed evaluation examples, changing the scoring precision from BF16 to FP32 reversed the preferred method in all 45 runs. Only one reversal occurred when evaluation examples rotated. Our central contribution is to distinguish the predictability of training dynamics from the predictability introduced by their measurement. A forecast can capture genuine information about learning while its apparent superiority depends on numerical precision. These findings establish why evaluating a forecasting method requires examining both what it predicts and how its accuracy is measured.",
+      "published": "2026-12-30T14:39:37Z",
+      "updated": "2026-12-30T14:39:37Z",
+      "arxiv_id": "2612.48549v1",
+      "abs_url": "http://arxiv.org/abs/2612.48549v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48549v1",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "高效微调与轻量化",
+        "数据集/评测"
+      ],
+      "topic": "高效微调与轻量化",
+      "score": 3,
+      "anchor_terms": [
+        "LoRA"
+      ],
+      "matched_terms": [
+        "fine-tuning",
+        "LoRA"
+      ],
+      "title_zh": "When Prediction Errors Are Predictable: Temporal Residual Correction and Numerical Precision in Language Model Fine-Tuning",
+      "summary_zh": "During language model fine-tuning, the errors made when predicting the effect of one training step can help predict the next. However, an important question remains unresolved. Do these errors contain information about how the model is learning, or do they partly reflect how learning is measured? Distinguishing these possibilities is essential because both can improve apparent prediction accuracy. We investigate this question across 195 short fine-tuning runs involving three language models. We use past prediction errors to correct linear forecasts and independently measure the curvature of the loss landscape. By comparing training histories, removing temporal trends and evaluating unchanged forecasts at different numerical precisions, we examine the sources and limits of predictability. With fresh evaluation examples and FP32 measurements, historical correction reduced mean absolute error by 39.89%. Past errors anticipated changes in curvature, although direct curvature measurement remained more accurate. Predictability beyond training trends varied across datasets, and individual training histories showed no consistent advantage over those of other runs. We further demonstrate that numerical precision alone can reverse the ranking of forecasting methods. In an exploratory comparison using fixed evaluation examples, changing the scoring precision from BF16 to FP32 reversed the preferred method in all 45 runs. Only one reversal occurred when evaluation examples rotated. Our central contribution is to distinguish the predictability of training dynamics from the predictability introduced by their measurement. A forecast can capture genuine information about learning while its apparent superiority depends on numerical precision. These findings establish why evaluating a forecasting method requires examining both what it predicts and how its accuracy is measured."
+    },
+    {
+      "title": "FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation",
+      "authors": [
+        "Zeeshan Khan",
+        "Xin Yu",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "summary": "Online reinforcement learning (RL) has proven effective for improving text-to-image (T2I) generation. However, most methods rely on external rewards that evaluate only the final image, providing no direct assessment of intermediate denoising states. Moreover, optimizing a single sparse reward can compromise other aspects of generation quality. Prior methods mitigate this through additional reward models or regularization, increasing the computational cost. We introduce FlowMentor, a framework for T2I post-training that unifies RL and on-policy distillation (OPD) through a single latent generative critic, termed the Mentor. We adapt a pretrained flow-matching model into a dense discriminative evaluator for RL while preserving its generative capabilities to serve as a teacher for OPD. The Mentor is jointly optimized for image-text alignment and flow matching using a small set of high-quality image-text pairs and graded compositional negatives. During policy optimization, it provides dense alignment rewards and denoising targets directly in the policy's latent space. Ablations show that OPD alone approaches the Mentor's performance, while RL alone surpasses it in compositional alignment but degrades visual quality. Joint training accelerates learning and improves alignment while preserving visual quality. These gains scale to larger generators and increasingly complex compositions. FlowMentor with SD3.5-M outperforms prior RL and distillation methods across three benchmarks, while reducing policy training costs by over $10\\times$ compared with multi-reward and multi-teacher approaches. On GenEval-2, FlowMentor with FLUX.1-dev achieves a score of 64.5, setting a new state of the art among open-weight models.",
+      "published": "2026-12-30T12:36:27Z",
+      "updated": "2026-12-30T12:36:27Z",
+      "arxiv_id": "2612.48368v1",
+      "abs_url": "http://arxiv.org/abs/2612.48368v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48368v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "12 pages, 8 figures. Extends DeFlowCritic (arXiv:2611.28265). Project page: https://zeeshank95.github.io/flowmentor",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "数据集/评测"
+      ],
+      "topic": "图像生成与重建",
+      "score": 4,
+      "anchor_terms": [
+        "image generation"
+      ],
+      "matched_terms": [
+        "denoising",
+        "image generation"
+      ],
+      "title_zh": "FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation",
+      "summary_zh": "Online reinforcement learning (RL) has proven effective for improving text-to-image (T2I) generation. However, most methods rely on external rewards that evaluate only the final image, providing no direct assessment of intermediate denoising states. Moreover, optimizing a single sparse reward can compromise other aspects of generation quality. Prior methods mitigate this through additional reward models or regularization, increasing the computational cost. We introduce FlowMentor, a framework for T2I post-training that unifies RL and on-policy distillation (OPD) through a single latent generative critic, termed the Mentor. We adapt a pretrained flow-matching model into a dense discriminative evaluator for RL while preserving its generative capabilities to serve as a teacher for OPD. The Mentor is jointly optimized for image-text alignment and flow matching using a small set of high-quality image-text pairs and graded compositional negatives. During policy optimization, it provides dense alignment rewards and denoising targets directly in the policy's latent space. Ablations show that OPD alone approaches the Mentor's performance, while RL alone surpasses it in compositional alignment but degrades visual quality. Joint training accelerates learning and improves alignment while preserving visual quality. These gains scale to larger generators and increasingly complex compositions. FlowMentor with SD3.5-M outperforms prior RL and distillation methods across three benchmarks, while reducing policy training costs by over $10\\times$ compared with multi-reward and multi-teacher approaches. On GenEval-2, FlowMentor with FLUX.1-dev achieves a score of 64.5, setting a new state of the art among open-weight models."
+    },
+    {
+      "title": "Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching",
+      "authors": [
+        "Genpei Zhang",
+        "Yudong Chen",
+        "Zhou Zhang"
+      ],
+      "summary": "Satellite retrievals of crop phenology are largely retrospective, whereas near-real-time (NRT) monitoring needs the not-yet-observed part of the season's vegetation-index trajectory. The spatiotemporal shape-matching model (SSMM) predicts this part of the two-band enhanced vegetation index (EVI2) trajectory of each 30-m pixel from neighboring pixels' curves of the preceding year, and these curves do not respond to the coming weather. We develop a probabilistic forecaster that generates an ensemble of 32 complete daily EVI2 trajectories for the next 33 days from 30-m Harmonized Landsat and Sentinel-2 (HLS) observations and daily weather. It uses conditional flow matching with a Transformer encoder and a diffusion-Transformer (DiT) decoder, is trained only on real observations and is fine-tuned on the continuous ranked probability score (CRPS) of its ensemble. To isolate the effect of future weather, the forecast window uses observed weather as a perfect forecast. Trained on 2018-2023 and tested on 2024 corn in four U.S. Corn Belt states, it had a 55-67% lower CRPS than SSMM in every state and lead range. In Iowa, its CRPS was also 10-11% and 10-14% below those of quantile LightGBM and a diffusion model, significantly in both lead ranges. Removing the future weather raised its CRPS by 6% at 16-33 days but not at 1-15 days.",
+      "published": "2026-12-30T10:27:42Z",
+      "updated": "2026-12-30T10:27:42Z",
+      "arxiv_id": "2612.48177v1",
+      "abs_url": "http://arxiv.org/abs/2612.48177v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48177v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "图像生成与重建",
+        "时间序列与视频",
+        "高光谱/多光谱",
+        "农业与生态"
+      ],
+      "topic": "图像生成与重建",
+      "score": 7,
+      "anchor_terms": [
+        "crop",
+        "diffusion model",
+        "Landsat",
+        "Sentinel-2",
+        "temporal"
+      ],
+      "matched_terms": [
+        "crop",
+        "diffusion model",
+        "Landsat",
+        "phenology",
+        "satellite",
+        "Sentinel-2",
+        "temporal",
+        "transformer"
+      ],
+      "title_zh": "Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching",
+      "summary_zh": "Satellite retrievals of crop phenology are largely retrospective, whereas near-real-time (NRT) monitoring needs the not-yet-observed part of the season's vegetation-index trajectory. The spatiotemporal shape-matching model (SSMM) predicts this part of the two-band enhanced vegetation index (EVI2) trajectory of each 30-m pixel from neighboring pixels' curves of the preceding year, and these curves do not respond to the coming weather. We develop a probabilistic forecaster that generates an ensemble of 32 complete daily EVI2 trajectories for the next 33 days from 30-m Harmonized Landsat and Sentinel-2 (HLS) observations and daily weather. It uses conditional flow matching with a Transformer encoder and a diffusion-Transformer (DiT) decoder, is trained only on real observations and is fine-tuned on the continuous ranked probability score (CRPS) of its ensemble. To isolate the effect of future weather, the forecast window uses observed weather as a perfect forecast. Trained on 2018-2023 and tested on 2024 corn in four U.S. Corn Belt states, it had a 55-67% lower CRPS than SSMM in every state and lead range. In Iowa, its CRPS was also 10-11% and 10-14% below those of quantile LightGBM and a diffusion model, significantly in both lead ranges. Removing the future weather raised its CRPS by 6% at 16-33 days but not at 1-15 days."
+    },
+    {
+      "title": "PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos",
+      "authors": [
+        "Jiahe Zhu",
+        "Boyao Zhou",
+        "Shunyuan Zheng",
+        "Yujun Shen",
+        "Jing Tian",
+        "Xun Cao",
+        "Hao Zhu"
+      ],
+      "summary": "We present Point-based Hand-Object Interaction Reconstruction (PHOIR), which recovers 3D Hand-Object Interaction (HOI) in world space from monocular egocentric videos. Recent state-of-the-art methods align hands and objects with 2D image evidence through heavy test-time optimization and reduce observed 3D geometry to an auxiliary cue. Instead, we build on a 3D reconstruction foundation model and ground HOI reconstruction in the hand and object geometry. Specifically, we design a transformer model to predict hand landmarks and complete partial object points into topology-consistent point clouds. Since each landmark and completed point tracks the same point on the hand or object across frames, the resulting correspondence yields closed-form 6-DoF object poses and makes fitting MANO to the landmarks efficient. This accurate initialization enables lightweight optimization, which makes PHOIR more than an order of magnitude faster than optimization-heavy baselines. To increase the diversity of objects used to train the proposed model, we develop an automated synthetic data pipeline and construct the SynEgoHOI dataset. Experiments show that PHOIR achieves superior zero-shot accuracy on ARCTIC and HO-Cap.",
+      "published": "2026-12-30T09:53:27Z",
+      "updated": "2026-12-30T09:53:27Z",
+      "arxiv_id": "2612.48124v1",
+      "abs_url": "http://arxiv.org/abs/2612.48124v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48124v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page: https://zjh21.github.io/PHOIR/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "基础模型",
+        "小样本与域泛化",
+        "高效微调与轻量化",
+        "LiDAR/点云",
+        "数据集/评测"
+      ],
+      "topic": "基础模型",
+      "score": 5,
+      "anchor_terms": [
+        "3D reconstruction"
+      ],
+      "matched_terms": [
+        "3D reconstruction",
+        "foundation model",
+        "point cloud",
+        "transformer",
+        "zero-shot"
+      ],
+      "title_zh": "PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos",
+      "summary_zh": "We present Point-based Hand-Object Interaction Reconstruction (PHOIR), which recovers 3D Hand-Object Interaction (HOI) in world space from monocular egocentric videos. Recent state-of-the-art methods align hands and objects with 2D image evidence through heavy test-time optimization and reduce observed 3D geometry to an auxiliary cue. Instead, we build on a 3D reconstruction foundation model and ground HOI reconstruction in the hand and object geometry. Specifically, we design a transformer model to predict hand landmarks and complete partial object points into topology-consistent point clouds. Since each landmark and completed point tracks the same point on the hand or object across frames, the resulting correspondence yields closed-form 6-DoF object poses and makes fitting MANO to the landmarks efficient. This accurate initialization enables lightweight optimization, which makes PHOIR more than an order of magnitude faster than optimization-heavy baselines. To increase the diversity of objects used to train the proposed model, we develop an automated synthetic data pipeline and construct the SynEgoHOI dataset. Experiments show that PHOIR achieves superior zero-shot accuracy on ARCTIC and HO-Cap."
+    }
+  ]
+}
